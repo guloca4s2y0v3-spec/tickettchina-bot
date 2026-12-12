@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-TAS-2026-12-31-12345",
-      "time": 1796470533.8303792
-    },
-    {
-      "id": "AUH-TAS-2026-12-31-14630",
-      "time": 1796472334.0819445
-    },
-    {
       "id": "MOW-DXB-2026-12-08-6647",
       "time": 1796537244.1617887
     },
@@ -363,29 +355,13 @@
     {
       "id": "DXB-TAS-2026-12-22-12118",
       "time": 1797075331.1920898
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "273",
-      "link": "/search/SHJ0601TAS1?t=G917992218001799239800000240SHJTAS_0f3bb38185f199fb9f6e33c1ed4dc89f_16703&search_date=11122026&expected_price_uuid=01a2658e-9e2d-8031-6caf-5634b5a3f0a8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jWbdupYGH58nKkHMJUYMtA&expected_price_source=share&expected_price_currency=rub&expected_price=16703",
-      "origin_airport": "SHJ",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-06T07:50:00+04:00",
-      "airline": "G9",
-      "destination": "TAS",
-      "origin": "SHJ",
-      "price": 16703,
-      "gate": "Wingie",
-      "return_transfers": 0,
-      "duration": 240,
-      "duration_to": 240,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "SHJ-TAS-2027-01-06-16703",
+      "time": 1797077135.2178302
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-12",
   "queue_total": 13
 }
