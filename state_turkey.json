@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-AYT-2026-12-08-6475",
-      "time": 1796538661.1082425
-    },
-    {
       "id": "KRR-IST-2026-12-06-4735",
       "time": 1796540470.6297855
     },
@@ -423,27 +419,13 @@
     {
       "id": "AER-IST-2026-12-18-6370",
       "time": 1797143457.556945
+    },
+    {
+      "id": "MOW-AYT-2026-12-17-5008",
+      "time": 1797145269.813346
     }
   ],
   "queue": [
-    {
-      "flight_number": "839",
-      "link": "/search/MOW1712AYT1?t=DP17974908001797509400000310VKOAYT_08d0a4f9d5e09d7b4638cd8b81c46639_4980&search_date=13122026&expected_price_uuid=01a26dfb-be46-8030-a0f8-f40bc995d75b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=HB8jsrug2Ap1fjvdGFaxkQ&expected_price_source=share&expected_price_currency=rub&expected_price=4980",
-      "origin_airport": "VKO",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-17T07:00:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "MOW",
-      "price": 4980,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 310,
-      "duration_to": 310,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.238888888888889
-    },
     {
       "flight_number": "180",
       "link": "/search/BAK2212IST1?t=VF17979186001797926700000195GYDSAW_e2ac319ced5421ef2fedfa517fc32d7a_7001&search_date=12122026&expected_price_uuid=01a26bd0-31ee-8030-6ece-4ce4bd746e2e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=7001",
@@ -1106,7 +1088,8 @@
     3730222,
     196522,
     216471,
-    4856127
+    4856127,
+    3902588
   ],
   "vk_date": "2026-12-13",
   "vk_done": 1,
