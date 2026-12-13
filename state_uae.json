@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-TAS-2026-12-31-12101",
-      "time": 1796555136.9323065
-    },
-    {
       "id": "SHJ-BAK-2026-12-08-15299",
       "time": 1796556935.8260684
     },
@@ -363,29 +359,13 @@
     {
       "id": "AUH-TAS-2026-12-31-15763",
       "time": 1797159933.2973387
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "305",
-      "link": "/search/SHJ1201BAK1?t=G917997402001799755200000250SHJGYD_c5f231696c22e62303666aec36fcd07a_16625&search_date=13122026&expected_price_uuid=01a26ceb-471a-8030-2c88-8add57323dba&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eNvC298mI7i9ygTg7pxP5w&expected_price_source=share&expected_price_currency=rub&expected_price=16625",
-      "origin_airport": "SHJ",
-      "destination_airport": "GYD",
-      "departure_at": "2027-01-12T07:50:00+04:00",
-      "airline": "G9",
-      "destination": "BAK",
-      "origin": "SHJ",
-      "price": 16625,
-      "gate": "Turna.com",
-      "return_transfers": 0,
-      "duration": 250,
-      "duration_to": 250,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 25,
-      "reverse": true
+      "id": "SHJ-BAK-2027-01-12-16635",
+      "time": 1797161732.1842844
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-13",
   "queue_total": 13
 }
