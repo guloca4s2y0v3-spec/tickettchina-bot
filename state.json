@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BJS-VVO-2026-12-08-6301",
-      "time": 1796555737.748824
-    },
-    {
       "id": "BJS-TAS-2026-12-15-18764",
       "time": 1796557539.2070718
     },
@@ -351,29 +347,14 @@
     {
       "id": "BJS-VVO-2026-12-18-6355",
       "time": 1797158742.3665411
+    },
+    {
+      "id": "SHA-VVO-2026-12-24-7230",
+      "time": 1797160541.0558274
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6260",
-      "link": "/search/SHA1712VVO1?t=S717974767001797495300000190PVGVVO_a14aed17f8dadf519557dbae6f466ffc_7230&search_date=13122026&expected_price_uuid=01a26e00-c210-8030-aef0-a5e90cf161d4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=4iavqIS6cm1HFn3fHlrt9w&expected_price_source=share&expected_price_currency=rub&expected_price=7230",
-      "origin_airport": "PVG",
-      "destination_airport": "VVO",
-      "departure_at": "2026-12-17T03:05:00+08:00",
-      "airline": "S7",
-      "destination": "VVO",
-      "origin": "SHA",
-      "price": 7230,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 190,
-      "duration_to": 190,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22,
-      "reverse": true
-    },
     {
       "flight_number": "6312",
       "link": "/search/BJS2412IKT1?t=S717980905001798102200000195PKXIKT_57bcc4ce8a89a864929773774ea324d7_7985&search_date=13122026&expected_price_uuid=01a26db3-bf88-8031-243a-27aa372c9002&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Cp0gn-BQmFaEDHvIFYhWNA&expected_price_source=share&expected_price_currency=rub&expected_price=7985",
@@ -782,7 +763,8 @@
     2428503,
     1905603,
     6692712,
-    7429722
+    7429722,
+    7434540
   ],
   "queue_total": 13,
   "vk_date": "2026-12-13",
