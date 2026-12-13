@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MRV-DXB-2026-12-13-8846",
-      "time": 1796544332.935077
-    },
-    {
       "id": "AER-DXB-2026-12-10-10532",
       "time": 1796546132.3225653
     },
@@ -359,45 +355,13 @@
     {
       "id": "SVX-DXB-2026-12-16-10818",
       "time": 1797147339.144758
+    },
+    {
+      "id": "MRV-DXB-2026-12-14-10831",
+      "time": 1797149133.136967
     }
   ],
   "queue": [
-    {
-      "flight_number": "6824",
-      "link": "/search/LED1512DXB1?t=DP17973678001797431700001005LEDSVOVKODWC_697aa1bdf4957862f97495669d5f8089_8034&search_date=13122026&expected_price_uuid=01a26dee-d74a-8031-67eb-ebe11d75e14c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=63gg1WMzjdu08wDLi6OHUw&expected_price_source=share&expected_price_currency=rub&expected_price=8034",
-      "origin_airport": "LED",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-15T20:50:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "LED",
-      "price": 8034,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1005,
-      "duration_to": 485,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
-    {
-      "flight_number": "6912",
-      "link": "/search/MRV1412DXB1?t=DP17972769001797355800001255MRVSVOVKODWC_ff2fa8e2aeee1ae5c987acf744162cea_10831&search_date=13122026&expected_price_uuid=01a26dc9-e6f8-8031-6a78-83fe3e56f0b0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YH_u8muSKJdl672m3QlJvA&expected_price_source=share&expected_price_currency=rub&expected_price=10831",
-      "origin_airport": "MRV",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-14T19:35:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "MRV",
-      "price": 10831,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1255,
-      "duration_to": 590,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.21455938697318
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB1612DXB1?t=DP17974074001797518100002025OVBSVOVKODWC_7c3d79fa26fba7bbed873e5e98114576_13664&search_date=13122026&expected_price_uuid=01a26deb-6848-8031-2ff8-04b2a918b9f3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=J5XAS6MQw89gqT-zC9Y6uA&expected_price_source=share&expected_price_currency=rub&expected_price=13664",
