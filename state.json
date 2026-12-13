@@ -351,28 +351,14 @@
     {
       "id": "ALA-URC-2026-12-16-8384",
       "time": 1797155144.3895366
+    },
+    {
+      "id": "LED-BJS-2026-12-13-21580",
+      "time": 1797156941.0946856
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "624",
-      "link": "/search/LED1312BJS1?t=U617971776001797306900001855LEDSVXPKX_84525172928d01c2de5814e3c13e81d4_21580&search_date=13122026&expected_price_uuid=01a26da1-d954-8030-e6a7-b5d416f08044&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=uAz9hPrAZKVbyhcH1Awt4A&expected_price_source=share&expected_price_currency=rub&expected_price=21580",
-      "origin_airport": "LED",
-      "destination_airport": "PKX",
-      "departure_at": "2026-12-13T16:00:00+03:00",
-      "airline": "U6",
-      "destination": "BJS",
-      "origin": "LED",
-      "price": 21580,
-      "gate": "Ural Airlines",
-      "return_transfers": 0,
-      "duration": 1855,
-      "duration_to": 540,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21
-    },
     {
       "flight_number": "6242",
       "link": "/search/BJS1412VVO1?t=S717972388001797255000000150PKXVVO_00e57351fc21ff94645398f45d3b5693_6355&search_date=13122026&expected_price_uuid=01a26daf-2df9-8031-6b13-270369f731e9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=noJCAukySxfi39sBikV07w&expected_price_source=share&expected_price_currency=rub&expected_price=6355",
@@ -817,7 +803,8 @@
     1869447,
     66112,
     2428503,
-    1905603
+    1905603,
+    6692712
   ],
   "queue_total": 13,
   "vk_date": "2026-12-13",
