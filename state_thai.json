@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BKK-MOW-2026-12-27-18440",
-      "time": 1796557838.9919505
-    },
-    {
       "id": "BKK-LED-2026-12-22-19457",
       "time": 1796559643.4578276
     },
@@ -363,28 +359,13 @@
     {
       "id": "HKT-LED-2026-12-29-19089",
       "time": 1797160844.9587312
+    },
+    {
+      "id": "BKK-MOW-2026-12-22-19103",
+      "time": 1797162648.836652
     }
   ],
   "queue": [
-    {
-      "flight_number": "526",
-      "link": "/search/BKK2512MOW1?t=C617981859001798236300001080BKKTASSVO_da6c55f5847f8093d2a9a695994c6ff5_19093&search_date=13122026&expected_price_uuid=01a26e0b-bbf2-8030-66ec-3f0113cc2a57&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TJeBMZONlFDA_nLrryVjbw&expected_price_source=share&expected_price_currency=rub&expected_price=19093",
-      "origin_airport": "BKK",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-25T08:05:00+07:00",
-      "airline": "C6",
-      "destination": "MOW",
-      "origin": "BKK",
-      "price": 19093,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1080,
-      "duration_to": 675,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "526",
       "link": "/search/BKK2212LED1?t=C617979267001797978900001110BKKTASLED_c2c738f44dae394f3e0c0fff1a52b500_19451&search_date=13122026&expected_price_uuid=01a26dbb-0272-8031-2022-a71809e14d91&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l29fX7rQDSUi6fiHIrE-Hg&expected_price_source=share&expected_price_currency=rub&expected_price=19451",
