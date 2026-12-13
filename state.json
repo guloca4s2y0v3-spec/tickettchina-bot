@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KHV-CAN-2026-12-08-16120",
-      "time": 1796539542.7306285
-    },
-    {
       "id": "ALA-URC-2026-12-08-8527",
       "time": 1796541347.1298153
     },
@@ -351,46 +347,14 @@
     {
       "id": "VVO-HRB-2026-12-14-6761",
       "time": 1797142657.1106513
+    },
+    {
+      "id": "NQZ-URC-2026-12-17-7654",
+      "time": 1797144343.4135234
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "5430",
-      "link": "/search/KHV1512BJS1?t=SU17973789001797383100000190KHVPKX_5d923fa9f7e1fb670ee5d2a05121f6f4_10798&search_date=13122026&expected_price_uuid=01a26d8a-1d36-8031-68ad-e9c521bc8192&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=HiM7LGDYb5zOsJKsgiLlIg&expected_price_source=share&expected_price_currency=rub&expected_price=10798",
-      "origin_airport": "KHV",
-      "destination_airport": "PKX",
-      "departure_at": "2026-12-15T23:55:00+10:00",
-      "airline": "HZ",
-      "destination": "BJS",
-      "origin": "KHV",
-      "price": 10798,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 190,
-      "duration_to": 190,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
-    {
-      "flight_number": "7961",
-      "link": "/search/NQZ1712URC1?t=FS17975358001797555600000150NQZURC_457b5381a2b184f4c4632e5b918f941d_7654&search_date=13122026&expected_price_uuid=01a26d9d-4611-8030-2091-4e5f898733e5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YE09JVIbnt6WgFicfAo2uA&expected_price_source=share&expected_price_currency=rub&expected_price=7654",
-      "origin_airport": "NQZ",
-      "destination_airport": "URC",
-      "departure_at": "2026-12-17T19:30:00+06:00",
-      "airline": "FS",
-      "destination": "URC",
-      "origin": "NQZ",
-      "price": 7654,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 150,
-      "duration_to": 150,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21
-    },
     {
       "flight_number": "5476",
       "link": "/search/KHV1312SHA1?t=SU17972028001797210000000240KHVPVG_1924dc65483f8aacdb1ae06f803504d1_11650&search_date=13122026&expected_price_uuid=01a26dfa-1e80-8030-e287-3c3cdb64cac9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=qAByl6-uTM_K9_jgvqs-8A&expected_price_source=share&expected_price_currency=rub&expected_price=11650",
@@ -954,9 +918,10 @@
     4780957,
     8134636,
     6565993,
-    5643811
+    5643811,
+    10222204
   ],
   "queue_total": 13,
   "vk_date": "2026-12-13",
-  "vk_done": 1
+  "vk_done": 2
 }
