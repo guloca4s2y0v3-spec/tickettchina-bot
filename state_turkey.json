@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "KRR-IST-2026-12-06-4735",
-      "time": 1796540470.6297855
-    },
-    {
-      "id": "EVN-IST-2026-12-23-6689",
-      "time": 1796542252.339693
-    },
-    {
       "id": "MOW-AYT-2026-12-13-4950",
       "time": 1796544066.1000314
     },
@@ -423,27 +415,13 @@
     {
       "id": "MOW-AYT-2026-12-17-5008",
       "time": 1797145269.813346
+    },
+    {
+      "id": "BAK-IST-2026-12-22-7001",
+      "time": 1797147054.3601315
     }
   ],
   "queue": [
-    {
-      "flight_number": "180",
-      "link": "/search/BAK2212IST1?t=VF17979186001797926700000195GYDSAW_e2ac319ced5421ef2fedfa517fc32d7a_7001&search_date=12122026&expected_price_uuid=01a26bd0-31ee-8030-6ece-4ce4bd746e2e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=7001",
-      "origin_airport": "GYD",
-      "destination_airport": "SAW",
-      "departure_at": "2026-12-22T05:50:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "BAK",
-      "price": 7001,
-      "gate": "Kiwi.com",
-      "return_transfers": 0,
-      "duration": 195,
-      "duration_to": 195,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.10919540229885
-    },
     {
       "flight_number": "995",
       "link": "/search/MOW1512IST1?t=DP17973180001797336900000315VKOIST_60707732fc26d1d8cd559cf5170340b5_5827&search_date=13122026&expected_price_uuid=01a26dfa-e8b7-8030-6eff-f5cde8ee2284&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=koeZvs5OW2AIKijvqz1lqQ&expected_price_source=share&expected_price_currency=rub&expected_price=5827",
@@ -1089,9 +1067,10 @@
     196522,
     216471,
     4856127,
-    3902588
+    3902588,
+    4825468
   ],
   "vk_date": "2026-12-13",
-  "vk_done": 1,
+  "vk_done": 2,
   "queue_total": 15
 }
