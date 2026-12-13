@@ -363,27 +363,13 @@
     {
       "id": "ALA-BKK-2026-12-14-19846",
       "time": 1797146445.4709706
+    },
+    {
+      "id": "NQZ-HKT-2026-12-15-27489",
+      "time": 1797148238.326697
     }
   ],
   "queue": [
-    {
-      "flight_number": "5205",
-      "link": "/search/NQZ1412HKT1?t=DV17972088001797244500000475NQZHKT_cf20fccbd28f3c54ee3e4ccc034368fc_24635&search_date=13122026&expected_price_uuid=01a26e08-8ddb-8031-2750-626f116abdd0&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=ohNFfnONL3Ye17diQkSz8A&expected_price_source=share&expected_price_currency=rub&expected_price=24635",
-      "origin_airport": "NQZ",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-14T00:40:00+06:00",
-      "airline": "DV",
-      "destination": "HKT",
-      "origin": "NQZ",
-      "price": 24635,
-      "gate": "Т-Банк",
-      "return_transfers": 0,
-      "duration": 475,
-      "duration_to": 475,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.8500000000000005
-    },
     {
       "flight_number": "5468",
       "link": "/search/VVO0701BKK1?t=MU17992818001799366700001595VVOPKXBKK_811b4f6a457c3a955a016c5f1f66213e_19969&search_date=13122026&expected_price_uuid=01a26db3-cb58-8030-6140-9f7b92480909&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dz-J9czat6gg8m7mRM8qeg&expected_price_source=share&expected_price_currency=rub&expected_price=19969",
