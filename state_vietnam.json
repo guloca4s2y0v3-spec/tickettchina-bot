@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IKT-NHA-2026-12-06-35805",
-      "time": 1796550036.2303107
-    },
-    {
       "id": "SVX-NHA-2026-12-08-39768",
       "time": 1796551839.112615
     },
@@ -355,27 +351,13 @@
     {
       "id": "OVB-SGN-2027-01-11-29859",
       "time": 1797153037.058574
+    },
+    {
+      "id": "OVB-NHA-2026-12-30-48373",
+      "time": 1797154843.1259131
     }
   ],
   "queue": [
-    {
-      "flight_number": "830",
-      "link": "/search/OVB2312NHA1?t=SU17980701001798097700000460OVBCXR_cfa89e2fcc02fdb91bb3570ea28544a1_40548&search_date=13122026&expected_price_uuid=01a26df9-ace4-8030-e1d1-b3c6d3e5c7e3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iDjNo3g2fNqoPZJBzt0V7w&expected_price_source=share&expected_price_currency=rub&expected_price=40548",
-      "origin_airport": "OVB",
-      "destination_airport": "CXR",
-      "departure_at": "2026-12-23T23:55:00+07:00",
-      "airline": "SU",
-      "destination": "NHA",
-      "origin": "OVB",
-      "price": 40548,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 460,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 16.122337164750956
-    },
     {
       "flight_number": "2893",
       "link": "/search/SVX0101HAN1?t=VJ17987991001798995000003145SVXALAHAN_051dfd141315124e8880b5bd54332ed3_46945&search_date=12122026&expected_price_uuid=01a268cc-0c52-8030-ec4c-4a80f0f06afe&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=QMi7lVB1p3Apo8pYHg25cw&expected_price_source=share&expected_price_currency=rub&expected_price=46945",
@@ -592,7 +574,8 @@
     4021623,
     5532400,
     1641596,
-    4972162
+    4972162,
+    165077
   ],
   "queue_total": 13
 }
