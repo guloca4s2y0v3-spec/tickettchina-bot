@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-BKK-2026-12-07-17189",
-      "time": 1796538266.7685845
-    },
-    {
-      "id": "KZN-HKT-2026-12-06-22266",
-      "time": 1796539837.7583015
-    },
-    {
       "id": "ALA-HKT-2026-12-08-18022",
       "time": 1796541640.2019246
     },
@@ -367,27 +359,13 @@
     {
       "id": "IKT-HKT-2026-12-16-18959",
       "time": 1797143049.0052967
+    },
+    {
+      "id": "OVB-HKT-2026-12-15-23846",
+      "time": 1797144644.6470377
     }
   ],
   "queue": [
-    {
-      "flight_number": "3515",
-      "link": "/search/OVB1512HKT1?t=9Z17973207001797347700000450OVBHKT_c0002ef499683e7385f6a6e680a87925_23836&search_date=13122026&expected_price_uuid=01a26e0c-5aa4-8031-6bdc-2dcb0d57a322&static_fare_key=TY%7CP1%7CH0%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=OzHMfpZiJkhLSIrcwBNGoQ&expected_price_source=share&expected_price_currency=rub&expected_price=23836",
-      "origin_airport": "OVB",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-15T07:45:00+07:00",
-      "airline": "9Z",
-      "destination": "HKT",
-      "origin": "OVB",
-      "price": 23836,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 450,
-      "duration_to": 450,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 17.35249042145594
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA1412BKK1?t=XJ17972076001797239100000405ALADMK_5e503bf611ca8c0a735043dde9af2b26_19846&search_date=13122026&expected_price_uuid=01a26dd8-38db-8030-ef99-dc24e55e6222&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-wrJLJk0Vpw6i7QVq93KUw&expected_price_source=share&expected_price_currency=rub&expected_price=19846",
