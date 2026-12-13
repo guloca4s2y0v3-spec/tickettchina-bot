@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-HKT-2026-12-07-23097",
-      "time": 1796543438.3277304
-    },
-    {
-      "id": "MOW-HKT-2026-12-07-19486",
-      "time": 1796545237.0918415
-    },
-    {
       "id": "SVX-HKT-2026-12-07-23607",
       "time": 1796547041.027955
     },
@@ -367,27 +359,13 @@
     {
       "id": "NQZ-HKT-2026-12-15-27489",
       "time": 1797148238.326697
+    },
+    {
+      "id": "VVO-BKK-2027-01-07-19969",
+      "time": 1797150052.5126288
     }
   ],
   "queue": [
-    {
-      "flight_number": "5468",
-      "link": "/search/VVO0701BKK1?t=MU17992818001799366700001595VVOPKXBKK_811b4f6a457c3a955a016c5f1f66213e_19969&search_date=13122026&expected_price_uuid=01a26db3-cb58-8030-6140-9f7b92480909&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dz-J9czat6gg8m7mRM8qeg&expected_price_source=share&expected_price_currency=rub&expected_price=19969",
-      "origin_airport": "VVO",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-07T00:30:00+10:00",
-      "airline": "HZ",
-      "destination": "BKK",
-      "origin": "VVO",
-      "price": 19969,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1595,
-      "duration_to": 480,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.544198139025726
-    },
     {
       "flight_number": "404",
       "link": "/search/MOW0801BKK1?t=C617994504001799579100001905SVOTASBKK_6125006b6eca2b5b695c9a833b3acd0d_28559&search_date=13122026&expected_price_uuid=01a26e08-fa88-8030-e363-e59ace1a7eb6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5rWYETNKiMfGp4YsfpXusw&expected_price_source=share&expected_price_currency=rub&expected_price=28559",
