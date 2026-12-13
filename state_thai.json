@@ -363,27 +363,13 @@
     {
       "id": "MOW-HKT-2026-12-13-24666",
       "time": 1797153643.6991997
+    },
+    {
+      "id": "LED-BKK-2027-01-09-32975",
+      "time": 1797155437.6850526
     }
   ],
   "queue": [
-    {
-      "flight_number": "422",
-      "link": "/search/LED0901BKK1?t=C617995092001799579100000925LEDTASBKK_3026652381dc3042c59b6a852dd5edc4_32994&search_date=13122026&expected_price_uuid=01a26d8e-2c5e-8030-6ac6-790eb2f56ee0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BYp0dS4kVs7QcL0GxViZBg&expected_price_source=share&expected_price_currency=rub&expected_price=32994",
-      "origin_airport": "LED",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-09T15:40:00+03:00",
-      "airline": "C6",
-      "destination": "BKK",
-      "origin": "LED",
-      "price": 32994,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 925,
-      "duration_to": 670,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 3.222175697865353
-    },
     {
       "flight_number": "472",
       "link": "/search/SVX1412BKK1?t=C617972097001797316800001665SVXTASBKK_1842a0a8d039379d0795667599396922_37216&search_date=13122026&expected_price_uuid=01a26e05-acd6-8030-66cd-062e853ae6f3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9RiIWMhlQ-gsMn4tJCzeng&expected_price_source=share&expected_price_currency=rub&expected_price=37216",
