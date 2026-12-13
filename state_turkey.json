@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AER-AYT-2026-12-14-6065",
-      "time": 1796551265.0189197
-    },
-    {
       "id": "TAS-IST-2026-12-07-9703",
       "time": 1796553057.1663888
     },
@@ -419,27 +415,13 @@
     {
       "id": "LED-IST-2026-12-14-8114",
       "time": 1797154254.1093822
+    },
+    {
+      "id": "TBS-AYT-2026-12-24-6226",
+      "time": 1797156065.2366748
     }
   ],
   "queue": [
-    {
-      "flight_number": "303",
-      "link": "/search/TBS2412AYT1?t=XQ17980902001798095300000145TBSAYT_72ef9776024c02507bf6d0ac5aa5ff6d_6230&search_date=12122026&expected_price_uuid=01a26c11-b63e-8030-a96e-02398281663f&static_fare_key=TY%7CP1%7CH0%7CL1_1_20%7CCH1%7CR0%7CTBC1&itinerary_key=ZiDXKIIN3PLNAh8JHZKNuQ&expected_price_source=share&expected_price_currency=rub&expected_price=6230",
-      "origin_airport": "TBS",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-24T05:30:00+04:00",
-      "airline": "XQ",
-      "destination": "AYT",
-      "origin": "TBS",
-      "price": 6230,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 145,
-      "duration_to": 145,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 2.0
-    },
     {
       "flight_number": "742",
       "link": "/search/TAS1512IST1?t=DP17973030001797336900000685TASVKOIST_00a17b0efdafe81ae7c214b8b80b0c85_10759&search_date=13122026&expected_price_uuid=01a26de2-39e9-8030-e4a2-407492c09dc1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eTOjny-5QOo8WvOKX49LXw&expected_price_source=share&expected_price_currency=rub&expected_price=10759",
@@ -1000,7 +982,8 @@
     10469373,
     1677841,
     7729771,
-    4023163
+    4023163,
+    4685520
   ],
   "vk_date": "2026-12-13",
   "vk_done": 3,
