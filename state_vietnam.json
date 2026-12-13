@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-HAN-2026-12-08-15945",
-      "time": 1796537627.4922001
-    },
-    {
-      "id": "ALA-PQC-2026-12-07-20236",
-      "time": 1796539239.6168694
-    },
-    {
       "id": "VVO-SGN-2026-12-08-16639",
       "time": 1796541036.6715908
     },
@@ -359,27 +351,13 @@
     {
       "id": "VVO-HAN-2027-01-12-17094",
       "time": 1797142427.1692903
+    },
+    {
+      "id": "NQZ-PQC-2026-12-16-24979",
+      "time": 1797144047.0402393
     }
   ],
   "queue": [
-    {
-      "flight_number": "704",
-      "link": "/search/NQZ1612PQC1?t=9G17973879001797505500001840NQZALAPQC_531e205954a3ea3be5d8ab3224f102fb_24979&search_date=13122026&expected_price_uuid=01a26df3-c22a-8030-2c77-d924e55d0980&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DoMDuE13tGQsfvmJ_5Iulg&expected_price_source=share&expected_price_currency=rub&expected_price=24979",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-16T02:25:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 24979,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1840,
-      "duration_to": 570,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 5.333333333333334
-    },
     {
       "flight_number": "5320",
       "link": "/search/ALA2012PQC1?t=DV17978064001797838800000420ALAPQC_b3bdb7528eb11d794aba3ced02b3fcdb_18246&search_date=13122026&expected_price_uuid=01a26de7-34a5-8030-61ce-fa39c8288658&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=-JKvibYnu3XLy13wTaPnYA&expected_price_source=share&expected_price_currency=rub&expected_price=18246",
@@ -698,7 +676,8 @@
     8569243,
     5287334,
     6816003,
-    6759684
+    6759684,
+    5931335
   ],
   "queue_total": 13
 }
