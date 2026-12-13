@@ -162,7 +162,8 @@
   5238387,
   8508889,
   634526,
-  2559708
+  2559708,
+  1751326
  ],
  "wish_order": {
   "morning": [
@@ -221,9 +222,9 @@
  "done_morning": "2026-12-13",
  "done_day": "2026-12-13",
  "done_night": "2026-12-12",
- "done_history": "2026-12-12",
+ "done_history": "2026-12-13",
  "done_vk_morning": "2026-12-13",
  "done_vk_day": "2026-12-13",
  "done_vk_night": "2026-12-12",
- "done_vk_history": "2026-12-12"
+ "done_vk_history": "2026-12-13"
 }
