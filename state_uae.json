@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AER-DXB-2026-12-08-10503",
-      "time": 1796628931.195265
-    },
-    {
       "id": "LED-DXB-2026-12-08-7691",
       "time": 1796630733.3082654
     },
@@ -359,27 +355,13 @@
     {
       "id": "KZN-DXB-2026-12-15-7490",
       "time": 1797231935.3460763
+    },
+    {
+      "id": "MRV-DXB-2026-12-15-10935",
+      "time": 1797233738.4644296
     }
   ],
   "queue": [
-    {
-      "flight_number": "374",
-      "link": "/search/MRV1512DXB1?t=DP17973450001797431700001385MRVVKODWC_a9752e8d7b0e0e1d7fcf446aa2911158_11857&search_date=14122026&expected_price_uuid=01a27322-7c85-8030-a8d3-e0d78b9c542e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-U2y4ngY1BPU_UJsrg8fIA&expected_price_source=share&expected_price_currency=rub&expected_price=11857",
-      "origin_airport": "MRV",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-15T14:30:00+03:00",
-      "airline": "UT",
-      "destination": "DXB",
-      "origin": "MRV",
-      "price": 11857,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1385,
-      "duration_to": 595,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.21455938697318
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED1512DXB1?t=DP17973678001797431700001005LEDSVOVKODWC_697aa1bdf4957862f97495669d5f8089_7830&search_date=14122026&expected_price_uuid=01a27323-657e-8030-a6b3-04c311b1b44b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=63gg1WMzjdu08wDLi6OHUw&expected_price_source=share&expected_price_currency=rub&expected_price=7830",
