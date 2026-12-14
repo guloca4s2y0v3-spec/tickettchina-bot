@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-PQC-2026-12-10-26638",
-      "time": 1796629247.3386414
-    },
-    {
       "id": "BAX-PQC-2026-12-11-16559",
       "time": 1796631036.8764052
     },
@@ -359,27 +355,13 @@
     {
       "id": "ALA-PQC-2026-12-19-14934",
       "time": 1797234032.6450398
+    },
+    {
+      "id": "NQZ-PQC-2026-12-19-25325",
+      "time": 1797235834.478393
     }
   ],
   "queue": [
-    {
-      "flight_number": "794",
-      "link": "/search/NQZ1912PQC1?t=DV17977218001797838800001830NQZALAPQC_8da195f3af7bbe5d953ea44ed1a7f45c_25325&search_date=14122026&expected_price_uuid=01a27329-aa94-8030-aad6-95a1461672a4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q1j8k9W1CTa1h0xuRBqKPg&expected_price_source=share&expected_price_currency=rub&expected_price=25325",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-19T23:10:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 25325,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1830,
-      "duration_to": 520,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 5.333333333333334
-    },
     {
       "flight_number": "6311",
       "link": "/search/IKT1301HAN1?t=VJ17998041001799978700002970IKTPKXHAN_ffdf8508fa8ca5ec793fee6eb880eb50_18657&search_date=13122026&expected_price_uuid=01a27028-3d72-8030-283b-db963dcb1bf6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tszUJ4MSWyGsFxJx325zVg&expected_price_source=share&expected_price_currency=rub&expected_price=18661",
@@ -676,7 +658,8 @@
     4957302,
     6915207,
     5827128,
-    3039589
+    3039589,
+    3039586
   ],
   "queue_total": 13
 }
