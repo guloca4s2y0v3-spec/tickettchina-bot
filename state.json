@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IKT-BJS-2026-12-18-11741",
-      "time": 1796629538.026777
-    },
-    {
       "id": "KHV-HRB-2026-12-14-7114",
       "time": 1796631341.436563
     },
@@ -347,28 +343,14 @@
     {
       "id": "NQZ-URC-2026-12-17-7655",
       "time": 1797232544.1206212
+    },
+    {
+      "id": "BQS-HRB-2026-12-18-13581",
+      "time": 1797234342.0911162
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "105",
-      "link": "/search/BQS1812HRB1?t=IO17975886001797642900000965BQSVVOHRB_fc6daf5a2a55af29f42591f3bfbd3f28_13581&search_date=14122026&expected_price_uuid=01a27324-feda-8031-6134-3c90dfaaefd7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G_PEmf3YaUyJWayAU7uuWg&expected_price_source=share&expected_price_currency=rub&expected_price=13581",
-      "origin_airport": "BQS",
-      "destination_airport": "HRB",
-      "departure_at": "2026-12-18T10:10:00+09:00",
-      "airline": "IO",
-      "destination": "HRB",
-      "origin": "BQS",
-      "price": 13581,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 965,
-      "duration_to": 195,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "5468",
       "link": "/search/VVO1712BJS1?t=SU17974674001797470400000170VVOPKX_c5ab144a5077c17e35161de9448d1730_7722&search_date=14122026&expected_price_uuid=01a2731f-e106-8030-ec92-bdd08ba0f265&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6xMnBcHRHWTDCsEkDLayIQ&expected_price_source=share&expected_price_currency=rub&expected_price=7722",
@@ -928,7 +910,8 @@
     5277443,
     2680053,
     8183552,
-    2593182
+    2593182,
+    7844027
   ],
   "queue_total": 13,
   "vk_date": "2026-12-14",
