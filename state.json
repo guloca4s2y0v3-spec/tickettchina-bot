@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-SHA-2026-12-13-12282",
-      "time": 1796633138.0566607
-    },
-    {
       "id": "NQZ-URC-2026-12-12-7764",
       "time": 1796634944.0768838
     },
@@ -347,28 +343,14 @@
     {
       "id": "VVO-BJS-2026-12-17-9834",
       "time": 1797236149.0551853
+    },
+    {
+      "id": "BQS-BJS-2026-12-16-15457",
+      "time": 1797237948.0409286
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "2462",
-      "link": "/search/BQS1612BJS1?t=SU17974350001797470400000650BQSVVOPKX_d204823aa60391fb95ea20692dbd73c9_15453&search_date=13122026&expected_price_uuid=01a26f15-f469-8031-2967-7dfe0d740c3e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YzP8cVCsQGJHZl_ovyP6pA&expected_price_source=share&expected_price_currency=rub&expected_price=15457",
-      "origin_airport": "BQS",
-      "destination_airport": "PKX",
-      "departure_at": "2026-12-16T15:30:00+09:00",
-      "airline": "FV",
-      "destination": "BJS",
-      "origin": "BQS",
-      "price": 15457,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 650,
-      "duration_to": 300,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "6315",
       "link": "/search/IKT1512BJS1?t=S717972946001797305400000180IKTPKX_072b2f13d1873a65e33e95fc7e51a027_8351&search_date=14122026&expected_price_uuid=01a27325-732c-8040-658c-65d0d70b7010&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=FETN2c6y7voQ84tF5OYd-A&expected_price_source=share&expected_price_currency=rub&expected_price=8351",
@@ -894,7 +876,8 @@
     8183552,
     2593182,
     7844027,
-    475409
+    475409,
+    10491375
   ],
   "queue_total": 13,
   "vk_date": "2026-12-14",
