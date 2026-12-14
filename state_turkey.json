@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-LED-2026-12-08-9871",
-      "time": 1796646658.155734
-    },
-    {
       "id": "IST-TAS-2026-12-16-13342",
       "time": 1796648472.4348383
     },
@@ -419,28 +415,13 @@
     {
       "id": "AYT-LED-2026-12-16-8313",
       "time": 1797249675.9654062
+    },
+    {
+      "id": "AYT-KZN-2026-12-16-8470",
+      "time": 1797251476.3568451
     }
   ],
   "queue": [
-    {
-      "flight_number": "5052",
-      "link": "/search/AYT3112KZN1?t=DP17987070001798825500001975AYTAERKZN_b041c72cfe050533abf5353df3c55fa5_9474&search_date=13122026&expected_price_uuid=01a27102-a0b3-8030-e7ef-cd2bc77c2c5f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=JFjsAQXsUu3NHM3sL7_aKQ&expected_price_source=share&expected_price_currency=rub&expected_price=9474",
-      "origin_airport": "AYT",
-      "destination_airport": "KZN",
-      "departure_at": "2026-12-31T08:50:00+03:00",
-      "airline": "A4",
-      "destination": "KZN",
-      "origin": "AYT",
-      "price": 9474,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1975,
-      "duration_to": 330,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "2202",
       "link": "/search/IST0201TAS1?t=XQ17988510001798945800001460SAWADBTAS_a4e46b2542d469b8044f247901f08ae3_13597&search_date=14122026&expected_price_uuid=01a27282-0f6b-8030-eca8-c2da1ad8ca58&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=h_o7Ea7U0s7IkokeG8eiIQ&expected_price_source=share&expected_price_currency=rub&expected_price=13589",
@@ -927,7 +908,8 @@
     4128483,
     5213085,
     3881184,
-    5192623
+    5192623,
+    2408201
   ],
   "vk_date": "2026-12-14",
   "vk_done": 5,
