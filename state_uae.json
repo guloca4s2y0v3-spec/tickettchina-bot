@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MRV-DXB-2026-12-09-10522",
-      "time": 1796634338.1070926
-    },
-    {
       "id": "OVB-DXB-2026-12-10-11637",
       "time": 1796636133.7888446
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-DXB-2026-12-15-13090",
       "time": 1797239136.2092617
+    },
+    {
+      "id": "EVN-DXB-2026-12-15-14550",
+      "time": 1797240933.012094
     }
   ],
   "queue": [
-    {
-      "flight_number": "786",
-      "link": "/search/EVN1512DXB1?t=DP17973069001797431700002080EVNVKODWC_6d61a3a537e7911abca85171625d4bbb_14612&search_date=13122026&expected_price_uuid=01a2719a-48f7-8031-688e-0026d7b9e399&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=hiNLUknfgkILaj-norn7fw&expected_price_source=share&expected_price_currency=rub&expected_price=14612",
-      "origin_airport": "EVN",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-15T03:55:00+04:00",
-      "airline": "UT",
-      "destination": "DXB",
-      "origin": "EVN",
-      "price": 14612,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 2080,
-      "duration_to": 605,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 8.115249042145594
-    },
     {
       "flight_number": "7549",
       "link": "/search/BAK1812DXB1?t=FS17976075001797681300001230GYDSCODXB_0c13347f7e7402e56a51136093760aa9_18419&search_date=14122026&expected_price_uuid=01a272fe-6f86-8030-2a22-19c4d48729f2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=ovVWBGVkv2rwTrgsc3rniw&expected_price_source=share&expected_price_currency=rub&expected_price=18419",
