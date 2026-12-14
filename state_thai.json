@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-HKT-2026-12-09-36394",
-      "time": 1796633437.3760867
-    },
-    {
       "id": "OVB-HKT-2026-12-11-23979",
       "time": 1796635250.9438007
     },
@@ -363,27 +359,13 @@
     {
       "id": "ALA-BKK-2027-01-12-19900",
       "time": 1797236446.8701596
+    },
+    {
+      "id": "MOW-HKT-2027-01-11-31647",
+      "time": 1797238246.52286
     }
   ],
   "queue": [
-    {
-      "flight_number": "798",
-      "link": "/search/MOW1201HKT1?t=G917997942001799909100001675DMESHJHKT_76249d433b0f01aad55a643e8d043a88_31693&search_date=14122026&expected_price_uuid=01a27327-79e9-8030-60ad-cb7fd94b8bc7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Y2GGguhnEcbO5IuFdp_rXw&expected_price_source=share&expected_price_currency=rub&expected_price=31693",
-      "origin_airport": "DME",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-12T22:50:00+03:00",
-      "airline": "G9",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 31693,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1675,
-      "duration_to": 770,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 26.08735632183908
-    },
     {
       "flight_number": "472",
       "link": "/search/SVX1301HKT1?t=C617998383001799928900001390SVXTASHKT_12faab39b93cc370cce823ca4b09f8ff_33994&search_date=14122026&expected_price_uuid=01a27331-9857-8030-af29-9117d659c500&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ntss681uP3hoNF4ylorrBg&expected_price_source=share&expected_price_currency=rub&expected_price=33994",
