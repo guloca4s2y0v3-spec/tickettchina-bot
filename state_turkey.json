@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-IST-2026-12-08-7341",
-      "time": 1796632255.146529
-    },
-    {
       "id": "KZN-AYT-2026-12-10-6173",
       "time": 1796634068.8911579
     },
@@ -419,27 +415,13 @@
     {
       "id": "KZN-AYT-2026-12-15-6330",
       "time": 1797235279.3904054
+    },
+    {
+      "id": "BAK-IST-2026-12-22-7202",
+      "time": 1797237068.3932343
     }
   ],
   "queue": [
-    {
-      "flight_number": "180",
-      "link": "/search/BAK2212IST1?t=VF17979186001797926700000195GYDSAW_e2ac319ced5421ef2fedfa517fc32d7a_7202&search_date=14122026&expected_price_uuid=01a27279-1c07-8030-685c-c8c1e245fc5a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=7198",
-      "origin_airport": "GYD",
-      "destination_airport": "SAW",
-      "departure_at": "2026-12-22T05:50:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "BAK",
-      "price": 7198,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 195,
-      "duration_to": 195,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.10919540229885
-    },
     {
       "flight_number": "5071",
       "link": "/search/AER1712IST1?t=A417975088001797516600000130AERIST_8a9aa94ee5b541624043e82da14ca83f_6370&search_date=14122026&expected_price_uuid=01a27322-28d1-8030-a261-2eecf9041b92&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2OTztHyonuYtrMap2Fyxmg&expected_price_source=share&expected_price_currency=rub&expected_price=6370",
@@ -1066,7 +1048,8 @@
     61931,
     4802343,
     7332742,
-    7509334
+    7509334,
+    4208792
   ],
   "vk_date": "2026-12-14",
   "vk_done": 2,
