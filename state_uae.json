@@ -359,27 +359,13 @@
     {
       "id": "MOW-DXB-2026-12-15-6251",
       "time": 1797228640.1691546
+    },
+    {
+      "id": "AER-DXB-2026-12-15-9384",
+      "time": 1797230142.5529573
     }
   ],
   "queue": [
-    {
-      "flight_number": "6942",
-      "link": "/search/AER1512DXB1?t=DP17973642001797431700001065AERSVOVKODWC_2d689456fca9d18ace01b1a23eee296a_9809&search_date=14122026&expected_price_uuid=01a27316-9a88-8030-22bf-c105f97d2939&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1vUV0Lpx25kRysN7cDggLA&expected_price_source=share&expected_price_currency=rub&expected_price=9809",
-      "origin_airport": "AER",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-15T19:50:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "AER",
-      "price": 9809,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1065,
-      "duration_to": 615,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.324061302681992
-    },
     {
       "flight_number": "5844",
       "link": "/search/KZN1512DXB1?t=DP17973741001797431700000900KZNSVOVKODWC_95d92ca37846cbcc39ab6cb40a08406d_7494&search_date=14122026&expected_price_uuid=01a2731b-b71b-8030-acbe-cdff086cafcc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=PrHZR-4LB9aoORX-FDvCmg&expected_price_source=share&expected_price_currency=rub&expected_price=7494",
