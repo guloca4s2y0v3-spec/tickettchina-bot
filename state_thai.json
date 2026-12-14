@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BKK-IKT-2026-12-17-16026",
-      "time": 1796640645.2763968
-    },
-    {
       "id": "BKK-MOW-2026-12-27-18434",
       "time": 1796642438.7768593
     },
@@ -363,28 +359,13 @@
     {
       "id": "LED-HKT-2026-12-17-35982",
       "time": 1797243654.4974577
+    },
+    {
+      "id": "HKT-MOW-2026-12-29-17683",
+      "time": 1797245446.8830385
     }
   ],
   "queue": [
-    {
-      "flight_number": "3482",
-      "link": "/search/HKT1612MOW1?t=N417974104001797433200000620HKTSVO_330d9b782f4a21d45369ff12cd55a0ee_17593&search_date=14122026&expected_price_uuid=01a27342-dcbc-8030-aadf-09f34ccc6c81&static_fare_key=TY%7CP1%7CH0%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=2whbA6biM3diEIhz7MlBPQ&expected_price_source=share&expected_price_currency=rub&expected_price=17584",
-      "origin_airport": "HKT",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-16T08:40:00+07:00",
-      "airline": "N4",
-      "destination": "MOW",
-      "origin": "HKT",
-      "price": 17584,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 620,
-      "duration_to": 620,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "526",
       "link": "/search/BKK2912MOW1?t=C617985315001798581900001080BKKTASSVO_82417859dae5de5b9dc0848c6686f255_19080&search_date=14122026&expected_price_uuid=01a27342-d5fb-8030-2ed9-66c5fedced59&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WqQwCMT57lORr8Rz369gSQ&expected_price_source=share&expected_price_currency=rub&expected_price=19070",
