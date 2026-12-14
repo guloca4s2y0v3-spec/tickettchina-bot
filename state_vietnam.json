@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-PQC-2026-12-07-38396",
-      "time": 1796638236.5692177
-    },
-    {
       "id": "PQC-TAS-2026-12-09-14272",
       "time": 1796640039.5310457
     },
@@ -359,27 +355,13 @@
     {
       "id": "OVB-NHA-2026-12-19-45097",
       "time": 1797243033.3262193
+    },
+    {
+      "id": "SVX-HAN-2027-01-01-46942",
+      "time": 1797244834.836001
     }
   ],
   "queue": [
-    {
-      "flight_number": "2893",
-      "link": "/search/SVX0101HAN1?t=VJ17987991001798995000003145SVXALAHAN_051dfd141315124e8880b5bd54332ed3_46931&search_date=13122026&expected_price_uuid=01a26f2f-9653-8030-e916-e5e0392f1f7e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=QMi7lVB1p3Apo8pYHg25cw&expected_price_source=share&expected_price_currency=rub&expected_price=46942",
-      "origin_airport": "SVX",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-01T10:25:00+05:00",
-      "airline": "U6",
-      "destination": "HAN",
-      "origin": "SVX",
-      "price": 46942,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 3145,
-      "duration_to": 555,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5315",
       "link": "/search/PQC1712ALA1?t=VSV17975112001797531000000450PQCALA_26362b516b5b6be4a56f1f7226938cd7_8888&search_date=14122026&expected_price_uuid=01a2732e-4660-8030-2b6b-e9c295f1ec1e&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=kmFNUtl6zTBepXWeCb2bJw&expected_price_source=share&expected_price_currency=rub&expected_price=8888",
@@ -591,7 +573,8 @@
     3970842,
     6612912,
     7136024,
-    4584385
+    4584385,
+    4792884
   ],
   "queue_total": 13
 }
