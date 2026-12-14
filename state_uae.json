@@ -359,27 +359,13 @@
     {
       "id": "LED-DXB-2026-12-15-7859",
       "time": 1797235543.1211796
+    },
+    {
+      "id": "SVX-AUH-2026-12-17-13444",
+      "time": 1797237338.9494398
     }
   ],
   "queue": [
-    {
-      "flight_number": "6542",
-      "link": "/search/SVX1712AUH1?t=DP17974872001797613500002165SVXSVOVKOAUH_e2a1ed88cb543990c62a82988977f4c5_13441&search_date=13122026&expected_price_uuid=01a26ed9-eb5b-8030-ace2-4f7d0abd97e4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=i5dra4Ai3B9odCdzM_rxig&expected_price_source=share&expected_price_currency=rub&expected_price=13444",
-      "origin_airport": "SVX",
-      "destination_airport": "AUH",
-      "departure_at": "2026-12-17T06:00:00+05:00",
-      "airline": "DP",
-      "destination": "AUH",
-      "origin": "SVX",
-      "price": 13444,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 2165,
-      "duration_to": 560,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB1912DXB1?t=DP17976666001797774300001975OVBSVOVKODWC_c7b4d3b4e078e06bb64045d5a20c90ec_13724&search_date=14122026&expected_price_uuid=01a27324-9bce-8030-aeba-04de063c0c1a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=yhxoia82pG_9WmpADnO0GQ&expected_price_source=share&expected_price_currency=rub&expected_price=13724",
