@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-TAS-2026-12-16-13342",
-      "time": 1796648472.4348383
-    },
-    {
       "id": "KRR-IST-2026-12-09-4735",
       "time": 1796709872.0234818
     },
@@ -419,29 +415,13 @@
     {
       "id": "AYT-KZN-2026-12-16-8470",
       "time": 1797251476.3568451
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "2202",
-      "link": "/search/IST0201TAS1?t=XQ17988510001798945800001460SAWADBTAS_a4e46b2542d469b8044f247901f08ae3_13597&search_date=14122026&expected_price_uuid=01a27282-0f6b-8030-eca8-c2da1ad8ca58&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=h_o7Ea7U0s7IkokeG8eiIQ&expected_price_source=share&expected_price_currency=rub&expected_price=13589",
-      "origin_airport": "SAW",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-02T00:50:00+03:00",
-      "airline": "PC",
-      "destination": "TAS",
-      "origin": "IST",
-      "price": 13589,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1460,
-      "duration_to": 345,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
+      "id": "IST-TAS-2027-01-01-12958",
+      "time": 1797253282.3653188
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-14",
   "used_photos": [
     3855080,
@@ -909,7 +889,8 @@
     5213085,
     3881184,
     5192623,
-    2408201
+    2408201,
+    4761903
   ],
   "vk_date": "2026-12-14",
   "vk_done": 5,
