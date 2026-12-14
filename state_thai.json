@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HKT-2026-12-09-27797",
-      "time": 1796628037.8111098
-    },
-    {
       "id": "LED-HKT-2026-12-07-23173",
       "time": 1796629839.573648
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-HKT-2026-12-15-23849",
       "time": 1797231055.7329402
+    },
+    {
+      "id": "ALA-HKT-2026-12-15-20914",
+      "time": 1797232850.3259873
     }
   ],
   "queue": [
-    {
-      "flight_number": "5235",
-      "link": "/search/ALA1512HKT1?t=DV17973144001797346800000420ALAHKT_01bbb8a2dc8f45df3ad54bab319a593a_20925&search_date=14122026&expected_price_uuid=01a2733c-1afe-8030-68dc-b624e3f07baa&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=lgm4pdltpEtbpqAsYRBu0A&expected_price_source=share&expected_price_currency=rub&expected_price=20925",
-      "origin_airport": "ALA",
-      "destination_airport": "HKT",
-      "departure_at": "2026-12-15T06:00:00+06:00",
-      "airline": "DV",
-      "destination": "HKT",
-      "origin": "ALA",
-      "price": 20925,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 420,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.901111111111112
-    },
     {
       "flight_number": "404",
       "link": "/search/MOW0801BKK1?t=C617994504001799579100001905SVOTASBKK_6125006b6eca2b5b695c9a833b3acd0d_29239&search_date=14122026&expected_price_uuid=01a27335-3cac-8031-6e97-8592c9dceab9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5rWYETNKiMfGp4YsfpXusw&expected_price_source=share&expected_price_currency=rub&expected_price=29239",
