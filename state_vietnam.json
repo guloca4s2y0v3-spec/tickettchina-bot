@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-PQC-2026-12-14-24475",
-      "time": 1796719240.46802
-    },
-    {
-      "id": "MOW-PQC-2026-12-12-31112",
-      "time": 1796721039.3192067
-    },
-    {
       "id": "OVB-NHA-2026-12-15-29592",
       "time": 1796724636.681339
     },
@@ -363,27 +355,13 @@
     {
       "id": "MOW-SGN-2027-01-12-29522",
       "time": 1797324037.5737982
+    },
+    {
+      "id": "IKT-NHA-2026-12-25-31923",
+      "time": 1797325842.0547109
     }
   ],
   "queue": [
-    {
-      "flight_number": "840",
-      "link": "/search/IKT2512NHA1?t=SU17981793001798200600000415IKTCXR_fea72421e90c3a6fd53c90b31ebe3939_31923&search_date=15122026&expected_price_uuid=01a27852-da59-8030-ae4d-3e7a7be162a4&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Q13e2HV3HHCAlnNUr28mHA&expected_price_source=share&expected_price_currency=rub&expected_price=31924",
-      "origin_airport": "IKT",
-      "destination_airport": "CXR",
-      "departure_at": "2026-12-25T06:15:00+08:00",
-      "airline": "SU",
-      "destination": "NHA",
-      "origin": "IKT",
-      "price": 31924,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 415,
-      "duration_to": 415,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 8.569135802469136
-    },
     {
       "flight_number": "1097",
       "link": "/search/SVX1912PQC1?t=DV17976960001797762600000990SVXNQZPQC_75f428d8cdcc452c000d26882b7cb96b_37478&search_date=15122026&expected_price_uuid=01a2783e-b410-8031-656b-7ae3a66f2d6a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ueA8nXyGOhzhi3TwFeCJhw&expected_price_source=share&expected_price_currency=rub&expected_price=37480",
@@ -642,7 +620,8 @@
     5056562,
     5763318,
     8068217,
-    4384252
+    4384252,
+    4168234
   ],
   "queue_total": 13
 }
