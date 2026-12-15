@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "KRR-IST-2026-12-09-4735",
-      "time": 1796709872.0234818
-    },
-    {
-      "id": "AER-IST-2026-12-09-6370",
-      "time": 1796711456.8820453
-    },
-    {
       "id": "KZN-IST-2026-12-09-4758",
       "time": 1796713279.7455342
     },
@@ -423,27 +415,13 @@
     {
       "id": "KRR-IST-2026-12-16-4735",
       "time": 1797314551.5325198
+    },
+    {
+      "id": "BAK-IST-2027-01-11-6168",
+      "time": 1797316257.1218874
     }
   ],
   "queue": [
-    {
-      "flight_number": "2366",
-      "link": "/search/BAK1301IST1?t=W617998842001799918100000625GYDBUDIST_4993b49c701fbf7936ad05e331304abe_6496&search_date=15122026&expected_price_uuid=01a27834-958e-8030-6651-e3cb6c0f2c62&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sYKwrd0Sl1qT3rUyNmwmew&expected_price_source=share&expected_price_currency=rub&expected_price=6496",
-      "origin_airport": "GYD",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-13T23:50:00+04:00",
-      "airline": "W6",
-      "destination": "IST",
-      "origin": "BAK",
-      "price": 6496,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 625,
-      "duration_to": 390,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.208045977011494
-    },
     {
       "flight_number": "839",
       "link": "/search/MOW1612AYT1?t=DP17974251001797443700000310VKOAYT_8c74ebcb61eab6a57e35067a77d7b878_4950&search_date=15122026&expected_price_uuid=01a27846-a882-8031-61aa-f08d50ee923c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2XJoIbgzokLe6USGXaQ0pQ&expected_price_source=share&expected_price_currency=rub&expected_price=4950",
@@ -1153,7 +1131,8 @@
     5192623,
     2408201,
     4761903,
-    3994558
+    3994558,
+    3383814
   ],
   "vk_date": "2026-12-15",
   "vk_done": 1,
