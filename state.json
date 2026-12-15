@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-BJS-2026-12-11-16306",
-      "time": 1796721343.0791912
-    },
-    {
       "id": "ALA-URC-2026-12-15-8537",
       "time": 1796723144.1096973
     },
@@ -347,28 +343,14 @@
     {
       "id": "KHV-SHA-2026-12-16-11678",
       "time": 1797324342.9924343
+    },
+    {
+      "id": "ALA-URC-2026-12-23-8466",
+      "time": 1797326145.324637
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "716",
-      "link": "/search/ALA2312URC1?t=DV17980245001798080900000760ALACITURC_ebfeeaef38fa418ea12c0d4ef6ea2180_8417&search_date=14122026&expected_price_uuid=01a27387-6f58-8030-2fd7-ac245183309f&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=e7u5PvdQIy-XhWjp2oSSEQ&expected_price_source=share&expected_price_currency=rub&expected_price=8466",
-      "origin_airport": "ALA",
-      "destination_airport": "URC",
-      "departure_at": "2026-12-23T11:15:00+06:00",
-      "airline": "DV",
-      "destination": "URC",
-      "origin": "ALA",
-      "price": 8466,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 760,
-      "duration_to": 225,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "99",
       "link": "/search/MOW1612CAN1?t=W517974227001797494100000890SVOIKACAN_ecaab1987ffe24a2d39596ea398cece4_21461&search_date=15122026&expected_price_uuid=01a2784c-a025-8030-658e-933995fc362c&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=eV9Y6KgFpTagrcSo2w4ZLA&expected_price_source=share&expected_price_currency=rub&expected_price=21462",
@@ -890,9 +872,10 @@
     2184344,
     2211587,
     1113547,
-    1197755
+    1197755,
+    3340996
   ],
   "queue_total": 13,
   "vk_date": "2026-12-15",
-  "vk_done": 3
+  "vk_done": 4
 }
