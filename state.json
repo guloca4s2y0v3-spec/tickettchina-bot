@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "BQS-HRB-2026-12-10-8570",
-      "time": 1796712341.0796323
-    },
-    {
-      "id": "IKT-BJS-2026-12-10-11793",
-      "time": 1796714140.0979595
-    },
-    {
       "id": "NQZ-URC-2026-12-12-8155",
       "time": 1796715941.0360198
     },
@@ -351,28 +343,14 @@
     {
       "id": "KHV-HRB-2026-12-20-11182",
       "time": 1797317140.8512883
+    },
+    {
+      "id": "NQZ-URC-2026-12-21-7610",
+      "time": 1797318941.818715
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "7961",
-      "link": "/search/NQZ2112URC1?t=FS17978814001797901200000150NQZURC_5567a3f2287f32d3177151ab9a0247e6_7610&search_date=14122026&expected_price_uuid=01a276a2-165a-8030-67c2-7c3e613155e0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YE09JVIbnt6WgFicfAo2uA&expected_price_source=share&expected_price_currency=rub&expected_price=7610",
-      "origin_airport": "NQZ",
-      "destination_airport": "URC",
-      "departure_at": "2026-12-21T19:30:00+06:00",
-      "airline": "FS",
-      "destination": "URC",
-      "origin": "NQZ",
-      "price": 7610,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 150,
-      "duration_to": 150,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 20
-    },
     {
       "flight_number": "5468",
       "link": "/search/VVO1912BJS1?t=SU17976402001797643200000170VVOPKX_47516f9d0638f26cbb0360d6278ed735_10064&search_date=15122026&expected_price_uuid=01a27837-fc21-8030-eb5c-f1667fc9c08e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6xMnBcHRHWTDCsEkDLayIQ&expected_price_source=share&expected_price_currency=rub&expected_price=10064",
@@ -962,9 +940,10 @@
     7252122,
     100310,
     5672967,
-    2594476
+    2594476,
+    2184344
   ],
   "queue_total": 13,
   "vk_date": "2026-12-15",
-  "vk_done": 1
+  "vk_done": 2
 }
