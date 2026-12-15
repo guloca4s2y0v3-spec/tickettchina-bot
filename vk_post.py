@@ -5,7 +5,9 @@
     group_token_env — (необязательно) переменная с ключом сообщества: им публикуем хотя бы текст,
                       если ключ пользователя не сработал (ВК иногда включает Flood control)
     posts_per_day   — сколько постов в день отправлять в ВК (равномерно из очереди Telegram)
-Фото на стену ВК грузится только ключом пользователя-админа — VK_TOKEN (тот же, что у «Доброго утра»).
+Фото на стену ВК грузится только ключом пользователя-админа. Для билетов — свой ключ VK_TICKETS_TOKEN
+(приложение Snapster, client_id=4580399), чтобы не делить дневной лимит ВК с «Добрым утром»;
+если его нет — общий VK_TOKEN.
 """
 
 import html
@@ -18,9 +20,13 @@ import urllib.parse
 import urllib.request
 
 
+def user_token():
+    return os.environ.get("VK_TICKETS_TOKEN") or os.environ.get("VK_TOKEN", "")
+
+
 def ready(cfg):
     vk = cfg.get("vk")
-    return bool(vk and os.environ.get("VK_TOKEN") and os.environ.get(vk["group_id_env"]))
+    return bool(vk and user_token() and os.environ.get(vk["group_id_env"]))
 
 
 def call(method, token, **params):
@@ -34,19 +40,25 @@ def call(method, token, **params):
     return res["response"]
 
 
-def short_link(url, token):
-    """Длинная партнёрская ссылка → vk.cc/… (в ВК ссылки видны целиком, а не словом «Смотреть»)."""
+def short_link(url, token, group_token=""):
+    """Длинная партнёрская ссылка → vk.cc/… (в ВК ссылки видны целиком, а не словом «Смотреть»).
+    Не вышло ключом пользователя (лимит ВК) — сокращаем ключом сообщества (он умеет только публичные)."""
     try:
         return call("utils.getShortLink", token, url=url, private=1)["short_url"]
     except Exception as e:
         print(f"ВК: не удалось сократить ссылку ({e})", file=sys.stderr)
-        return url
+    if group_token:
+        try:
+            return call("utils.getShortLink", group_token, url=url)["short_url"]
+        except Exception as e:
+            print(f"ВК: и ключом сообщества не сократилась ({e})", file=sys.stderr)
+    return url
 
 
-def to_text(post_html, channel, token):
+def to_text(post_html, channel, token, group_token=""):
     """Пост из Telegram (HTML) → обычный текст для стены ВК: ссылки пишем адресом."""
     def link(m):
-        return f"{m.group(2)}: {short_link(html.unescape(m.group(1)), token)}"
+        return f"{m.group(2)}: {short_link(html.unescape(m.group(1)), token, group_token)}"
     text = re.sub(r'<a href="([^"]+)">([^<]+)</a>', link, post_html)
     text = html.unescape(re.sub(r"<[^>]+>", "", text))
     # Хэштеги и пометки «Реклама» — в самом конце, перед ними зовём в Telegram
@@ -72,24 +84,24 @@ def post(cfg, post_html, img=None, delayed=False):
     delayed — отложенная запись на завтра: видна только админам, для проверки."""
     vk = cfg["vk"]
     gid = os.environ[vk["group_id_env"]].lstrip("-")
-    user_token = os.environ["VK_TOKEN"]
+    utoken = user_token()
     group_token = os.environ.get(vk.get("group_token_env", ""), "")
     params = {"owner_id": f"-{gid}", "from_group": 1}
     if delayed:
         params["publish_date"] = int(time.time()) + 86400
     try:
-        params["message"] = to_text(post_html, cfg["telegram"]["chat_id"], user_token)
+        params["message"] = to_text(post_html, cfg["telegram"]["chat_id"], utoken, group_token)
         if img:
             for attempt in range(3):  # ВК иногда разово отвечает 500 или пустым фото
                 try:
-                    params["attachments"] = upload_photo(img, gid, user_token)
+                    params["attachments"] = upload_photo(img, gid, utoken)
                     break
                 except Exception as e:
                     if attempt == 2 or "Flood control" in str(e):
                         raise
                     print(f"ВК: фото не загрузилось ({e}), повтор", file=sys.stderr)
                     time.sleep(20)
-        post_id = call("wall.post", user_token, **params)["post_id"]
+        post_id = call("wall.post", utoken, **params)["post_id"]
     except Exception as e:
         # Ключ пользователя не сработал — публикуем хотя бы текст ключом сообщества
         if not group_token:

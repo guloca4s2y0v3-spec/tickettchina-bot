@@ -45,6 +45,7 @@ jobs:
           TURKEY_BOT_TOKEN: ${{ secrets.TURKEY_BOT_TOKEN }}
           ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
           VK_TOKEN: ${{ secrets.VK_TOKEN }}
+          VK_TICKETS_TOKEN: ${{ secrets.VK_TICKETS_TOKEN }}
           VK_TURKEY_GROUP_ID: ${{ secrets.VK_TURKEY_GROUP_ID }}
           VK_TURKEY_GROUP_TOKEN: ${{ secrets.VK_TURKEY_GROUP_TOKEN }}
         run: python bot.py --config config_turkey.toml ${{ inputs.vk_test && '--vk-test' || (inputs.test_chat && format('--chat {0}', inputs.test_chat) || '--next') }} ${{ inputs.force && '--force' || '' }}
