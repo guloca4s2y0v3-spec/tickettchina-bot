@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-DXB-2026-12-10-6463",
-      "time": 1796717134.1939535
-    },
-    {
       "id": "SVX-DXB-2026-12-12-8589",
       "time": 1796718933.1034002
     },
@@ -359,27 +355,13 @@
     {
       "id": "SVX-DXB-2026-12-17-10420",
       "time": 1797320135.1495702
+    },
+    {
+      "id": "LED-DXB-2026-12-15-8168",
+      "time": 1797321936.0373821
     }
   ],
   "queue": [
-    {
-      "flight_number": "6824",
-      "link": "/search/LED1512DXB1?t=DP17973678001797431700001005LEDSVOVKODWC_697aa1bdf4957862f97495669d5f8089_8558&search_date=15122026&expected_price_uuid=01a27826-5a17-8031-25e9-8cb603a4f51b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=63gg1WMzjdu08wDLi6OHUw&expected_price_source=share&expected_price_currency=rub&expected_price=8558",
-      "origin_airport": "LED",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-15T20:50:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "LED",
-      "price": 8558,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1005,
-      "duration_to": 485,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6942",
       "link": "/search/AER1612DXB1?t=DP17974476001797518100001115AERSVOVKODWC_6833d3f83da44be61757b8d9f4758a59_10620&search_date=15122026&expected_price_uuid=01a2781d-ed83-8030-64ef-6152ce226b3c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=l38aAdVZ6QxoPMGDeF0KdA&expected_price_source=share&expected_price_currency=rub&expected_price=10620",
