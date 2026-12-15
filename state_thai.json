@@ -363,27 +363,13 @@
     {
       "id": "MOW-HKT-2027-01-12-31660",
       "time": 1797326442.6438165
+    },
+    {
+      "id": "LED-HKT-2026-12-18-34270",
+      "time": 1797328242.7479434
     }
   ],
   "queue": [
-    {
-      "flight_number": "3816",
-      "link": "/search/LED1201HKT1?t=3U17997924001799883900001285LEDTFUHKT_4e49041e40d5e047727feb1f5024a046_33297&search_date=15122026&expected_price_uuid=01a27818-256e-8030-21de-44e1bef01c11&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1_0%7CR1%7CTBC1&itinerary_key=0mvpn-NI9oGQIkppBw-G-g&expected_price_source=share&expected_price_currency=rub&expected_price=33297",
-      "origin_airport": "LED",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-12T22:20:00+03:00",
-      "airline": "3U",
-      "destination": "HKT",
-      "origin": "LED",
-      "price": 33297,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1285,
-      "duration_to": 735,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 17.569212430821626
-    },
     {
       "flight_number": "472",
       "link": "/search/SVX1101HKT1?t=C617996289001799737800001695SVXTASHKT_78210a77d717cd1b3241f7917ede81b9_33994&search_date=15122026&expected_price_uuid=01a27830-0b39-8030-eceb-74669b3b46e3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LqwqLH2_QLqMDtL-SatmDg&expected_price_source=share&expected_price_currency=rub&expected_price=33996",
