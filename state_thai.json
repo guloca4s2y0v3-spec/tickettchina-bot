@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-HKT-2026-12-08-21427",
-      "time": 1796716243.9603026
-    },
-    {
       "id": "TAS-HKT-2026-12-10-19429",
       "time": 1796718042.1348314
     },
@@ -367,27 +363,13 @@
     {
       "id": "MOW-BKK-2026-12-19-27156",
       "time": 1797321042.5187125
+    },
+    {
+      "id": "VVO-BKK-2027-01-08-21021",
+      "time": 1797322839.6378167
     }
   ],
   "queue": [
-    {
-      "flight_number": "878",
-      "link": "/search/VVO0801BKK1?t=MU17994351001799539500001920VVOPKXBKK_3c957f9595a6b185ce0ff51f461ed069_21033&search_date=15122026&expected_price_uuid=01a27738-5ef1-8030-a9e6-97c8074603b6&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=1FcisZUft3crZXLILaCpPw&expected_price_source=share&expected_price_currency=rub&expected_price=21019",
-      "origin_airport": "VVO",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-08T19:05:00+10:00",
-      "airline": "MU",
-      "destination": "BKK",
-      "origin": "VVO",
-      "price": 21019,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 1920,
-      "duration_to": 480,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.1806385696040875
-    },
     {
       "flight_number": "5205",
       "link": "/search/NQZ2112HKT1?t=VSV17978187001797854700000480NQZHKT_bd26a03b2e66a476decfbf1d65af96b3_27514&search_date=15122026&expected_price_uuid=01a2784d-7e99-8030-6194-bb6cbe83c8bb&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=2mUFSNKD4b5UHXNeTFcbCg&expected_price_source=share&expected_price_currency=rub&expected_price=27515",
