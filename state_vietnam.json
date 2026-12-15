@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BAX-PQC-2026-12-11-16608",
-      "time": 1796717440.364401
-    },
-    {
       "id": "ALA-PQC-2026-12-14-24475",
       "time": 1796719240.46802
     },
@@ -363,27 +359,13 @@
     {
       "id": "IKT-HAN-2027-01-14-18178",
       "time": 1797322237.0141678
+    },
+    {
+      "id": "MOW-SGN-2027-01-12-29522",
+      "time": 1797324037.5737982
     }
   ],
   "queue": [
-    {
-      "flight_number": "8004",
-      "link": "/search/MOW1201SGN1?t=CZ17997957001799890800001345SVOWUHSGN_192fba082dbd7ae95fff84000d948ac9_26962&search_date=15122026&expected_price_uuid=01a27833-3641-8031-293e-9f5a3165ed88&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=-xKF05pxm1vtucfOQ_tXMw&expected_price_source=share&expected_price_currency=rub&expected_price=26963",
-      "origin_airport": "SVO",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-12T23:15:00+03:00",
-      "airline": "CZ",
-      "destination": "SGN",
-      "origin": "MOW",
-      "price": 26963,
-      "gate": "SuperKassa",
-      "return_transfers": 0,
-      "duration": 1345,
-      "duration_to": 735,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "840",
       "link": "/search/IKT2512NHA1?t=SU17981793001798200600000415IKTCXR_fea72421e90c3a6fd53c90b31ebe3939_31923&search_date=15122026&expected_price_uuid=01a27852-da59-8030-ae4d-3e7a7be162a4&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Q13e2HV3HHCAlnNUr28mHA&expected_price_source=share&expected_price_currency=rub&expected_price=31924",
@@ -659,7 +641,8 @@
     6998583,
     5056562,
     5763318,
-    8068217
+    8068217,
+    4384252
   ],
   "queue_total": 13
 }
