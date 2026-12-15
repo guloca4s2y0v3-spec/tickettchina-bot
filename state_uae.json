@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-DXB-2026-12-10-9218",
-      "time": 1796722532.228116
-    },
-    {
       "id": "EVN-DXB-2026-12-09-13673",
       "time": 1796724332.2324736
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-DXB-2026-12-19-12902",
       "time": 1797325539.533825
+    },
+    {
+      "id": "EVN-DXB-2026-12-16-15434",
+      "time": 1797327335.4097033
     }
   ],
   "queue": [
-    {
-      "flight_number": "786",
-      "link": "/search/EVN1612DXB1?t=DP17973933001797438900000760EVNVKODWC_4bc1016b37b61c058b0d2598e631844f_14750&search_date=14122026&expected_price_uuid=01a276ad-1697-8031-2ad1-eab6897cd87a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=miBt7xkIr3w3Q5zjwFfUgw&expected_price_source=share&expected_price_currency=rub&expected_price=14750",
-      "origin_airport": "EVN",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-16T03:55:00+04:00",
-      "airline": "UT",
-      "destination": "DXB",
-      "origin": "EVN",
-      "price": 14750,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 760,
-      "duration_to": 605,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 8.082758620689654
-    },
     {
       "flight_number": "182",
       "link": "/search/BAK0601DXB1?t=VF17992386001799291700000885GYDSAWDXB_f18fe715649954dc159ba420a9c02415_18005&search_date=14122026&expected_price_uuid=01a27580-fbcb-8030-efb4-dcf98625484b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h0OcWcQNf0J_2fHPNIzXAw&expected_price_source=share&expected_price_currency=rub&expected_price=18005",
