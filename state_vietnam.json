@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-SGN-2026-12-14-16291",
-      "time": 1796713843.2847297
-    },
-    {
       "id": "OVB-PQC-2026-12-10-21954",
       "time": 1796715640.325581
     },
@@ -363,27 +359,13 @@
     {
       "id": "VVO-HAN-2027-01-13-17388",
       "time": 1797318635.8896277
+    },
+    {
+      "id": "OVB-PQC-2026-12-17-25522",
+      "time": 1797320437.8118885
     }
   ],
   "queue": [
-    {
-      "flight_number": "5503",
-      "link": "/search/OVB1712PQC1?t=DV17974674001797507600000670OVBALAPQC_d05b3a937cc01a370a57574c23bb4be8_25576&search_date=15122026&expected_price_uuid=01a27834-bd42-8031-213f-c81add7deb13&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GmROyy16py74uSdDiYIpOg&expected_price_source=share&expected_price_currency=rub&expected_price=25577",
-      "origin_airport": "OVB",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-17T00:30:00+07:00",
-      "airline": "S7",
-      "destination": "PQC",
-      "origin": "OVB",
-      "price": 25577,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 670,
-      "duration_to": 580,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6311",
       "link": "/search/IKT1401HAN1?t=VJ17998905001799978700001530IKTPKXHAN_3df1f0f9ac66546e5b10ef03a63e6ad7_18178&search_date=15122026&expected_price_uuid=01a27760-443d-8030-223d-62df5df008cc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zLrv-xLCIyt-eTS6uRr0eA&expected_price_source=share&expected_price_currency=rub&expected_price=18167",
@@ -693,7 +675,8 @@
     2883596,
     1531073,
     6998583,
-    5056562
+    5056562,
+    5763318
   ],
   "queue_total": 13
 }
