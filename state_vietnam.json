@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NQZ-PQC-2026-12-08-21818",
-      "time": 1796712037.9945564
-    },
-    {
       "id": "VVO-SGN-2026-12-14-16291",
       "time": 1796713843.2847297
     },
@@ -363,27 +359,13 @@
     {
       "id": "NQZ-PQC-2026-12-16-20220",
       "time": 1797316836.9610717
+    },
+    {
+      "id": "VVO-HAN-2027-01-13-17388",
+      "time": 1797318635.8896277
     }
   ],
   "queue": [
-    {
-      "flight_number": "6241",
-      "link": "/search/VVO1301HAN1?t=VJ17998230001799978700002775VVOPKXHAN_1646e82721b196f9712a386e34ae79c0_17388&search_date=14122026&expected_price_uuid=01a274dc-77db-8031-6bab-2f55d505b493&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FD_7yRMCJeJ2OqfbpAaiVA&expected_price_source=share&expected_price_currency=rub&expected_price=17388",
-      "origin_airport": "VVO",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-13T06:50:00+10:00",
-      "airline": "S7",
-      "destination": "HAN",
-      "origin": "VVO",
-      "price": 17388,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 2775,
-      "duration_to": 410,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 3.259293316304811
-    },
     {
       "flight_number": "5503",
       "link": "/search/OVB1712PQC1?t=DV17974674001797507600000670OVBALAPQC_d05b3a937cc01a370a57574c23bb4be8_25576&search_date=15122026&expected_price_uuid=01a27834-bd42-8031-213f-c81add7deb13&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GmROyy16py74uSdDiYIpOg&expected_price_source=share&expected_price_currency=rub&expected_price=25577",
@@ -710,7 +692,8 @@
     4580836,
     2883596,
     1531073,
-    6998583
+    6998583,
+    5056562
   ],
   "queue_total": 13
 }
