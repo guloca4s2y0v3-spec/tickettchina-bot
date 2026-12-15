@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-AYT-2026-12-10-6197",
-      "time": 1796724071.6319509
-    },
-    {
       "id": "TAS-IST-2026-12-09-8878",
       "time": 1796725853.2564974
     },
@@ -415,27 +411,13 @@
     {
       "id": "MOW-IST-2026-12-17-5834",
       "time": 1797327058.7159312
+    },
+    {
+      "id": "MRV-IST-2026-12-15-7766",
+      "time": 1797328874.3137145
     }
   ],
   "queue": [
-    {
-      "flight_number": "6011",
-      "link": "/search/MRV1512IST1?t=DP17973648001797431400001110MRVMCXIST_4b38f4a958b939ed2993ed00ab1ac9be_7761&search_date=15122026&expected_price_uuid=01a2783c-249a-8030-24a8-a1c5eec39ff6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EVUxHi7q60h64rOvZgqQmw&expected_price_source=share&expected_price_currency=rub&expected_price=7762",
-      "origin_airport": "MRV",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-15T20:00:00+03:00",
-      "airline": "A4",
-      "destination": "IST",
-      "origin": "MRV",
-      "price": 7762,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1110,
-      "duration_to": 270,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 13.941724137931034
-    },
     {
       "flight_number": "303",
       "link": "/search/TBS2412AYT1?t=XQ17980902001798095300000145TBSAYT_72ef9776024c02507bf6d0ac5aa5ff6d_6182&search_date=14122026&expected_price_uuid=01a276da-1a24-8030-6816-c54932f17af8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZiDXKIIN3PLNAh8JHZKNuQ&expected_price_source=share&expected_price_currency=rub&expected_price=6182",
@@ -1043,7 +1025,8 @@
     7833992,
     7353346,
     6786609,
-    988656
+    988656,
+    4893133
   ],
   "vk_date": "2026-12-15",
   "vk_done": 3,
