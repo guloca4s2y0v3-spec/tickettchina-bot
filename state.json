@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KHV-BJS-2026-12-11-9363",
-      "time": 1796719539.1214278
-    },
-    {
       "id": "MOW-BJS-2026-12-11-16306",
       "time": 1796721343.0791912
     },
@@ -347,28 +343,14 @@
     {
       "id": "IKT-BJS-2026-12-16-11741",
       "time": 1797322546.1013603
+    },
+    {
+      "id": "KHV-SHA-2026-12-16-11678",
+      "time": 1797324342.9924343
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "5476",
-      "link": "/search/KHV1612SHA1?t=SU17974647001797471900000240KHVPVG_57bbaed5736d7a0c8f5c3cb21d4aa332_11677&search_date=15122026&expected_price_uuid=01a2784a-0648-8030-65a3-02c7db092375&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Z8citz0mExL8Znqzq22Gbg&expected_price_source=share&expected_price_currency=rub&expected_price=11678",
-      "origin_airport": "KHV",
-      "destination_airport": "PVG",
-      "departure_at": "2026-12-16T23:45:00+10:00",
-      "airline": "HZ",
-      "destination": "SHA",
-      "origin": "KHV",
-      "price": 11678,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 240,
-      "duration_to": 240,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "716",
       "link": "/search/ALA2312URC1?t=DV17980245001798080900000760ALACITURC_ebfeeaef38fa418ea12c0d4ef6ea2180_8417&search_date=14122026&expected_price_uuid=01a27387-6f58-8030-2fd7-ac245183309f&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=e7u5PvdQIy-XhWjp2oSSEQ&expected_price_source=share&expected_price_currency=rub&expected_price=8466",
@@ -907,7 +889,8 @@
     2594476,
     2184344,
     2211587,
-    1113547
+    1113547,
+    1197755
   ],
   "queue_total": 13,
   "vk_date": "2026-12-15",
