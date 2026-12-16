@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-TAS-2026-12-31-13586",
-      "time": 1796821268.2036989
-    },
-    {
       "id": "KRR-IST-2026-12-11-4735",
       "time": 1796882571.9955773
     },
@@ -419,29 +415,13 @@
     {
       "id": "AYT-LED-2026-12-16-8020",
       "time": 1797424263.3271005
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "2660",
-      "link": "/search/IST3012TAS1?t=VF17986134001798779300002645SAWESBTAS_8da5b06e236608428d140d2dcdc9f2ac_13508&search_date=16122026&expected_price_uuid=01a27d15-47e5-8031-2205-f79028da1576&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Su8H4eVMN9zyYLYlNUP2hQ&expected_price_source=share&expected_price_currency=rub&expected_price=13509",
-      "origin_airport": "SAW",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-30T06:50:00+03:00",
-      "airline": "PC",
-      "destination": "TAS",
-      "origin": "IST",
-      "price": 13509,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 2645,
-      "duration_to": 315,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "IST-TAS-2027-01-06-13741",
+      "time": 1797426080.4530568
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-16",
   "used_photos": [
     3855080,
@@ -939,7 +919,8 @@
     630773,
     538791,
     3881184,
-    4411076
+    4411076,
+    2954157
   ],
   "vk_date": "2026-12-16",
   "vk_done": 5,
