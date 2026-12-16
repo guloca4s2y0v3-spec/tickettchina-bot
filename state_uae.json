@@ -359,27 +359,13 @@
     {
       "id": "MRV-DXB-2026-12-16-8622",
       "time": 1797408335.6486213
+    },
+    {
+      "id": "SVX-DXB-2026-12-17-10850",
+      "time": 1797410138.0240257
     }
   ],
   "queue": [
-    {
-      "flight_number": "404",
-      "link": "/search/SVX1712DXB1?t=DP17974902001797528900000705SVXVKODWC_4a96bb95f316512216a44ac2cc30b317_10887&search_date=16122026&expected_price_uuid=01a27d72-b204-8030-63f4-d52d59700bb0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mk939I5gx52HuRcqOkCvXw&expected_price_source=share&expected_price_currency=rub&expected_price=10888",
-      "origin_airport": "SVX",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-17T06:50:00+05:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "SVX",
-      "price": 10888,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 705,
-      "duration_to": 555,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.797011494252873
-    },
     {
       "flight_number": "6946",
       "link": "/search/AER1712DXB1?t=DP17975313001797615300001340AERSVOVKODWC_c26b880338d70f3fd0387f46f8302ea9_11407&search_date=16122026&expected_price_uuid=01a27d67-236d-8030-2de6-12f62e30eed7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aMvqxi44FZ76s4o4BPDDKw&expected_price_source=share&expected_price_currency=rub&expected_price=11408",
