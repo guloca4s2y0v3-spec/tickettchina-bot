@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-SZX-2026-12-23-13429",
-      "time": 1796807741.1123893
-    },
-    {
       "id": "NQZ-URC-2026-12-21-7397",
       "time": 1796809542.8074439
     },
@@ -355,28 +351,14 @@
     {
       "id": "YKS-BJS-2026-12-18-18746",
       "time": 1797410749.8089035
+    },
+    {
+      "id": "ALA-URC-2026-12-22-8560",
+      "time": 1797412542.2778738
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "706",
-      "link": "/search/ALA2212URC1?t=DV17979792001798080900001515ALACITURC_c09c7456f44e5ee77aaef232121fedb8_8537&search_date=11122026&expected_price_uuid=01a264a4-502f-8030-6cbc-e9ae40796d21&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=gnUdXWggC_hDGtf5rCuuFQ&expected_price_source=share&expected_price_currency=rub&expected_price=8560",
-      "origin_airport": "ALA",
-      "destination_airport": "URC",
-      "departure_at": "2026-12-22T22:40:00+06:00",
-      "airline": "DV",
-      "destination": "URC",
-      "origin": "ALA",
-      "price": 8560,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1515,
-      "duration_to": 225,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21
-    },
     {
       "flight_number": "5235",
       "link": "/search/OVB0501BJS1?t=S717991852001799292600001730OVBIKTPKX_e408f9f482f225ff81dc3f8efc546fbc_20503&search_date=16122026&expected_price_uuid=01a27d63-5c2c-8030-275f-c860a0429cf9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xqrQewIXasokxcJihNd2NQ&expected_price_source=share&expected_price_currency=rub&expected_price=20504",
@@ -910,9 +892,10 @@
     2587381,
     8306233,
     755635,
-    4948299
+    4948299,
+    7598498
   ],
   "queue_total": 13,
   "vk_date": "2026-12-16",
-  "vk_done": 3
+  "vk_done": 4
 }
