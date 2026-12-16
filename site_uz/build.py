@@ -30,6 +30,8 @@ SITE_NAME = "Билеты в Узбекистан"
 CHANNEL = "bilety_v_uzbekistan"
 INDEXNOW_KEY = "3f9a62d0c4b84e1a8b7d5c2e6a90f137"
 CONFIG = HERE.parent / "config_uzbekistan.toml"
+# Номер счётчика Яндекс Метрики; пусто — без счётчика
+METRIKA_ID = ""
 CACHE = HERE.parent / "_cache_uz.json"
 
 # Обратные билеты — домой в Россию: из каких городов Узбекистана и в какие города
@@ -189,7 +191,19 @@ def page(title, description, path, body, schema=None, solid_top=True, image="/as
 """
 
 
+def metrika():
+    if not METRIKA_ID:
+        return ""
+    return ("<!-- Yandex.Metrika -->\n<script>(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};"
+            "m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}"
+            "k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})"
+            '(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");\n'
+            f'ym({METRIKA_ID},"init",{{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true}});</script>\n'
+            f'<noscript><div><img src="https://mc.yandex.ru/watch/{METRIKA_ID}" style="position:absolute;left:-9999px" alt=""></div></noscript>')
+
+
 def finish(html_text, labels):
+    html_text = html_text.replace("</head>", metrika() + "\n</head>", 1)
     return html_text.replace("{AD_LABELS}", "<br>".join(esc(x) for x in dict.fromkeys(labels) if x))
 
 
