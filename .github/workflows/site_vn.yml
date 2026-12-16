@@ -48,13 +48,15 @@ jobs:
           key = open(next(p for p in __import__("glob").glob("_site_vn/*.txt") if not p.endswith("urls.txt")), encoding="utf-8").read().strip()
           body = json.dumps({"host": "bilety-vo-vetnam.ru", "key": key,
                              "keyLocation": f"https://bilety-vo-vetnam.ru/{key}.txt", "urlList": urls}).encode()
-          req = urllib.request.Request("https://yandex.com/indexnow", data=body,
-                                       headers={"Content-Type": "application/json; charset=utf-8"})
-          try:
-              with urllib.request.urlopen(req, timeout=30) as resp:
-                  print("IndexNow:", resp.status)
-          except Exception as e:
-              print("IndexNow не ответил:", e)  # не критично: Яндекс всё равно найдёт sitemap
+          # Яндекс и Bing; ошибка не критична — поисковики всё равно найдут sitemap
+          for ep in ("https://yandex.com/indexnow", "https://www.bing.com/indexnow"):
+              req = urllib.request.Request(ep, data=body, headers={
+                  "Content-Type": "application/json; charset=utf-8", "User-Agent": "indexnow-client/1.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as resp:
+                      print(ep, resp.status)
+              except Exception as e:
+                  print(ep, "не ответил:", e)
           EOF
       - name: Сообщить о сбое
         if: failure()
