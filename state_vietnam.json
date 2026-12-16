@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-SGN-2027-01-07-28251",
-      "time": 1796809237.1519938
-    },
-    {
       "id": "OVB-NHA-2026-12-15-31280",
       "time": 1796811038.6764178
     },
@@ -371,27 +367,13 @@
     {
       "id": "SVX-PQC-2026-12-19-37307",
       "time": 1797414035.679099
+    },
+    {
+      "id": "OVB-NHA-2026-12-27-43652",
+      "time": 1797415835.5797734
     }
   ],
   "queue": [
-    {
-      "flight_number": "5235",
-      "link": "/search/OVB2712NHA1?t=SU17984076001798461900000905OVBIKTCXR_b42eb658982a939da2ac9d5a47c847be_43611&search_date=16122026&expected_price_uuid=01a27d39-52ab-8031-2b12-4143338807f6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sEWUIDzU-4AmW0YJJDhyWQ&expected_price_source=share&expected_price_currency=rub&expected_price=43611",
-      "origin_airport": "OVB",
-      "destination_airport": "CXR",
-      "departure_at": "2026-12-27T21:40:00+07:00",
-      "airline": "S7",
-      "destination": "NHA",
-      "origin": "OVB",
-      "price": 43611,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 905,
-      "duration_to": 555,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 16.14344827586207
-    },
     {
       "flight_number": "5315",
       "link": "/search/PQC1712ALA1?t=DV17975112001797531000000450PQCALA_26362b516b5b6be4a56f1f7226938cd7_9214&search_date=16122026&expected_price_uuid=01a27d6e-475a-8030-283f-4ca886293b04&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=_WJf_bGKnUl8SJEIgA2Q7w&expected_price_source=share&expected_price_currency=rub&expected_price=9214",
@@ -629,7 +611,8 @@
     3058774,
     9066722,
     3834574,
-    3258817
+    3258817,
+    3344508
   ],
   "queue_total": 13
 }
