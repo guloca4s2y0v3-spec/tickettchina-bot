@@ -367,27 +367,13 @@
     {
       "id": "IKT-NHA-2026-12-28-28297",
       "time": 1797412241.6116798
+    },
+    {
+      "id": "SVX-PQC-2026-12-19-37307",
+      "time": 1797414035.679099
     }
   ],
   "queue": [
-    {
-      "flight_number": "1097",
-      "link": "/search/SVX1912PQC1?t=DV17976960001797762600000990SVXNQZPQC_75f428d8cdcc452c000d26882b7cb96b_37307&search_date=16122026&expected_price_uuid=01a27d74-f6ee-8031-236b-a2580c6a0b8b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ueA8nXyGOhzhi3TwFeCJhw&expected_price_source=share&expected_price_currency=rub&expected_price=37309",
-      "origin_airport": "SVX",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-19T16:00:00+05:00",
-      "airline": "WZ",
-      "destination": "PQC",
-      "origin": "SVX",
-      "price": 37309,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 990,
-      "duration_to": 560,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5235",
       "link": "/search/OVB2712NHA1?t=SU17984076001798461900000905OVBIKTCXR_b42eb658982a939da2ac9d5a47c847be_43611&search_date=16122026&expected_price_uuid=01a27d39-52ab-8031-2b12-4143338807f6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sEWUIDzU-4AmW0YJJDhyWQ&expected_price_source=share&expected_price_currency=rub&expected_price=43611",
@@ -642,7 +628,8 @@
     3057625,
     3058774,
     9066722,
-    3834574
+    3834574,
+    3258817
   ],
   "queue_total": 13
 }
