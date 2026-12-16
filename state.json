@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-HRB-2026-12-10-6714",
-      "time": 1796802368.0327275
-    },
-    {
-      "id": "IKT-SHA-2026-12-15-13321",
-      "time": 1796804162.4036617
-    },
-    {
       "id": "KHV-HRB-2026-12-18-7133",
       "time": 1796805939.1100235
     },
@@ -359,28 +351,14 @@
     {
       "id": "MOW-URC-2027-01-05-18477",
       "time": 1797407152.2630308
+    },
+    {
+      "id": "IKT-BJS-2026-12-18-8351",
+      "time": 1797408946.1019578
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6311",
-      "link": "/search/IKT1812BJS1?t=S717975577001797568500000180IKTPKX_3c194216f5d57e757eb67591c1571c17_8351&search_date=16122026&expected_price_uuid=01a27d7a-0991-8031-62d8-cccc2b8ca9df&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=WqKKa6om9fg6lkSbeseDXQ&expected_price_source=share&expected_price_currency=rub&expected_price=8351",
-      "origin_airport": "IKT",
-      "destination_airport": "PKX",
-      "departure_at": "2026-12-18T01:35:00+08:00",
-      "airline": "S7",
-      "destination": "BJS",
-      "origin": "IKT",
-      "price": 8351,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 180,
-      "duration_to": 180,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21
-    },
     {
       "flight_number": "295",
       "link": "/search/YKS1812BJS1?t=SU17975664001797639300001275YKSKHVPKX_50a98b19e16b61ef6c7cb6430a0441ad_18810&search_date=16122026&expected_price_uuid=01a27d0f-da22-8030-a467-fbd11dd6ace4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=w77eJiTBBIEQPfG-eBf5Bg&expected_price_source=share&expected_price_currency=rub&expected_price=18811",
@@ -948,9 +926,10 @@
     3930254,
     84629,
     2587381,
-    8306233
+    8306233,
+    755635
   ],
   "queue_total": 13,
   "vk_date": "2026-12-16",
-  "vk_done": 2
+  "vk_done": 3
 }
