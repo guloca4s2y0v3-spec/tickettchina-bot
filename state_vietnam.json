@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-PQC-2026-12-09-30929",
-      "time": 1796812840.1594293
-    },
-    {
       "id": "PQC-ALA-2026-12-10-9756",
       "time": 1796814638.1586094
     },
@@ -371,28 +367,13 @@
     {
       "id": "PQC-ALA-2026-12-17-9214",
       "time": 1797417635.633712
+    },
+    {
+      "id": "NHA-MOW-2026-12-17-12429",
+      "time": 1797419435.6238146
     }
   ],
   "queue": [
-    {
-      "flight_number": "299",
-      "link": "/search/NHA1712MOW1?t=SU17975265001797552900000680CXRSVO_ccd78d65314cfc8aea4134bd80b17f30_13594&search_date=16122026&expected_price_uuid=01a27d7f-3911-8030-a8e2-72a9d29c2426&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=nERtAwI6Krdr5qait4ZqqA&expected_price_source=share&expected_price_currency=rub&expected_price=13595",
-      "origin_airport": "CXR",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-17T16:55:00+07:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "NHA",
-      "price": 13595,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 680,
-      "duration_to": 680,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "201",
       "link": "/search/PQC1912MOW1?t=9G17977008001797726900000675PQCSVO_6a7d2d65fb646f2e012941f894b05332_18839&search_date=16122026&expected_price_uuid=01a27d7a-8ad2-8030-e125-f78a300addbb&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=wkLkmlyM3TExTpAYtrXUgQ&expected_price_source=share&expected_price_currency=rub&expected_price=18840",
@@ -594,7 +575,8 @@
     3834574,
     3258817,
     3344508,
-    4895888
+    4895888,
+    5077128
   ],
   "queue_total": 13
 }
