@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-IST-2026-12-09-4822",
-      "time": 1796796271.7353017
-    },
-    {
       "id": "BAK-IST-2026-12-09-7037",
       "time": 1796797929.2752318
     },
@@ -423,27 +419,13 @@
     {
       "id": "MOW-AYT-2026-12-17-5000",
       "time": 1797400952.0248675
+    },
+    {
+      "id": "MOW-IST-2026-12-17-7255",
+      "time": 1797402663.2894042
     }
   ],
   "queue": [
-    {
-      "flight_number": "086",
-      "link": "/search/MOW1712IST1?t=2S17974686001797482100000225SVOIST_84aba9bb5761f9ba3c81923280132c84_6495&search_date=16122026&expected_price_uuid=01a27d6e-9f13-8031-2a1a-b3d1e7b2eb98&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OfH2UywnV9SCcAG8ApgyLw&expected_price_source=share&expected_price_currency=rub&expected_price=6495",
-      "origin_airport": "SVO",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-17T00:50:00+03:00",
-      "airline": "2S",
-      "destination": "IST",
-      "origin": "MOW",
-      "price": 6495,
-      "gate": "Southwind",
-      "return_transfers": 0,
-      "duration": 225,
-      "duration_to": 225,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 23.075555555555557
-    },
     {
       "flight_number": "973",
       "link": "/search/KZN2312IST1?t=DP17980206001798038900000305KZNIST_cab737d27479d9b03661bdd9435660b9_5745&search_date=16122026&expected_price_uuid=01a27d6e-1393-8030-eb36-3ecd64fe4f10&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=LBfPZHIY_SzzKtAdbayuVg&expected_price_source=share&expected_price_currency=rub&expected_price=5745",
@@ -1168,7 +1150,8 @@
     60513,
     4562182,
     2413252,
-    87255
+    87255,
+    1819673
   ],
   "vk_date": "2026-12-16",
   "vk_done": 1,
