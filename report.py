@@ -76,13 +76,14 @@ def totals(token, date_from, date_to):
 
 
 def route_name(sub_id, cities):
-    origin, _, destination = sub_id.removeprefix("site_").partition("-")
+    origin, _, destination = sub_id.removeprefix("site_").removesuffix("_cal").partition("-")
     if origin in cities and destination in cities:
         return f"{cities[origin]} – {cities[destination]}"
     return sub_id or "без метки"
 
 
 def source_of(sub_id, turkey_cities):
+    sub_id = sub_id.removesuffix("_cal")  # _cal — клик по кнопке «Проверить на свою дату»
     if sub_id.startswith("site_"):
         return "сайт"
     if any(code in UAE for code in sub_id.split("-")):
@@ -115,11 +116,13 @@ def breakdown(token, date_from, date_to, cities, turkey_cities, limit=7):
     except Exception as e:
         print(f"Разбивка по направлениям недоступна: {e}", file=sys.stderr)
         return {}, []
-    by_source, by_route = {}, {}
+    by_source, by_route = {"_cal": 0}, {}
     for r in rows:
         sub = r.get("sub_id") or ""
         if sub == "TEST":
             continue
+        if sub.endswith("_cal"):
+            by_source["_cal"] += 1
         src = source_of(sub, turkey_cities)
         by_source[src] = by_source.get(src, 0) + 1
         name = route_name(sub, cities) + (" (сайт)" if sub.startswith("site_") else "")
@@ -159,9 +162,11 @@ def build_report(token, cfg, cfg_turkey):
         f"💰 Заработано: <b>{rub(week['paid_profit_rub'])}</b>"
         f" + в обработке {rub(week['processing_profit_rub'])}",
     ]
+    cal = by_source.pop("_cal", 0)
     if by_source:
         lines += ["", "📍 Откуда: " + ", ".join(f"{k} — {v}" for k, v in
                                                sorted(by_source.items(), key=lambda kv: -kv[1]))]
+        lines.append(f"📅 Из них по кнопке «Проверить на свою дату»: {cal}")
     if routes:
         lines += ["", "🏆 <b>Направления:</b>"]
         lines += [f"{i}. {name} — {n}" for i, (name, n) in enumerate(routes, 1)]

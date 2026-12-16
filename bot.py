@@ -207,6 +207,17 @@ def build_link(ticket, links, sub_id=None):
     return url + ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
 
 
+def date_button(ticket, links):
+    """Кнопка под постом «Проверить на свою дату» — страница маршрута на Aviasales с календарём цен.
+    Метка <маршрут>_cal: клики по кнопке видны в Travelpayouts отдельно от ссылки в тексте.
+    Выключить — date_button = false в разделе [links]."""
+    if not links.get("date_button", True):
+        return None
+    o, d = ticket["origin"].lower(), ticket["destination"].lower()
+    url = build_link({**ticket, "link": f"/routes/{o}/{d}"}, links, sub_id=f"{ticket['origin']}-{ticket['destination']}_cal")
+    return {"inline_keyboard": [[{"text": "📅 Проверить на свою дату", "url": url}]]}
+
+
 def format_date(iso):
     d = datetime.fromisoformat(iso)
     return f"{d.day} {MONTHS[d.month - 1]} ({WEEKDAYS[d.weekday()]})"
@@ -328,26 +339,32 @@ def recently_posted(state, days):
     return {p["id"] for p in state["posted"] if p["time"] >= cutoff}
 
 
-def send_telegram(text, chat_id, bot_token):
+def send_telegram(text, chat_id, bot_token, buttons=None):
     url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
-    body = urllib.parse.urlencode({
+    fields = {
         "chat_id": chat_id,
         "text": text,
         "parse_mode": "HTML",
         "disable_web_page_preview": "true",
-    }).encode()
+    }
+    if buttons:
+        fields["reply_markup"] = json.dumps(buttons)
+    body = urllib.parse.urlencode(fields).encode()
     with urllib.request.urlopen(url, data=body, timeout=30) as resp:
         result = json.loads(resp.read().decode("utf-8"))
     if not result.get("ok"):
         raise RuntimeError(f"Telegram: {result}")
 
 
-def send_photo(img, caption, chat_id, bot_token):
+def send_photo(img, caption, chat_id, bot_token, buttons=None):
     """Фото с подписью (HTML). multipart собираем вручную, чтобы не тянуть requests."""
     boundary = "----tickettchina" + str(int(time.time() * 1000))
     crlf = "\r\n"
     body = b""
-    for name, value in (("chat_id", chat_id), ("caption", caption), ("parse_mode", "HTML")):
+    fields = [("chat_id", chat_id), ("caption", caption), ("parse_mode", "HTML")]
+    if buttons:
+        fields.append(("reply_markup", json.dumps(buttons)))
+    for name, value in fields:
         body += (f"--{boundary}{crlf}Content-Disposition: form-data; name=\"{name}\"{crlf}{crlf}"
                  f"{value}{crlf}").encode("utf-8")
     body += (f"--{boundary}{crlf}Content-Disposition: form-data; name=\"photo\"; "
@@ -541,9 +558,9 @@ def main():
                 print(f"Картинка: {out}")
             return
         if img:
-            send_photo(img, text, chat_id or channel, bot_token)
+            send_photo(img, text, chat_id or channel, bot_token, date_button(ticket, cfg["links"]))
         else:
-            send_telegram(text, chat_id or channel, bot_token)
+            send_telegram(text, chat_id or channel, bot_token, date_button(ticket, cfg["links"]))
         state["posted"].append({"id": ticket_id(ticket), "time": time.time()})
         skip.add(ticket_id(ticket))
         maybe_vk(ticket, img, index)
