@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NQZ-URC-2026-12-21-7397",
-      "time": 1796809542.8074439
-    },
-    {
       "id": "MOW-BJS-2026-12-11-16934",
       "time": 1796811343.3171518
     },
@@ -355,28 +351,14 @@
     {
       "id": "ALA-URC-2026-12-22-8560",
       "time": 1797412542.2778738
+    },
+    {
+      "id": "OVB-BJS-2027-01-05-20432",
+      "time": 1797414345.8641984
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "5235",
-      "link": "/search/OVB0501BJS1?t=S717991852001799292600001730OVBIKTPKX_e408f9f482f225ff81dc3f8efc546fbc_20503&search_date=16122026&expected_price_uuid=01a27d63-5c2c-8030-275f-c860a0429cf9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xqrQewIXasokxcJihNd2NQ&expected_price_source=share&expected_price_currency=rub&expected_price=20504",
-      "origin_airport": "OVB",
-      "destination_airport": "PKX",
-      "departure_at": "2027-01-05T21:40:00+07:00",
-      "airline": "S7",
-      "destination": "BJS",
-      "origin": "OVB",
-      "price": 20504,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 1730,
-      "duration_to": 320,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "5430",
       "link": "/search/KHV1812BJS1?t=SU17976351001797639300000190KHVPKX_20085d855889813c3c871f98c7d58f45_9315&search_date=16122026&expected_price_uuid=01a27d7d-9bca-8031-6023-99c4cd2882aa&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=A_crUjN2Z-qxmOncbVadDQ&expected_price_source=share&expected_price_currency=rub&expected_price=9315",
@@ -893,7 +875,8 @@
     8306233,
     755635,
     4948299,
-    7598498
+    7598498,
+    1655504
   ],
   "queue_total": 13,
   "vk_date": "2026-12-16",
