@@ -207,6 +207,34 @@ def build_link(ticket, links, sub_id=None):
     return url + ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
 
 
+def tours_button(ticket, cfg):
+    """Вторая кнопка под постом — горящие туры в страну канала (Travelata через Travelpayouts).
+    Раздел [tours] в файле канала: enabled, url, text, ad_label и campaign_id + p из ссылки
+    генератора Travelpayouts. У обратных билетов (домой) кнопки нет."""
+    tours = cfg.get("tours", {})
+    if not tours.get("enabled") or ticket.get("reverse"):
+        return None
+    links = cfg["links"]
+    params = {"campaign_id": tours["campaign_id"], "marker": links["marker"], "p": tours["p"],
+              "trs": links["trs"], "sub_id": f"{ticket['origin']}-{ticket['destination']}_tour"}
+    if tours.get("erid"):
+        params["erid"] = tours["erid"]
+    params["u"] = tours["url"]
+    return {"text": tours["text"], "url": "https://tp.media/r?" + urllib.parse.urlencode(params)}
+
+
+def post_buttons(ticket, cfg):
+    """Кнопки под постом: «Проверить на свою дату» и (если включено) туры — каждая на своей строке."""
+    rows = []
+    date = date_button(ticket, cfg["links"])
+    if date:
+        rows += date["inline_keyboard"]
+    tour = tours_button(ticket, cfg)
+    if tour:
+        rows.append([tour])
+    return {"inline_keyboard": rows} if rows else None
+
+
 def date_button(ticket, links):
     """Кнопка под постом «Проверить на свою дату» — страница маршрута на Aviasales с календарём цен.
     Метка <маршрут>_cal: клики по кнопке видны в Travelpayouts отдельно от ссылки в тексте.
@@ -265,6 +293,8 @@ def format_post(ticket, cfg, sub_id=None):
     labels = [cfg["links"].get("ad_label")]
     if show_hotels:
         labels.append(cfg["links"].get("hotels_ad_label"))
+    if tours_button(ticket, cfg):
+        labels.append(cfg["tours"].get("ad_label"))
     labels = [label for label in labels if label]
     if labels:
         lines += ["", "<i>" + "\n".join(labels) + "</i>"]
@@ -558,9 +588,9 @@ def main():
                 print(f"Картинка: {out}")
             return
         if img:
-            send_photo(img, text, chat_id or channel, bot_token, date_button(ticket, cfg["links"]))
+            send_photo(img, text, chat_id or channel, bot_token, post_buttons(ticket, cfg))
         else:
-            send_telegram(text, chat_id or channel, bot_token, date_button(ticket, cfg["links"]))
+            send_telegram(text, chat_id or channel, bot_token, post_buttons(ticket, cfg))
         state["posted"].append({"id": ticket_id(ticket), "time": time.time()})
         skip.add(ticket_id(ticket))
         maybe_vk(ticket, img, index)

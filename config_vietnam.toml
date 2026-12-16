@@ -96,6 +96,17 @@ hotels_ad_label = "Реклама. ООО «Бронирование гости�
 ad_label = "Реклама. Go Travel Un Limited, ИНН 9909520797. erid: 2Vtzqx5PLYd"
 
 # Города. Ключ — IATA-код города, значение — название для поста.
+[tours]
+# Вторая кнопка под постом — горящие туры (Travelata через Travelpayouts). У обратных билетов её нет.
+# campaign_id и p — из ссылки генератора Travelpayouts на Travelata, erid и ad_label — из кабинета.
+enabled = false
+url = "https://travelata.ru/tury/vietnam"
+text = "🏝 Дешёвые туры во Вьетнам"
+campaign_id = 0
+p = 0
+erid = ""
+ad_label = ""
+
 [cities]
 MOW = "Москва"
 LED = "Санкт-Петербург"
