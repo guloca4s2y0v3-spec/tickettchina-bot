@@ -419,28 +419,13 @@
     {
       "id": "IST-MOW-2026-12-26-3607",
       "time": 1797418878.4264257
+    },
+    {
+      "id": "AYT-MOW-2026-12-31-4979",
+      "time": 1797420659.0898583
     }
   ],
   "queue": [
-    {
-      "flight_number": "860",
-      "link": "/search/AYT3112MOW1?t=DP17987250001798742400000290AYTVKO_3e720903c4700d837b9f2b5efed23f27_4990&search_date=16122026&expected_price_uuid=01a27d6f-80d4-8030-a276-465b2574d1f6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2dW41kgjKAtyLG-X2bDjGA&expected_price_source=share&expected_price_currency=rub&expected_price=4990",
-      "origin_airport": "AYT",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-31T13:50:00+03:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "AYT",
-      "price": 4990,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 290,
-      "duration_to": 290,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "181",
       "link": "/search/IST1501BAK1?t=VF17999988001800012900000175SAWGYD_6d1ec9bd8836bee171e586d5aa75a267_6607&search_date=15122026&expected_price_uuid=01a27c14-c9ff-8031-2008-752727ccb88e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D_wNfoZZUbvT46ClYGmrSg&expected_price_source=share&expected_price_currency=rub&expected_price=6607",
@@ -993,7 +978,8 @@
     4386314,
     3550677,
     1618197,
-    630773
+    630773,
+    538791
   ],
   "vk_date": "2026-12-16",
   "vk_done": 4,
