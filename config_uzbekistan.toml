@@ -1,0 +1,181 @@
+# Настройки бота для канала @bilety_v_uzbekistan (бот @biletyvuzbekistan_bot)
+
+[telegram]
+# Канал, куда публиковать. Бот должен быть администратором канала с правом публикации.
+chat_id = "@bilety_v_uzbekistan"
+# Переменная окружения с токеном бота этого канала (бот канала Узбекистана)
+bot_token_env = "UZBEKISTAN_BOT_TOKEN"
+# Где помнить, что уже опубликовано
+state_file = "state_uzbekistan.json"
+
+[search]
+currency = "rub"
+# true — цена в одну сторону, false — туда-обратно
+one_way = true
+# Вылеты от сегодня и на сколько дней вперёд
+days_ahead = 30
+# Только прямые рейсы
+direct_only = false
+# Максимум пересадок (0 — только прямые)
+max_transfers = 1
+
+[posting]
+# Всего постов в день (без обратных)
+posts_per_run = 8
+# Из них самых дешёвых по всем направлениям сразу
+cheapest_count = 3
+# Плюс самый дешёвый билет из каждого из этих городов, если из него ещё нет билета в топе.
+# Анализ 16.12.2026 (research/uzbekistan_report.txt): Узбекистан больше всего ищут из Москвы,
+# Петербурга, Казани, Новосибирска и Екатеринбурга.
+featured_origins = ["MOW", "LED", "KZN", "OVB", "SVX"]
+# Плюс N самых популярных маршрутов из стран СНГ (не больше одного из города).
+# Билеты из Алматы и Астаны и так самые дешёвые — часто попадают в «самые дешёвые».
+cis_count = 1
+cis_origins = ["ALA", "NQZ", "BSZ", "MSQ"]
+popularity = "searches"
+# Обратные билеты (из Узбекистана в Россию) — для этого канала очень важны:
+# люди летят домой и обратно на работу, и билеты оттуда дешёвые (Самарканд — Москва от 2 900 ₽).
+reverse_count = 5
+reverse_max_per_city = 2
+# Часы публикаций по Москве: с 9:25 до 15:55 (запуски в :25 и :55, по посту за раз)
+hours = [9, 16]
+# Не повторять тот же билет (направление + дата вылета + цена) N дней. 0 — не проверять.
+skip_same_ticket_days = 7
+
+[card]
+# Картинка к каждому посту (card.py). Тест: python bot.py --config config_uzbekistan.toml --card --chat ID
+enabled = true
+
+# Фон — фото города, куда летим (у обратного билета — домашний город, список в card.py).
+# Для городов без своих фото на Pixabay — общие виды Узбекистана; для Ургенча — Хива (30 км от аэропорта).
+# Города нет ни здесь, ни в card.py — фото неба.
+city_photos = true
+
+# Темы поиска на Pixabay (на английском).
+[card.photos]
+TAS = ["tashkent", "tashkent uzbekistan", "tashkent mosque", "tashkent city", "uzbekistan mosque", "uzbekistan"]
+SKD = ["samarkand", "registan", "samarkand uzbekistan", "bibi khanym", "shah i zinda", "gur e amir"]
+BHK = ["bukhara", "bukhara uzbekistan", "kalyan minaret", "bukhara mosque", "uzbekistan"]
+UGC = ["khiva", "khiva uzbekistan", "itchan kala", "khiva minaret", "uzbekistan"]
+NMA = ["uzbekistan", "uzbekistan mosque", "uzbekistan mountains", "uzbekistan city"]
+FEG = ["fergana", "uzbekistan", "uzbekistan mountains", "uzbekistan mosque"]
+AZN = ["uzbekistan", "uzbekistan mosque", "uzbekistan city", "uzbekistan bazaar"]
+TMJ = ["uzbekistan", "uzbekistan mosque", "uzbekistan desert", "uzbekistan city"]
+NCU = ["nukus", "uzbekistan", "uzbekistan desert", "aral sea", "uzbekistan mosque"]
+KSQ = ["uzbekistan", "uzbekistan mosque", "uzbekistan city", "uzbekistan architecture"]
+
+# Фото подходит, только если в его тегах есть одно из этих слов — чтобы не попадали чужие места
+[card.photo_tags]
+TAS = ["tashkent", "uzbekistan"]
+SKD = ["samarkand", "registan", "uzbekistan"]
+BHK = ["bukhara", "uzbekistan"]
+UGC = ["khiva", "uzbekistan"]
+NMA = ["uzbekistan"]
+FEG = ["fergana", "uzbekistan"]
+AZN = ["uzbekistan"]
+TMJ = ["uzbekistan"]
+NCU = ["nukus", "aral", "uzbekistan"]
+KSQ = ["uzbekistan"]
+
+[links]
+# Партнёрский marker Travelpayouts. Пусто — ссылки без партнёрки.
+marker = "794600"
+# Добавлять к marker метку направления (794600.MOW-DXB) — видно в статистике Travelpayouts
+sub_id_per_route = true
+# Номер проекта в Travelpayouts: ссылки идут через tp.media, и партнёрка считает клики
+trs = 590120
+# Токен маркировки рекламы (erid) из кабинета Travelpayouts
+erid = "2Vtzqx5PLYd"
+# Ссылка на отели (Островок через Travelpayouts) — цитатой под ссылкой на билет.
+# Пусто — не добавлять. Для Узбекистана выключено: летят в основном домой, к семье.
+hotels_url = ""
+hotels_text = "Отели тут"
+# Маркировка рекламы Островка — добавляется, только когда в посте есть ссылка на отели
+hotels_ad_label = "Реклама. ООО «Бронирование гостиниц», ИНН 7703389880. erid: 2VtzqxcX5Ts"
+# Строка о рекламе в конце поста. Пусто — не добавлять.
+ad_label = "Реклама. Go Travel Un Limited, ИНН 9909520797. erid: 2Vtzqx5PLYd"
+
+# Города. Ключ — IATA-код города, значение — название для поста.
+# Города. Ключ — IATA-код города, значение — название для поста.
+[cities]
+MOW = "Москва"
+LED = "Санкт-Петербург"
+KZN = "Казань"
+SVX = "Екатеринбург"
+OVB = "Новосибирск"
+KRR = "Краснодар"
+AER = "Сочи"
+UFA = "Уфа"
+KUF = "Самара"
+KJA = "Красноярск"
+KGD = "Калининград"
+PEE = "Пермь"
+CEK = "Челябинск"
+MRV = "Минеральные Воды"
+TJM = "Тюмень"
+GOJ = "Нижний Новгород"
+VOG = "Волгоград"
+OMS = "Омск"
+SGC = "Сургут"
+VVO = "Владивосток"
+IKT = "Иркутск"
+KHV = "Хабаровск"
+YKS = "Якутск"
+GSV = "Саратов"
+ASF = "Астрахань"
+NJC = "Нижневартовск"
+NUX = "Новый Уренгой"
+HMA = "Ханты-Мансийск"
+MCX = "Махачкала"
+ALA = "Алматы"
+NQZ = "Астана"
+MSQ = "Минск"
+BSZ = "Бишкек"
+TAS = "Ташкент"
+SKD = "Самарканд"
+NMA = "Наманган"
+FEG = "Фергана"
+UGC = "Ургенч"
+BHK = "Бухара"
+AZN = "Андижан"
+TMJ = "Термез"
+NCU = "Нукус"
+KSQ = "Карши"
+
+# Откуда — куда. Города вылета: все, откуда Узбекистан есть в рейтинге поисков (анализ 16.12.2026).
+# Навои убран: почти нет билетов и нет прямых рейсов. Из 5 главных городов — все 10 городов Узбекистана,
+# из остальных — 5 самых популярных (иначе первый запуск дня идёт дольше 15 минут).
+[routes]
+MOW = ["TAS", "SKD", "NMA", "FEG", "UGC", "BHK", "AZN", "TMJ", "NCU", "KSQ"]
+LED = ["TAS", "SKD", "NMA", "FEG", "UGC", "BHK", "AZN", "TMJ", "NCU", "KSQ"]
+KZN = ["TAS", "SKD", "NMA", "FEG", "UGC", "BHK", "AZN", "TMJ", "NCU", "KSQ"]
+SVX = ["TAS", "SKD", "NMA", "FEG", "UGC", "BHK", "AZN", "TMJ", "NCU", "KSQ"]
+OVB = ["TAS", "SKD", "NMA", "FEG", "UGC", "BHK", "AZN", "TMJ", "NCU", "KSQ"]
+KRR = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+AER = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+UFA = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+KUF = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+KJA = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+KGD = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+PEE = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+CEK = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+MRV = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+TJM = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+GOJ = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+VOG = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+OMS = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+SGC = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+VVO = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+IKT = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+KHV = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+YKS = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+GSV = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+ASF = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+NJC = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+NUX = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+HMA = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+MCX = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+ALA = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+NQZ = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+MSQ = ["TAS", "SKD", "NMA", "FEG", "UGC"]
+BSZ = ["TAS", "SKD", "NMA", "FEG", "UGC"]

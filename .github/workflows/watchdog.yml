@@ -40,6 +40,10 @@ jobs:
             config: config_vietnam.toml
             state: state_vietnam.json
             group: post-vietnam
+          - channel: "@bilety_v_uzbekistan"
+            config: config_uzbekistan.toml
+            state: state_uzbekistan.json
+            group: post-uzbekistan
     # Та же группа, что у воркфлоу канала: не запускаемся одновременно с обычной публикацией
     concurrency:
       group: ${{ matrix.group }}
@@ -84,6 +88,7 @@ jobs:
           UAE_BOT_TOKEN: ${{ secrets.UAE_BOT_TOKEN }}
           THAI_BOT_TOKEN: ${{ secrets.THAI_BOT_TOKEN }}
           VIETNAM_BOT_TOKEN: ${{ secrets.VIETNAM_BOT_TOKEN }}
+          UZBEKISTAN_BOT_TOKEN: ${{ secrets.UZBEKISTAN_BOT_TOKEN }}
           ADMIN_CHAT_ID: ${{ secrets.ADMIN_CHAT_ID }}
         run: python bot.py --config ${{ matrix.config }} --next
       - name: Сохранить опубликованные билеты

@@ -28,6 +28,12 @@ PROFITS = ["paid_profit_rub", "processing_profit_rub"]
 UAE = {"DXB", "AUH", "SHJ", "RKT"}  # города ОАЭ — для разбивки по каналам
 THAI = {"BKK", "HKT", "UTP", "KBV", "USM", "CNX"}  # города Таиланда
 VIETNAM = {"NHA", "PQC", "SGN", "HAN", "DAD"}  # города Вьетнама
+# Узбекистан: маршрут канала — когда оба города из настроек канала (Ташкент встречается и как город
+# вылета в Турцию и Вьетнам, поэтому одного кода мало)
+UZBEKISTAN = {"TAS", "SKD", "NMA", "FEG", "UGC", "BHK", "AZN", "TMJ", "NCU", "KSQ"}
+UZ_ALL = UZBEKISTAN | {"MOW", "LED", "KZN", "SVX", "OVB", "KRR", "AER", "UFA", "KUF", "KJA", "KGD", "PEE", "CEK",
+                       "MRV", "TJM", "GOJ", "VOG", "OMS", "SGC", "VVO", "IKT", "KHV", "YKS", "GSV", "ASF",
+                       "NJC", "NUX", "HMA", "MCX", "ALA", "NQZ", "MSQ", "BSZ"}
 
 
 def tp_request(url, token, body=None):
@@ -85,6 +91,9 @@ def source_of(sub_id, turkey_cities):
         return "Таиланд"
     if any(code in VIETNAM for code in sub_id.split("-")):
         return "Вьетнам"
+    codes = sub_id.split("-")
+    if any(c in UZBEKISTAN for c in codes) and all(c in UZ_ALL for c in codes):
+        return "Узбекистан"
     if sub_id == "TURK" or any(code in turkey_cities and code not in ("MOW", "LED", "KZN", "SVX", "OVB")
                                for code in sub_id.split("-")):
         return "Турция"
@@ -134,7 +143,8 @@ def build_report(token, cfg, cfg_turkey):
     cities = {**cfg_turkey["cities"], **cfg["cities"], "DXB": "Дубай", "AUH": "Абу-Даби", "SHJ": "Шарджа",
               "BKK": "Бангкок", "HKT": "Пхукет", "UTP": "Паттайя", "KBV": "Краби", "USM": "Самуи",
               "CNX": "Чиангмай", "NHA": "Нячанг", "PQC": "Фукуок", "SGN": "Хошимин",
-              "HAN": "Ханой", "DAD": "Дананг", "VVO": "Владивосток", "IKT": "Иркутск", "KHV": "Хабаровск", "BAX": "Барнаул"}
+              "HAN": "Ханой", "DAD": "Дананг", "NMA": "Наманган", "FEG": "Фергана",
+              "UGC": "Ургенч", "BHK": "Бухара", "AZN": "Андижан", "TMJ": "Термез", "NCU": "Нукус", "KSQ": "Карши", "VVO": "Владивосток", "IKT": "Иркутск", "KHV": "Хабаровск", "BAX": "Барнаул"}
     by_source, routes = breakdown(token, date_from, date_to, cities, cfg_turkey["cities"])
 
     period = f"{datetime.fromisoformat(date_from):%d.%m} – {datetime.fromisoformat(date_to):%d.%m}"
