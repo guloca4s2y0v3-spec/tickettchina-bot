@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-TAS-2026-12-20-12142",
-      "time": 1796816140.9314704
-    },
-    {
       "id": "SHJ-TAS-2026-12-13-11515",
       "time": 1796817941.3462787
     },
@@ -359,28 +355,13 @@
     {
       "id": "AUH-MOW-2026-12-31-7498",
       "time": 1797419138.5099633
+    },
+    {
+      "id": "DXB-TAS-2026-12-20-12137",
+      "time": 1797420946.4267037
     }
   ],
   "queue": [
-    {
-      "flight_number": "902",
-      "link": "/search/DXB3112TAS1?t=HH17987382001798756200000240DWCTAS_378bc8fafbea48ac5be0325679240a80_12136&search_date=16122026&expected_price_uuid=01a27cb5-413d-8031-2ba8-5abd5f9efc2c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=kw1eG6EongYO7h_nrsfJYA&expected_price_source=share&expected_price_currency=rub&expected_price=12137",
-      "origin_airport": "DWC",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-31T17:30:00+04:00",
-      "airline": "HH",
-      "destination": "TAS",
-      "origin": "DXB",
-      "price": 12137,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 240,
-      "duration_to": 240,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "273",
       "link": "/search/SHJ0601TAS1?t=G917992218001799239800000240SHJTAS_0f3bb38185f199fb9f6e33c1ed4dc89f_16318&search_date=14122026&expected_price_uuid=01a27529-224c-8030-687d-e953eb5bdde1&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jWbdupYGH58nKkHMJUYMtA&expected_price_source=share&expected_price_currency=rub&expected_price=16317",
