@@ -674,6 +674,9 @@ def build(out, token, origins, use_cache):
 
     shutil.copy(HERE / "style.css", out / "style.css")
     shutil.copytree(HERE / "assets", out / "assets")
+    # Файлы подтверждения для Яндекс Вебмастера и Google (yandex_*.html, google*.html) — в корень сайта
+    for f in (HERE / "static").glob("*") if (HERE / "static").exists() else []:
+        shutil.copy(f, out / f.name)
     (out / "favicon.svg").write_text(FAVICON, encoding="utf-8")
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
