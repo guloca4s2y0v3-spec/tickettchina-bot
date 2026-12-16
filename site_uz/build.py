@@ -31,7 +31,7 @@ CHANNEL = "bilety_v_uzbekistan"
 INDEXNOW_KEY = "3f9a62d0c4b84e1a8b7d5c2e6a90f137"
 CONFIG = HERE.parent / "config_uzbekistan.toml"
 # Номер счётчика Яндекс Метрики; пусто — без счётчика
-METRIKA_ID = ""
+METRIKA_ID = "115144915"
 CACHE = HERE.parent / "_cache_uz.json"
 
 # Обратные билеты — домой в Россию: из каких городов Узбекистана и в какие города
