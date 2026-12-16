@@ -92,15 +92,17 @@ def post(cfg, post_html, img=None, delayed=False):
     try:
         params["message"] = to_text(post_html, cfg["telegram"]["chat_id"], utoken, group_token)
         if img:
-            for attempt in range(3):  # ВК иногда разово отвечает 500 или пустым фото
+            # ВК часто разово отвечает 500/405 или пустым фото («photo is undefined») — со 2–4-й попытки
+            # обычно проходит. Каждая попытка берёт новый адрес загрузки.
+            for attempt in range(6):
                 try:
                     params["attachments"] = upload_photo(img, gid, utoken)
                     break
                 except Exception as e:
-                    if attempt == 2 or "Flood control" in str(e):
+                    if attempt == 5 or "Flood control" in str(e):
                         raise
-                    print(f"ВК: фото не загрузилось ({e}), повтор", file=sys.stderr)
-                    time.sleep(20)
+                    print(f"ВК: фото не загрузилось ({e}), повтор {attempt + 2}/6", file=sys.stderr)
+                    time.sleep(10)
         post_id = call("wall.post", utoken, **params)["post_id"]
     except Exception as e:
         # Ключ пользователя не сработал — публикуем хотя бы текст ключом сообщества
