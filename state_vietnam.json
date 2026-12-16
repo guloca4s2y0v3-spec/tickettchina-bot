@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BSZ-PQC-2026-12-10-16104",
-      "time": 1796802045.5301743
-    },
-    {
       "id": "OVB-PQC-2026-12-12-22785",
       "time": 1796803880.4910152
     },
@@ -371,27 +367,13 @@
     {
       "id": "NQZ-PQC-2026-12-20-24780",
       "time": 1797406837.7604349
+    },
+    {
+      "id": "ALA-PQC-2026-12-16-18170",
+      "time": 1797408641.2277765
     }
   ],
   "queue": [
-    {
-      "flight_number": "5324",
-      "link": "/search/ALA1612PQC1?t=DV17974620001797494400000420ALAPQC_3e16c53a99e953307a3c3305ce177db2_18169&search_date=16122026&expected_price_uuid=01a27d71-be15-8040-6b58-f2769bc4d5c5&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=TDhFTkB2DEWejKtiLE0YfQ&expected_price_source=share&expected_price_currency=rub&expected_price=18170",
-      "origin_airport": "ALA",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-16T23:00:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "ALA",
-      "price": 18170,
-      "gate": "AviaOperator",
-      "return_transfers": 0,
-      "duration": 420,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.774942528735632
-    },
     {
       "flight_number": "5723",
       "link": "/search/OVB1401HAN1?t=S717999694001800151500003035OVBPKXHAN_35b4fa39f85bf8d509a4ddc83667af3f_27835&search_date=15122026&expected_price_uuid=01a27b22-bf8b-8031-6677-1ccd7056eebd&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=c5sQIwO5-ipf-8jLhTgTjg&expected_price_source=share&expected_price_currency=rub&expected_price=27835",
@@ -697,7 +679,8 @@
     4639073,
     3371627,
     4690661,
-    3057625
+    3057625,
+    3058774
   ],
   "queue_total": 13
 }
