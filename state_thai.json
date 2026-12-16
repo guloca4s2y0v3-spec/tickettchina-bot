@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-BKK-2026-12-19-19450",
-      "time": 1796800842.339921
-    },
-    {
       "id": "OVB-BKK-2026-12-14-28410",
       "time": 1796802648.4486773
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-KBV-2026-12-19-25954",
       "time": 1797403852.2955034
+    },
+    {
+      "id": "ALA-BKK-2027-01-12-19372",
+      "time": 1797405644.4212015
     }
   ],
   "queue": [
-    {
-      "flight_number": "865",
-      "link": "/search/ALA1201BKK1?t=XJ17997132001799744700000405ALADMK_9be0e314fcfb2b6e8fddd0770abc4eac_19373&search_date=16122026&expected_price_uuid=01a27d2d-b05b-8030-ab77-715641fe12c5&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-wrJLJk0Vpw6i7QVq93KUw&expected_price_source=share&expected_price_currency=rub&expected_price=19373",
-      "origin_airport": "ALA",
-      "destination_airport": "DMK",
-      "departure_at": "2027-01-12T00:20:00+06:00",
-      "airline": "XJ",
-      "destination": "BKK",
-      "origin": "ALA",
-      "price": 19373,
-      "gate": "Kiwi.com",
-      "return_transfers": 0,
-      "duration": 405,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.569923371647509
-    },
     {
       "flight_number": "8004",
       "link": "/search/MOW1201HKT1?t=CZ17997957001799877300001120SVOCANHKT_655f9a24f4d5afbd3ba95d4656c56572_26839&search_date=16122026&expected_price_uuid=01a27d81-fabb-8030-6d63-1faa89b60f2d&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=VHDsg2yct26ax9eKKaJiaA&expected_price_source=share&expected_price_currency=rub&expected_price=26840",
