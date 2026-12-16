@@ -256,7 +256,8 @@ def format_price(price, currency):
     return f"{price:,}".replace(",", " ") + f" {sign}"
 
 
-def format_post(ticket, cfg, sub_id=None):
+def format_post(ticket, cfg, sub_id=None, buttons=True):
+    """buttons=False — для ВК: там кнопок под постом нет, поэтому и пометки о рекламе туров не нужно."""
     cities = cfg["cities"]
     origin = cities.get(ticket["origin"], ticket["origin"])
     destination = cities.get(ticket["destination"], ticket["destination"])
@@ -293,7 +294,7 @@ def format_post(ticket, cfg, sub_id=None):
     labels = [cfg["links"].get("ad_label")]
     if show_hotels:
         labels.append(cfg["links"].get("hotels_ad_label"))
-    if tours_button(ticket, cfg):
+    if buttons and tours_button(ticket, cfg):
         labels.append(cfg["tours"].get("ad_label"))
     labels = [label for label in labels if label]
     if labels:
@@ -551,7 +552,7 @@ def main():
 
     def vk_text(ticket):
         # Отдельная метка vk_, чтобы продажи из ВК были видны в Travelpayouts отдельно
-        return format_post(ticket, cfg, sub_id=f"vk_{ticket['origin']}-{ticket['destination']}")
+        return format_post(ticket, cfg, sub_id=f"vk_{ticket['origin']}-{ticket['destination']}", buttons=False)
 
     def maybe_vk(ticket, img, index):
         """Часть постов дня — в сообщество ВК, равномерно по очереди. Сбой ВК не мешает Telegram."""
