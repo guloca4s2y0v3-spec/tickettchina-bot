@@ -389,30 +389,51 @@ def pick_tickets(cfg, skip, tp_token):
                     ticket["popularity"] = route_score.get((origin, destination), 0)
                 candidates.append(ticket)
 
+    # Не больше N постов в один город назначения за день (max_per_destination; 0 — без ограничения),
+    # чтобы в канале были разные города, а не только самый дешёвый
+    cap = posting.get("max_per_destination", 0)
+    chosen = []
+
+    def fits(t):
+        return not cap or sum(c["destination"] == t["destination"] for c in chosen) < cap
+
     # Сначала самые дешёвые по всем направлениям сразу
     candidates.sort(key=lambda t: t["price"])
-    cheap = candidates[: posting["cheapest_count"]]
+    cheap = []
+    for t in candidates:
+        if len(cheap) >= posting["cheapest_count"]:
+            break
+        if fits(t):
+            cheap.append(t)
+            chosen.append(t)
     rest = []
     # Обязательно: самый дешёвый из Москвы и Петербурга
     for origin in posting.get("featured_origins", []):
         if any(t["origin"] == origin for t in cheap + rest):
             continue
-        best = next((t for t in candidates if t["origin"] == origin), None)
+        best = next((t for t in candidates if t["origin"] == origin and fits(t)), None)
         if best:
             rest.append(best)
+            chosen.append(best)
     # Обязательно: самые популярные маршруты из СНГ, не больше одного из города
     cis = set(posting.get("cis_origins", []))
     cities_taken = {t["origin"] for t in cheap + rest if t["origin"] in cis}
     for t in sorted((t for t in candidates if t["origin"] in cis), key=lambda t: t["popularity"], reverse=True):
         if len(cities_taken) >= posting.get("cis_count", 0):
             break
-        if t["origin"] not in cities_taken:
+        if t["origin"] not in cities_taken and fits(t):
             rest.append(t)
+            chosen.append(t)
             cities_taken.add(t["origin"])
     # Остальное — самые популярные направления
     popular = sorted((t for t in candidates if t not in cheap and t not in rest),
                      key=lambda t: t["popularity"], reverse=True)
-    rest += popular[: max(posting["posts_per_run"] - len(cheap) - len(rest), 0)]
+    for t in popular:
+        if len(cheap) + len(rest) >= posting["posts_per_run"]:
+            break
+        if fits(t):
+            rest.append(t)
+            chosen.append(t)
     # Дешёвые вперемешку с популярными, чтобы самые выгодные не шли подряд
     rest.sort(key=lambda t: t["price"])
     top = [t for pair in zip_longest(cheap, rest) for t in pair if t]
