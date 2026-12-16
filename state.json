@@ -355,28 +355,14 @@
     {
       "id": "NQZ-URC-2026-12-19-7567",
       "time": 1797405344.9016368
+    },
+    {
+      "id": "MOW-URC-2027-01-05-18477",
+      "time": 1797407152.2630308
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "1004",
-      "link": "/search/MOW0501URC1?t=DV17991756001799290500001615VKOCITURC_7f870c57c5f6e26e5256b0d240fe8590_18337&search_date=16122026&expected_price_uuid=01a27c65-976f-8031-6968-eee940153273&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=vogX64vmNDC3kA4jzVMfNg&expected_price_source=share&expected_price_currency=rub&expected_price=18340",
-      "origin_airport": "VKO",
-      "destination_airport": "URC",
-      "departure_at": "2027-01-05T19:00:00+03:00",
-      "airline": "DV",
-      "destination": "URC",
-      "origin": "MOW",
-      "price": 18340,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1615,
-      "duration_to": 375,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21
-    },
     {
       "flight_number": "6311",
       "link": "/search/IKT1812BJS1?t=S717975577001797568500000180IKTPKX_3c194216f5d57e757eb67591c1571c17_8351&search_date=16122026&expected_price_uuid=01a27d7a-0991-8031-62d8-cccc2b8ca9df&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=WqKKa6om9fg6lkSbeseDXQ&expected_price_source=share&expected_price_currency=rub&expected_price=8351",
@@ -961,7 +947,8 @@
     5538927,
     3930254,
     84629,
-    2587381
+    2587381,
+    8306233
   ],
   "queue_total": 13,
   "vk_date": "2026-12-16",
