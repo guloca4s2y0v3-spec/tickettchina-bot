@@ -363,27 +363,13 @@
     {
       "id": "ALA-BKK-2027-01-12-19372",
       "time": 1797405644.4212015
+    },
+    {
+      "id": "MOW-HKT-2027-01-11-31696",
+      "time": 1797407444.7128584
     }
   ],
   "queue": [
-    {
-      "flight_number": "8004",
-      "link": "/search/MOW1201HKT1?t=CZ17997957001799877300001120SVOCANHKT_655f9a24f4d5afbd3ba95d4656c56572_26839&search_date=16122026&expected_price_uuid=01a27d81-fabb-8030-6d63-1faa89b60f2d&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=VHDsg2yct26ax9eKKaJiaA&expected_price_source=share&expected_price_currency=rub&expected_price=26840",
-      "origin_airport": "SVO",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-12T23:15:00+03:00",
-      "airline": "CZ",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 26840,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1120,
-      "duration_to": 995,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 27.4383908045977
-    },
     {
       "flight_number": "6245",
       "link": "/search/VVO1201HKT1?t=9C17997132001799759700000955VVOPVGHKT_dc0845a60a434b81b6083673831042f7_20114&search_date=16122026&expected_price_uuid=01a27d63-f807-8030-68a0-77fdbe6c6927&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ok0yhR-LLER6sh8SQj6vqg&expected_price_source=share&expected_price_currency=rub&expected_price=20115",
