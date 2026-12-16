@@ -76,6 +76,17 @@ hotels_ad_label = "Реклама. ООО «Бронирование гости�
 ad_label = "Реклама. Go Travel Un Limited, ИНН 9909520797. erid: 2Vtzqx5PLYd"
 
 # Города. Ключ — IATA-код города, значение — название для поста.
+[tours]
+# Вторая кнопка под постом — горящие туры (Travelata через Travelpayouts). У обратных билетов её нет.
+# campaign_id и p — из ссылки Travelpayouts на Travelata, erid и ad_label — маркировка рекламы.
+enabled = true
+url = "https://travelata.ru/tury/uae"
+text = "🏝 Дешёвые туры в ОАЭ"
+campaign_id = 18
+p = 771
+erid = "2Vtzquk9CNk"
+ad_label = "Реклама. ООО «Травелата», ИНН 7705956888. erid: 2Vtzquk9CNk"
+
 [cities]
 MOW = "Москва"
 LED = "Санкт-Петербург"
