@@ -5,3 +5,5 @@ preview_*.jpg
 _site/
 _site_vn*/
 _cache_vn.json
+_site_uz*/
+_cache_uz.json

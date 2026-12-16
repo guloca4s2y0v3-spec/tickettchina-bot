@@ -1,0 +1,254 @@
+/* bilety-v-uzbekistan.ru — «самаркандская мозаика»: лазурь куполов, бирюза изразцов, золото */
+@font-face { font-family: "Onest"; font-weight: 400; font-display: swap; src: url(/assets/fonts/onest-cyrillic-400.woff2) format("woff2"); unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-weight: 400; font-display: swap; src: url(/assets/fonts/onest-latin-400.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+20BD, U+2212; }
+@font-face { font-family: "Onest"; font-weight: 500; font-display: swap; src: url(/assets/fonts/onest-cyrillic-500.woff2) format("woff2"); unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-weight: 500; font-display: swap; src: url(/assets/fonts/onest-latin-500.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+20BD, U+2212; }
+@font-face { font-family: "Onest"; font-weight: 700; font-display: swap; src: url(/assets/fonts/onest-cyrillic-700.woff2) format("woff2"); unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Onest"; font-weight: 700; font-display: swap; src: url(/assets/fonts/onest-latin-700.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+20BD, U+2212; }
+@font-face { font-family: "Unbounded"; font-weight: 500; font-display: swap; src: url(/assets/fonts/unbounded-cyrillic-500.woff2) format("woff2"); unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Unbounded"; font-weight: 500; font-display: swap; src: url(/assets/fonts/unbounded-latin-500.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+20BD, U+2212; }
+@font-face { font-family: "Unbounded"; font-weight: 700; font-display: swap; src: url(/assets/fonts/unbounded-cyrillic-700.woff2) format("woff2"); unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Unbounded"; font-weight: 700; font-display: swap; src: url(/assets/fonts/unbounded-latin-700.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+20BD, U+2212; }
+
+:root {
+  --jade: #163a73;      /* лазурь — фон тёмных блоков */
+  --jade-deep: #0b2147;
+  --lagoon: #22a6b8;    /* бирюза изразцов — ссылки, иконки */
+  --mist: #eef3f8;      /* светлый фон для чтения */
+  --saffron: #f4a62a;   /* золото — цены и главные кнопки */
+  --ink: #142340;       /* текст */
+  --ink-soft: #4b5d78;
+  --line: #d5deea;
+  --glass: rgba(255, 255, 255, .14);
+  --glass-line: rgba(255, 255, 255, .32);
+  --display: "Unbounded", "Segoe UI", sans-serif;
+  --text: "Onest", "Segoe UI", system-ui, sans-serif;
+  --wrap: 1120px;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 17px/1.6 var(--text); color: var(--ink); background: var(--mist); }
+img { max-width: 100%; display: block; }
+a { color: #0f7488; text-underline-offset: 3px; }
+a:hover { color: var(--jade); }
+:focus-visible { outline: 3px solid var(--saffron); outline-offset: 3px; border-radius: 6px; }
+.wrap { width: min(var(--wrap), 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.15; letter-spacing: -.01em; color: var(--jade-deep); }
+h1 { font-size: clamp(30px, 5vw, 56px); margin: 0 0 18px; }
+h2 { font-size: clamp(24px, 3vw, 34px); margin: 0 0 14px; }
+h3 { font-size: 19px; font-weight: 500; margin: 26px 0 8px; }
+p { margin: 0 0 14px; }
+
+/* ── шапка: стекло поверх фото ── */
+.top { position: absolute; inset: 0 0 auto; z-index: 5; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 0; }
+.logo { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font: 700 16px/1 var(--display); }
+.logo .glass-ico { width: 38px; height: 38px; }
+.top nav { display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: var(--glass); border: 1px solid var(--glass-line);
+  backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); }
+.top nav a { color: #fff; text-decoration: none; font-weight: 500; font-size: 15px; padding: 8px 14px; border-radius: 999px; }
+.top nav a:hover { background: rgba(255,255,255,.16); color: #fff; }
+.top.solid { position: static; background: var(--jade-deep); }
+
+/* ── стеклянная иконка ── */
+.glass-ico { display: inline-grid; place-items: center; width: 52px; height: 52px; flex: none; border-radius: 50%;
+  background: linear-gradient(145deg, rgba(255,255,255,.34), rgba(255,255,255,.08));
+  border: 1px solid rgba(255,255,255,.45); box-shadow: inset 0 1px 0 rgba(255,255,255,.55), 0 8px 24px rgba(6,24,56,.25);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: #fff; }
+.glass-ico svg { width: 46%; height: 46%; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.on-light .glass-ico { background: linear-gradient(145deg, rgba(34,166,184,.22), rgba(34,166,184,.06));
+  border-color: rgba(34,166,184,.35); color: #0f7488; box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 6px 18px rgba(22,58,115,.10); }
+
+/* ── главный экран ── */
+.hero { position: relative; color: #fff; background: var(--jade-deep) center/cover no-repeat; min-height: 720px; padding: 140px 0 70px;
+  display: flex; align-items: flex-end; }
+.hero::before { content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgba(6,20,48,.9) 0%, rgba(6,20,48,.65) 45%, rgba(6,20,48,.1) 80%),
+    linear-gradient(180deg, rgba(6,20,48,.5) 0%, rgba(6,20,48,.05) 30%, rgba(6,20,48,.6) 100%); }
+.hero h1, .hero .lead, .hero-facts { text-shadow: 0 2px 4px rgba(0,0,0,.35), 0 2px 24px rgba(0,0,0,.5); }
+.hero > .wrap { position: relative; display: grid; grid-template-columns: 1fr minmax(0, 520px); gap: 48px; align-items: end; }
+.hero h1 { color: #fff; max-width: 13ch; }
+.hero .lead { font-size: 19px; max-width: 38ch; color: rgba(255,255,255,.9); }
+.hero-facts { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 26px; list-style: none; padding: 0; }
+.hero-facts li { display: flex; align-items: center; gap: 12px; font-weight: 500; max-width: 230px; line-height: 1.35; }
+.hero-facts .glass-ico { width: 44px; height: 44px; }
+
+/* табло цен — главный элемент */
+.board { border-radius: 26px; padding: 22px 22px 14px; background: rgba(8, 24, 56, .38); border: 1px solid var(--glass-line);
+  backdrop-filter: blur(18px) saturate(150%); -webkit-backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: 0 30px 70px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.25); }
+.board-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 8px; }
+.board-head h2 { color: #fff; font-size: 20px; margin: 0; }
+.board-head span { font-size: 13px; color: rgba(255,255,255,.72); }
+.fare { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 14px; padding: 13px 4px;
+  border-top: 1px solid rgba(255,255,255,.14); color: #fff; text-decoration: none; }
+.fare:hover { color: #fff; background: rgba(255,255,255,.06); border-radius: 12px; }
+.fare b { font: 500 16px/1.25 var(--display); }
+.fare small { grid-column: 1; color: rgba(255,255,255,.75); font-size: 14px; }
+.fare .price { grid-row: 1 / span 2; grid-column: 2; font: 700 20px/1 var(--display); color: var(--saffron); white-space: nowrap; }
+.board-note { font-size: 12px; color: rgba(255,255,255,.62); margin: 10px 4px 0; }
+
+/* ── разделы ── */
+.band { padding: 84px 0; }
+.band.dark { background: var(--jade); color: #e8eff8; }
+.band.dark h2, .band.dark h3 { color: #fff; }
+.band.dark a { color: #9fdcec; }
+.intro { max-width: 62ch; color: var(--ink-soft); font-size: 18px; margin-bottom: 34px; }
+.band.dark .intro { color: rgba(232,239,248,.85); }
+
+/* курорты: фото с ценой, размеры разные — главный курорт крупнее */
+.resorts { display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: 230px; gap: 16px; }
+.resort { position: relative; overflow: hidden; border-radius: 22px; color: #fff; text-decoration: none; display: flex; align-items: flex-end;
+  background: var(--jade) center/cover no-repeat; grid-column: span 3; }
+.resort:nth-child(1) { grid-row: span 2; }
+.resort::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(6,20,48,.82)); }
+.resort-body { position: relative; display: flex; align-items: center; gap: 14px; padding: 18px; width: 100%; }
+.resort-body b { display: block; font: 700 21px/1.1 var(--display); }
+.resort-body small { display: block; color: rgba(255,255,255,.85); font-size: 14px; margin-top: 4px; }
+.resort-body .price { margin-left: auto; font: 700 18px/1 var(--display); color: var(--saffron); white-space: nowrap; }
+.resort:hover { color: #fff; }
+.resort:hover::before { background: linear-gradient(180deg, transparent 25%, rgba(6,20,48,.9)); }
+
+/* сезоны: курорт × месяц */
+.season { width: 100%; border-collapse: separate; border-spacing: 4px; font-size: 14px; }
+.season th { font: 500 13px/1.2 var(--text); color: rgba(232,239,248,.8); padding: 4px 2px; }
+.season th[scope=row] { text-align: left; font: 500 15px/1.2 var(--display); color: #fff; padding-right: 12px; white-space: nowrap; }
+.season td { height: 38px; border-radius: 9px; text-align: center; }
+.season .s2 { background: var(--saffron); }
+.season .s1 { background: rgba(34,166,184,.6); }
+.season .s0 { background: rgba(255,255,255,.08); border: 1px dashed rgba(255,255,255,.22); }
+.season-wrap { overflow-x: auto; }
+.legend { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 16px; font-size: 14px; color: rgba(232,239,248,.85); list-style: none; padding: 0; }
+.legend li::before { content: ""; display: inline-block; width: 14px; height: 14px; border-radius: 4px; margin-right: 8px; vertical-align: -2px; }
+.legend .l2::before { background: var(--saffron); } .legend .l1::before { background: rgba(34,166,184,.6); }
+.legend .l0::before { border: 1px dashed rgba(255,255,255,.4); }
+
+/* маршруты по городам вылета */
+.routes { columns: 4 220px; column-gap: 34px; }
+.city { break-inside: avoid; margin-bottom: 22px; }
+.city h3 { margin: 0 0 6px; font-size: 16px; }
+.city ul { list-style: none; margin: 0; padding: 0; }
+.city li { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.city li span { color: var(--ink-soft); white-space: nowrap; }
+
+/* полезное */
+.guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; list-style: none; padding: 0; margin: 0; }
+.guides a { display: flex; gap: 16px; align-items: flex-start; padding: 20px; border-radius: 20px; background: #fff; border: 1px solid var(--line);
+  text-decoration: none; color: var(--ink); height: 100%; }
+.guides a:hover { border-color: var(--lagoon); color: var(--ink); }
+.guides b { display: block; font: 500 17px/1.3 var(--display); color: var(--jade-deep); margin-bottom: 6px; }
+.guides small { color: var(--ink-soft); font-size: 15px; line-height: 1.45; }
+
+/* Telegram */
+.tg { display: flex; align-items: center; gap: 26px; padding: 34px; border-radius: 28px; color: #fff;
+  background: radial-gradient(120% 140% at 0% 0%, #1f5fa8 0%, var(--jade-deep) 70%); }
+.tg .glass-ico { width: 72px; height: 72px; }
+.tg h2 { color: #fff; margin-bottom: 6px; }
+.tg p { margin: 0; color: rgba(255,255,255,.85); max-width: 52ch; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 14px; background: var(--saffron); color: #2b1a00;
+  font: 700 15px/1 var(--display); text-decoration: none; white-space: nowrap; }
+.btn:hover { background: #ffb840; color: #2b1a00; }
+.tg .btn { margin-left: auto; }
+
+/* ── страница маршрута ── */
+.route-hero { position: relative; color: #fff; background: var(--jade-deep) center/cover no-repeat; padding: 120px 0 56px; }
+.route-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,20,48,.6), rgba(6,20,48,.85)); }
+.route-hero .wrap { position: relative; }
+.route-hero h1 { color: #fff; max-width: 18ch; }
+.crumbs { font-size: 14px; margin-bottom: 18px; color: rgba(255,255,255,.75); }
+.crumbs a { color: rgba(255,255,255,.9); }
+.chips { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; padding: 0; margin: 24px 0 0; }
+.chips li { display: flex; align-items: center; gap: 12px; padding: 10px 18px 10px 10px; border-radius: 999px; background: var(--glass);
+  border: 1px solid var(--glass-line); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); line-height: 1.25; }
+.chips .glass-ico { width: 40px; height: 40px; }
+.chips small { display: block; font-size: 12px; color: rgba(255,255,255,.75); }
+.chips b { font: 500 16px/1.2 var(--display); }
+.from-price { font: 700 clamp(34px, 5vw, 52px)/1 var(--display); color: var(--saffron); margin: 6px 0 0; }
+
+.cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.cal .wd { font-size: 13px; color: var(--ink-soft); text-align: center; padding-bottom: 2px; }
+.day { min-width: 0; overflow: hidden; display: flex; flex-direction: column; gap: 2px; padding: 8px 9px; border-radius: 12px; background: #fff; border: 1px solid var(--line);
+  text-decoration: none; color: var(--ink); min-height: 64px; }
+.day:hover { border-color: var(--lagoon); color: var(--ink); }
+.day .d { font-size: 13px; color: var(--ink-soft); }
+.day .p { font: 500 15px/1.1 var(--display); }
+.day.cheap { background: #fff6e6; border-color: #f6c56f; }
+.day .short { display: none; }
+.day.best { background: var(--saffron); border-color: var(--saffron); }
+.day.best .d { color: #4a3000; }
+.day.empty { background: transparent; border-style: dashed; }
+.month-name { grid-column: 1 / -1; font: 500 18px/1.2 var(--display); color: var(--jade-deep); margin: 18px 0 4px; }
+
+.article { max-width: 760px; }
+.article .lead { font-size: 19px; }
+.facts { width: 100%; border-collapse: collapse; margin: 10px 0 24px; background: #fff; border-radius: 16px; overflow: hidden; }
+.facts td { padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.facts td:first-child { color: var(--ink-soft); width: 40%; }
+.faq details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+.faq summary { cursor: pointer; font: 500 17px/1.35 var(--display); color: var(--jade-deep); list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::after { content: "+"; font-size: 22px; line-height: 1; color: var(--lagoon); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: 10px 0 0; color: var(--ink-soft); }
+.note { padding: 14px 18px; border-radius: 14px; background: #fff; border-left: 4px solid var(--lagoon); color: var(--ink-soft); }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 48px; align-items: start; }
+.side { position: sticky; top: 20px; display: grid; gap: 16px; }
+.side-box { padding: 22px; border-radius: 20px; background: #fff; border: 1px solid var(--line); }
+.side-box h3 { margin-top: 0; }
+.side-box ul { list-style: none; padding: 0; margin: 0; }
+.side-box li { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+
+/* ── подвал ── */
+.foot { background: var(--jade-deep); color: rgba(232,239,248,.75); padding: 46px 0; font-size: 14px; }
+.foot a { color: #bfe4f2; }
+.foot .ad { opacity: .75; font-size: 13px; }
+
+@media (max-width: 900px) {
+  .hero { min-height: 0; padding-top: 110px; }
+  .hero > .wrap, .split { grid-template-columns: minmax(0, 1fr); }
+  .resorts { grid-template-columns: 1fr 1fr; grid-auto-rows: 190px; }
+  .resort, .resort:nth-child(1), .resort:nth-child(2) { grid-column: span 1; grid-row: span 1; }
+  .resort:nth-child(1) { grid-column: span 2; }
+  .tg { flex-direction: column; align-items: flex-start; }
+  .tg .btn { margin-left: 0; }
+  .side { position: static; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .top nav a:not(.keep) { display: none; }
+  .band { padding: 60px 0; }
+  .resorts { grid-template-columns: 1fr; }
+  .resort:nth-child(1) { grid-column: span 1; }
+  .cal { gap: 4px; }
+  .day { padding: 6px; min-height: 54px; }
+  .day .p { display: none; }
+  .day .p.short { display: block; font-size: 12px; letter-spacing: -.02em; white-space: nowrap; }
+  .chips li { padding-right: 12px; }
+  h1 { font-size: 28px; overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+
+/* вспомогательное */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.mt { margin-top: 48px; }
+.meta { color: var(--ink-soft); font-size: 15px; }
+.crumbs.dark { color: var(--ink-soft); }
+.crumbs.dark a { color: #0f7488; }
+.ad-inline { font-size: 12px; color: var(--ink-soft); margin-top: 12px; }
+.band.tight { padding: 0 0 84px; }
+.band.alt { background: #e2eaf4; }
+.band.seo { padding-top: 0; }
+.band.seo h3 { margin-top: 22px; }
+.price-list { list-style: none; padding: 0; margin: 0 0 10px; columns: 2 260px; column-gap: 30px; }
+.price-list li { break-inside: avoid; display: flex; justify-content: space-between; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.price-list span { color: var(--ink-soft); white-space: nowrap; }
+.side-cta { display: flex; gap: 14px; align-items: center; padding: 16px 18px; border-radius: 20px; text-decoration: none; color: #fff;
+  background: radial-gradient(130% 160% at 0% 0%, #1f5fa8, var(--jade-deep) 75%); }
+.side-cta:hover { color: #fff; filter: brightness(1.08); }
+.side-cta b { display: block; font: 500 16px/1.25 var(--display); }
+.side-cta small { color: rgba(255,255,255,.8); font-size: 14px; }
+.side-cta .glass-ico { width: 46px; height: 46px; }
+.foot p { max-width: 80ch; }
+
+.mt-s { margin-top: 32px; }
