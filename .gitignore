@@ -2,3 +2,6 @@ __pycache__/
 .env
 utro/preview_*.jpg
 preview_*.jpg
+_site/
+_site_vn*/
+_cache_vn.json
