@@ -15,6 +15,7 @@ import os
 import shutil
 import statistics
 import sys
+import urllib.parse
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -398,6 +399,59 @@ def resort_page(code, cfg, routes, updated):
     return finish(page(title, description, path, body, schema, image=dest_photo), [cfg["links"].get("ad_label")])
 
 
+# Скрипт формы поиска: собирает ссылку /search/MOW2101TAS1 и открывает её через партнёрскую переадресацию
+FINDER_JS = """
+<script>
+(function(){
+  var f = document.getElementById("finder"); if (!f) return;
+  var dm = function(v){ var p = v.split("-"); return p[2] + p[1]; };
+  f.querySelector(".swap").onclick = function(){ var a = f.from.value; f.from.value = f.to.value; f.to.value = a; };
+  f.d1.onchange = function(){ f.d2.min = f.d1.value; };
+  f.onsubmit = function(e){
+    e.preventDefault();
+    var msg = f.querySelector(".finder-msg");
+    msg.className = "finder-msg err";
+    if (!f.d1.value) { msg.textContent = "Выберите дату вылета"; f.d1.focus(); return; }
+    if (f.from.value === f.to.value) { msg.textContent = "Города вылета и прилёта совпадают"; return; }
+    if (f.d2.value && f.d2.value < f.d1.value) { msg.textContent = "Дата обратно раньше даты туда"; return; }
+    var path = "/search/" + f.from.value + dm(f.d1.value) + f.to.value + (f.d2.value ? dm(f.d2.value) : "") + "1";
+    msg.className = "finder-msg"; msg.textContent = "Открываем поиск…";
+    location.href = f.dataset.base + encodeURIComponent("https://www.aviasales.ru" + path);
+  };
+})();
+</script>
+"""
+
+
+def search_form(cfg):
+    """Полоса «Найти билет на свою дату»: города и даты → поиск Aviasales по партнёрской ссылке.
+    Ссылка собирается в браузере: /search/MOW2101TAS1 (туда) или MOW2101TAS28011 (туда-обратно)."""
+    home = ['NHA', 'PQC', 'DAD', 'HAN', 'SGN']
+    cities = cfg["cities"]
+    others = sorted((c for c in cities if c not in home), key=lambda c: cities[c])
+    def options(selected):
+        group = lambda title, codes: f'<optgroup label="{title}">' + "".join(
+            f'<option value="{c}"{" selected" if c == selected else ""}>{esc(cities[c])}</option>' for c in codes) + "</optgroup>"
+        return group("Вьетнам", home) + group("Россия и СНГ", others)
+    links = cfg["links"]
+    base = ("https://tp.media/r?" + urllib.parse.urlencode({"campaign_id": 100, "marker": links["marker"], "p": 4114,
+            "trs": links["trs"], "sub_id": "site_form", "erid": links.get("erid", "")}) + "&u=")
+    today = datetime.now(MSK).date().isoformat()
+    return f"""<section class="finder-band"><div class="wrap">
+<form class="finder" id="finder" data-base="{esc(base)}" novalidate>
+<h2 class="finder-title">{icon("calendar")}<span>Найти билет на свою дату</span></h2>
+<label><span>Откуда</span><select name="from">{options("MOW")}</select></label>
+<button type="button" class="swap" aria-label="Поменять города местами">⇄</button>
+<label><span>Куда</span><select name="to">{options("NHA")}</select></label>
+<label><span>Туда</span><input type="date" name="d1" min="{today}" required></label>
+<label><span>Обратно</span><input type="date" name="d2" min="{today}"></label>
+<button type="submit" class="btn">Найти билеты</button>
+<p class="finder-msg" role="status">Дату обратно можно не указывать — тогда покажем билеты в одну сторону.</p>
+</form>
+<p class="ad-inline">{esc(links.get("ad_label", ""))}</p>
+</div></section>""" + FINDER_JS
+
+
 def home_page(cfg, routes, updated, articles):
     featured = ["MOW", "LED", "OVB", "SVX", "VVO", "KZN"]
     board = []
@@ -458,6 +512,8 @@ def home_page(cfg, routes, updated, articles):
 <p class="board-note">В одну сторону, на одного взрослого. «Купить» — сразу к билету, название — цены на все даты.</p>
 </div>
 </div></section>
+
+{search_form(cfg)}
 
 <section class="band on-light"><div class="wrap">
 <h2>Курорты Вьетнама</h2>
