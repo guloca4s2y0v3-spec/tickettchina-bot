@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-IST-2026-12-12-9837",
-      "time": 1796900474.7672472
-    },
-    {
       "id": "IST-MOW-2026-12-21-5704",
       "time": 1796902262.6801732
     },
@@ -423,28 +419,13 @@
     {
       "id": "TAS-IST-2026-12-19-11174",
       "time": 1797503460.4199467
+    },
+    {
+      "id": "IST-MOW-2026-12-25-3602",
+      "time": 1797505277.8172302
     }
   ],
   "queue": [
-    {
-      "flight_number": "784",
-      "link": "/search/IST2512MOW1?t=U617982156001798232700000285ISTDME_8b354a5646743473acc70d49ebb212ee_3590&search_date=17122026&expected_price_uuid=01a28290-2c26-8030-a61f-d81d7e3a5b8d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Tv5RaK9rWD5EhEXtXBH-6w&expected_price_source=share&expected_price_currency=rub&expected_price=3590",
-      "origin_airport": "IST",
-      "destination_airport": "DME",
-      "departure_at": "2026-12-25T16:20:00+03:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "IST",
-      "price": 3590,
-      "gate": "Ural Airlines",
-      "return_transfers": 0,
-      "duration": 285,
-      "duration_to": 285,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "860",
       "link": "/search/AYT3112MOW1?t=DP17987250001798742400000290AYTVKO_3e720903c4700d837b9f2b5efed23f27_4950&search_date=17122026&expected_price_uuid=01a28297-5107-8030-6ce9-aee5e452d04b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2dW41kgjKAtyLG-X2bDjGA&expected_price_source=share&expected_price_currency=rub&expected_price=4950",
@@ -1030,7 +1011,8 @@
     3853019,
     1402190,
     2678039,
-    4125468
+    4125468,
+    3895333
   ],
   "vk_date": "2026-12-17",
   "vk_done": 4,
