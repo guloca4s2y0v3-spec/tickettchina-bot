@@ -3,7 +3,7 @@
 Для каждого маршрута из config.toml (Китай), config_turkey.toml (Турция), config_uae.toml (ОАЭ),
 config_thai.toml (Таиланд) и config_vietnam.toml (Вьетнам) — своя
 страница с ценами на ближайшие дни. Цены те же, что у бота (Travelpayouts Data API).
-Сайт публикуется в открытый репозиторий romandarkcox-hue/aviabilety (GitHub Pages).
+Сайт публикуется в открытый репозиторий guloca4s2y0v3-spec/aviabilety (GitHub Pages).
 
 Запуск:
     python site/build.py             — собрать сайт в папку _site
@@ -28,7 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from bot import (AIRLINES, API_URL, MONTHS, MSK, WEEKDAYS, build_link, format_price,  # noqa: E402
                  http_get_json, load_config, months_to_search)
 
-BASE_URL = "https://romandarkcox-hue.github.io/aviabilety"
+BASE_URL = "https://guloca4s2y0v3-spec.github.io/aviabilety"
 # Ключ IndexNow: Яндекс узнаёт о новых и обновлённых страницах без кабинета вебмастера
 INDEXNOW_KEY = "5b0f3c2a9e7d4f61a8c3b2d1e0f9a7c6"
 # Сколько дней вперёд показывать цены

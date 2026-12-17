@@ -1,6 +1,6 @@
 name: Сайт с билетами
 
-# Раз в день пересобирает сайт romandarkcox-hue.github.io/aviabilety со свежими ценами
+# Раз в день пересобирает сайт guloca4s2y0v3-spec.github.io/aviabilety со свежими ценами
 # и сообщает Яндексу (IndexNow), что страницы обновились. Точное время не важно,
 # поэтому хватает расписания GitHub.
 on:
@@ -40,7 +40,7 @@ jobs:
           git add -A
           git commit -q -m "Цены на $(date +%F)"
           # Сайту история не нужна — каждый день перезаписываем целиком
-          git push -q -f git@github.com:romandarkcox-hue/aviabilety.git main
+          git push -q -f git@github.com:guloca4s2y0v3-spec/aviabilety.git main
       - name: Сообщить Яндексу об обновлении (IndexNow)
         run: |
           python - <<'EOF'
@@ -48,7 +48,7 @@ jobs:
           sys.path.insert(0, "site")
           from build import BASE_URL, INDEXNOW_KEY
           urls = open("_site/urls.txt", encoding="utf-8").read().split()
-          body = json.dumps({"host": "romandarkcox-hue.github.io", "key": INDEXNOW_KEY,
+          body = json.dumps({"host": "guloca4s2y0v3-spec.github.io", "key": INDEXNOW_KEY,
                              "keyLocation": f"{BASE_URL}/{INDEXNOW_KEY}.txt", "urlList": urls}).encode()
           req = urllib.request.Request("https://yandex.com/indexnow", data=body,
                                        headers={"Content-Type": "application/json; charset=utf-8"})
