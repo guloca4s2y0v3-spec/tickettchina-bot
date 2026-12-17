@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-PQC-2026-12-12-22598",
-      "time": 1796888443.3634079
-    },
-    {
-      "id": "VVO-SGN-2026-12-13-17436",
-      "time": 1796890241.7896187
-    },
-    {
       "id": "NQZ-PQC-2026-12-16-26212",
       "time": 1796892036.2929382
     },
@@ -367,27 +359,13 @@
     {
       "id": "MOW-SGN-2027-01-12-24550",
       "time": 1797493232.9476175
+    },
+    {
+      "id": "BSZ-PQC-2026-12-19-19737",
+      "time": 1797495042.390863
     }
   ],
   "queue": [
-    {
-      "flight_number": "777",
-      "link": "/search/BSZ1912PQC1?t=KA17976465001797681600000525BSZPQC_09c4696958e8c3a0a30fe1668dd397d8_19350&search_date=17122026&expected_price_uuid=01a2820e-d1ad-8030-6ff8-ef91e2d77a60&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=o_-7kZdltCfTqbst3DU5TQ&expected_price_source=share&expected_price_currency=rub&expected_price=19350",
-      "origin_airport": "BSZ",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-19T02:15:00+06:00",
-      "airline": "KA",
-      "destination": "PQC",
-      "origin": "BSZ",
-      "price": 19350,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 525,
-      "duration_to": 525,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 1.5803448275862069
-    },
     {
       "flight_number": "5725",
       "link": "/search/OVB1401HAN1?t=S717998926001799978700001435OVBPKXHAN_b115426c46a1d4acc6cc3cd83f201b39_27972&search_date=17122026&expected_price_uuid=01a28239-7dc2-8030-a592-b035c68a8348&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z6EEK6WzIxREt3eLUAuY7w&expected_price_source=share&expected_price_currency=rub&expected_price=27972",
@@ -706,7 +684,8 @@
     8003640,
     3059529,
     5827132,
-    6564874
+    6564874,
+    2158275
   ],
   "queue_total": 13
 }
