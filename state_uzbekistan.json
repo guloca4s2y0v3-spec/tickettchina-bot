@@ -51,28 +51,13 @@
     {
       "id": "TAS-LED-2026-12-20-4806",
       "time": 1797506728.4270186
+    },
+    {
+      "id": "NMA-MOW-2026-12-24-5224",
+      "time": 1797508531.8020787
     }
   ],
   "queue": [
-    {
-      "flight_number": "2612",
-      "link": "/search/NMA2612MOW1?t=U617983119001798321200000275NMADME_5f09174bc3f321f876a4b560db1f6807_5207&search_date=17122026&expected_price_uuid=01a282a5-7857-8030-ab60-4561b0cf7ddc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BnwgiChIbJhGqNcCf7Vidg&expected_price_source=share&expected_price_currency=rub&expected_price=5207",
-      "origin_airport": "NMA",
-      "destination_airport": "DME",
-      "departure_at": "2026-12-26T19:05:00+05:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "NMA",
-      "price": 5207,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 275,
-      "duration_to": 275,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "2964",
       "link": "/search/NMA0101SVX1?t=U617987664001798777500000185NMASVX_91d71ad5464c2bc5eaa8619d3badf06f_10010&search_date=17122026&expected_price_uuid=01a28297-2aff-8030-e280-5d4f86f6aa6b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g0RdoYEDM9j0QWmSHT21Zw&expected_price_source=share&expected_price_currency=rub&expected_price=10010",
@@ -108,6 +93,7 @@
     197019,
     1687591,
     4630827,
-    6902540
+    6902540,
+    3872941
   ]
 }
