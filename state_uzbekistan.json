@@ -35,27 +35,13 @@
     {
       "id": "LED-SKD-2027-01-15-8914",
       "time": 1797499527.656568
+    },
+    {
+      "id": "SVX-NMA-2027-01-09-12782",
+      "time": 1797501327.8514698
     }
   ],
   "queue": [
-    {
-      "flight_number": "2961",
-      "link": "/search/SVX0901NMA1?t=U617995320001799570400000640SVXTASNMA_7f32f66a8a8dc4a6bd3b68b9f66de1b0_12691&search_date=17122026&expected_price_uuid=01a282a4-a740-8030-a736-f69375c9f807&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=9eEx3r3dJJNy3o9FgklIfw&expected_price_source=share&expected_price_currency=rub&expected_price=12691",
-      "origin_airport": "SVX",
-      "destination_airport": "NMA",
-      "departure_at": "2027-01-09T22:00:00+05:00",
-      "airline": "U6",
-      "destination": "NMA",
-      "origin": "SVX",
-      "price": 12691,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 640,
-      "duration_to": 230,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 14.201642036124795
-    },
     {
       "flight_number": "714",
       "link": "/search/SKD2012MOW1?t=DP17977389001797747300000260SKDVKO_f4ae48d1172d032ecb150ed76af8dcbd_2880&search_date=17122026&expected_price_uuid=01a282ab-da5a-8031-6a48-430707dd4ea2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9SSenQy05MZww_DtFmxd_Q&expected_price_source=share&expected_price_currency=rub&expected_price=2880",
@@ -163,6 +149,7 @@
     4580837,
     2413252,
     196899,
-    196906
+    196906,
+    197019
   ]
 }
