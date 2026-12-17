@@ -39,28 +39,13 @@
     {
       "id": "SVX-NMA-2027-01-09-12782",
       "time": 1797501327.8514698
+    },
+    {
+      "id": "SKD-MOW-2026-12-21-2835",
+      "time": 1797503128.2469766
     }
   ],
   "queue": [
-    {
-      "flight_number": "714",
-      "link": "/search/SKD2012MOW1?t=DP17977389001797747300000260SKDVKO_f4ae48d1172d032ecb150ed76af8dcbd_2880&search_date=17122026&expected_price_uuid=01a282ab-da5a-8031-6a48-430707dd4ea2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9SSenQy05MZww_DtFmxd_Q&expected_price_source=share&expected_price_currency=rub&expected_price=2880",
-      "origin_airport": "SKD",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-20T03:55:00+05:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "SKD",
-      "price": 2880,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 260,
-      "duration_to": 260,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "742",
       "link": "/search/TAS1912MOW1?t=DP17976486001797657300000265TASVKO_b0ebf935cbb670e35d42e04b6607124f_3195&search_date=17122026&expected_price_uuid=01a282ab-7307-8030-2a17-13783755bca5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Bb7y2wrv56P2jwk1l-lbHg&expected_price_source=share&expected_price_currency=rub&expected_price=3195",
@@ -150,6 +135,7 @@
     2413252,
     196899,
     196906,
-    197019
+    197019,
+    1687591
   ]
 }
