@@ -454,13 +454,14 @@ def search_form(cfg):
 
 def home_page(cfg, routes, updated, articles):
     featured = ["MOW", "LED", "OVB", "SVX", "VVO", "KZN"]
-    board = []
+    board, used = [], set()
     for code in RESORTS:
-        # На табло — Москва (её ищут чаще всего); если рейсов нет, самый дешёвый из крупных городов
-        cands = [x for x in routes if x["dest"] == code and x["origin"] == "MOW"] or \
-            [x for x in routes if x["dest"] == code and x["origin"] in featured]
+        # Самый дешёвый билет в этот город из любого города вылета; города вылета на табло не повторяются
+        cands = sorted((x for x in routes if x["dest"] == code), key=lambda x: x["min_price"])
+        cands = [x for x in cands if x["origin"] not in used][:1] or cands[:1]
         if cands:
-            x = min(cands, key=lambda x: x["min_price"])
+            x = cands[0]
+            used.add(x["origin"])
             t = x["cheapest"]
             dep = datetime.fromisoformat(t["departure_at"])
             # Название ведёт на календарь цен, кнопка «Купить» — сразу к этому билету

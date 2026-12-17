@@ -489,12 +489,14 @@ def home_page(cfg, routes, updated, articles):
     fwd = [x for x in routes if not x["reverse"]]
     rev = [x for x in routes if x["reverse"]]
 
-    board = []
+    board, used = [], set()
     for code in [k for k, c in CITIES.items() if c.get("tile")]:
-        cands = [x for x in fwd if x["dest"] == code and x["origin"] == "MOW"] or \
-            [x for x in fwd if x["dest"] == code and x["origin"] in featured]
+        # Самый дешёвый билет в этот город из любого города вылета; города вылета на табло не повторяются
+        cands = sorted((x for x in fwd if x["dest"] == code), key=lambda x: x["min_price"])
+        cands = [x for x in cands if x["origin"] not in used][:1] or cands[:1]
         if cands:
-            x = min(cands, key=lambda x: x["min_price"])
+            x = cands[0]
+            used.add(x["origin"])
             t = x["cheapest"]
             dep = datetime.fromisoformat(t["departure_at"])
             # Название ведёт на календарь цен, кнопка «Купить» — сразу к этому билету
