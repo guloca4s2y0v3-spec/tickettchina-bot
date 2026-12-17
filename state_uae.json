@@ -359,27 +359,13 @@
     {
       "id": "MOW-AUH-2026-12-20-7798",
       "time": 1797491135.8998177
+    },
+    {
+      "id": "SVX-AUH-2026-12-20-10647",
+      "time": 1797492934.6457698
     }
   ],
   "queue": [
-    {
-      "flight_number": "406",
-      "link": "/search/SVX2012AUH1?t=DP17977458001797786300000735SVXVKOAUH_e05501fb43ff4b4bc03e64763d6a8b1a_10647&search_date=17122026&expected_price_uuid=01a28274-5c37-8031-6fc5-145d60495bf6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rJ4bvzmhXcez9Dj8u9fiPQ&expected_price_source=share&expected_price_currency=rub&expected_price=10647",
-      "origin_airport": "SVX",
-      "destination_airport": "AUH",
-      "departure_at": "2026-12-20T05:50:00+05:00",
-      "airline": "DP",
-      "destination": "AUH",
-      "origin": "SVX",
-      "price": 10647,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 735,
-      "duration_to": 560,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5844",
       "link": "/search/KZN1712DXB1?t=DP17975469001797604500000900KZNSVOVKODWC_f6ba8b8fff0cc227b03acc623fd5715a_8824&search_date=17122026&expected_price_uuid=01a28271-2af2-8031-22ed-5836b7a1f568&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=PrHZR-4LB9aoORX-FDvCmg&expected_price_source=share&expected_price_currency=rub&expected_price=8824",
