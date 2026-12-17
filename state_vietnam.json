@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-HAN-2026-12-12-16736",
-      "time": 1796883332.9540572
-    },
-    {
       "id": "ALA-PQC-2026-12-15-22121",
       "time": 1796884839.4244547
     },
@@ -367,27 +363,13 @@
     {
       "id": "VVO-HAN-2027-01-13-17529",
       "time": 1797488023.2531211
+    },
+    {
+      "id": "ALA-PQC-2026-12-21-19365",
+      "time": 1797489636.0257332
     }
   ],
   "queue": [
-    {
-      "flight_number": "5318",
-      "link": "/search/ALA2112PQC1?t=VSV17978148001797847800000430ALAPQC_f9947a865ae3bb9d8cd33f5da321f6e3_19365&search_date=17122026&expected_price_uuid=01a28294-7cdf-8030-ad1e-c4d584bb5c22&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=NInaRAokqbVK6qcnC1lAbg&expected_price_source=share&expected_price_currency=rub&expected_price=19365",
-      "origin_airport": "ALA",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-21T01:00:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "ALA",
-      "price": 19365,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 430,
-      "duration_to": 430,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.764980842911878
-    },
     {
       "flight_number": "6241",
       "link": "/search/VVO1201SGN1?t=VJ17997357001799982300004290VVOPKXSGN_d2657f2afd402f3e2a84846d98babcc3_18372&search_date=17122026&expected_price_uuid=01a2825e-3b8f-8030-a95d-16605eb81fb8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-_Fn2Nj0IFkLweo0mSwxOw&expected_price_source=share&expected_price_currency=rub&expected_price=18372",
@@ -757,7 +739,8 @@
     5077128,
     1571459,
     4354006,
-    8003640
+    8003640,
+    3059529
   ],
   "queue_total": 13
 }
