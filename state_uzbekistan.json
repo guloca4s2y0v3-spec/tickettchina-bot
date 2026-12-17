@@ -27,27 +27,13 @@
     {
       "id": "BSZ-TAS-2026-12-27-5790",
       "time": 1797495936.620435
+    },
+    {
+      "id": "OVB-AZN-2027-01-12-8253",
+      "time": 1797497725.54294
     }
   ],
   "queue": [
-    {
-      "flight_number": "5575",
-      "link": "/search/OVB1201AZN1?t=S717997633001799767200000185OVBAZN_ae6fe6de89aab8cb3b876d73396a0c36_8228&search_date=17122026&expected_price_uuid=01a282ab-bd53-8031-6a35-a436b7e19a4e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=W62QYwNc-pPVMzyhZxLItw&expected_price_source=share&expected_price_currency=rub&expected_price=8228",
-      "origin_airport": "OVB",
-      "destination_airport": "AZN",
-      "departure_at": "2027-01-12T14:15:00+07:00",
-      "airline": "S7",
-      "destination": "AZN",
-      "origin": "OVB",
-      "price": 8228,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 185,
-      "duration_to": 185,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 3.8310344827586205
-    },
     {
       "flight_number": "202",
       "link": "/search/LED1501SKD1?t=DP18000348001800241500003325LEDVKOSKD_8c6098382f557998cb71d5f6f0c9b518_8779&search_date=17122026&expected_price_uuid=01a282a1-b4b6-8030-64ff-aa435993dca6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=RpG3pzMcf57pEK7ak1aCAQ&expected_price_source=share&expected_price_currency=rub&expected_price=8779",
@@ -189,6 +175,7 @@
     2399794,
     196522,
     4580837,
-    2413252
+    2413252,
+    196899
   ]
 }
