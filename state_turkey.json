@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-IST-2026-12-14-5345",
-      "time": 1796891459.6985912
-    },
-    {
       "id": "LED-AYT-2026-12-10-6362",
       "time": 1796893275.8429642
     },
@@ -423,27 +419,13 @@
     {
       "id": "TBS-AYT-2026-12-24-6211",
       "time": 1797494490.635728
+    },
+    {
+      "id": "LED-AYT-2026-12-18-10391",
+      "time": 1797496262.7246828
     }
   ],
   "queue": [
-    {
-      "flight_number": "6824",
-      "link": "/search/LED1812AYT1?t=DP17976303001797697800001125LEDSVOVKOAYT_8ecc7fca54853e533df8dacd3935de99_9450&search_date=17122026&expected_price_uuid=01a28278-d7b8-8031-6334-165d288a8983&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=F2bM8DYjtTkfePOtbn2Mjg&expected_price_source=share&expected_price_currency=rub&expected_price=9450",
-      "origin_airport": "LED",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-18T21:45:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "LED",
-      "price": 9450,
-      "gate": "Туту",
-      "return_transfers": 0,
-      "duration": 1125,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 5.624827586206897
-    },
     {
       "flight_number": "553",
       "link": "/search/EVN2512IST1?t=PC17981685001798173600000145EVNSAW_ef9e7614518d41317011e0ef43cc6fbe_6252&search_date=17122026&expected_price_uuid=01a2828d-e618-8031-2b64-eea9260ef74b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_JAv6a69Jwk3O-huOZBDZw&expected_price_source=share&expected_price_currency=rub&expected_price=6252",
@@ -1115,7 +1097,8 @@
     7265614,
     4787013,
     4395276,
-    7382009
+    7382009,
+    6829374
   ],
   "vk_date": "2026-12-17",
   "vk_done": 2,
