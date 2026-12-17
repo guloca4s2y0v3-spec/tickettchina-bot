@@ -147,7 +147,8 @@ def page(title, description, path, body, schema=None, solid_top=True, image="/as
 <body>
 <header class="top{' solid' if solid_top else ''}"><div class="wrap">
 <a class="logo" href="/">{icon("plane")}<span>Билеты во Вьетнам</span></a>
-<nav aria-label="Курорты">{nav}</nav>
+<div class="top-right"><nav aria-label="Курорты">{nav}</nav>
+<a class="tg-top" href="https://t.me/{CHANNEL}" aria-label="Наш Telegram-канал @{CHANNEL}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 4.1 2.9 11.2c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.8-1.4-1.1zM8.6 13.9l9-5.7c.4-.3.8-.1.5.2l-7.4 6.7-.3 3.2z"/></svg><span>Мы в Telegram</span></a></div>
 </div></header>
 <main>
 {body}

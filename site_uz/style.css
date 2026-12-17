@@ -284,3 +284,13 @@ p { margin: 0 0 14px; }
   .finder label:nth-of-type(4) { grid-column: 2 / -1; }
   .finder .btn { grid-column: 1 / -1; }
 }
+
+/* кнопка «Мы в Telegram» в шапке */
+.top-right { display: flex; align-items: center; gap: 12px; }
+.tg-top { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 18px 0 14px; border-radius: 999px;
+  background: #2aabee; color: #fff; text-decoration: none; font: 700 14px/1 var(--display); white-space: nowrap;
+  box-shadow: 0 8px 22px rgba(42,171,238,.35); }
+.tg-top:hover { background: #1e9bdd; color: #fff; }
+.tg-top svg { width: 20px; height: 20px; fill: currentColor; }
+@media (max-width: 900px) { .top nav a:not(.keep) { display: none; } }
+@media (max-width: 640px) { .tg-top { height: 42px; padding: 0 12px; } .tg-top span { display: none; } .tg-top svg { width: 22px; height: 22px; } }
