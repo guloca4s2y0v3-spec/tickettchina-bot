@@ -218,7 +218,7 @@ p { margin: 0 0 14px; }
   .resort, .resort:nth-child(1), .resort:nth-child(2) { grid-column: span 1; grid-row: span 1; }
   .resort:nth-child(1) { grid-column: span 2; }
   .tg { flex-direction: column; align-items: flex-start; }
-  .tg .btn { margin-left: 0; }
+  .tg .btn { margin-left: 0; max-width: 100%; white-space: normal; text-align: center; justify-content: center; line-height: 1.25; }
   .side { position: static; }
 }
 @media (max-width: 640px) {
@@ -277,12 +277,24 @@ p { margin: 0 0 14px; }
 .finder .btn { height: 48px; border: 0; cursor: pointer; justify-content: center; }
 .finder-msg { grid-column: 1 / -1; margin: 0; min-height: 1em; font-size: 14px; color: var(--ink-soft); }
 .finder-msg.err { color: #b25b00; font-weight: 500; }
+/* на iPhone поле даты без этого не растягивается на всю ширину */
+.finder input[type="date"] { -webkit-appearance: none; appearance: none; display: block; min-width: 0; text-align: left; }
+.finder input[type="date"]::-webkit-date-and-time-value { text-align: left; }
 @media (max-width: 1100px) {
-  .finder { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+  /* Откуда | Куда в две равные колонки, кнопка «поменять» — кружок на стыке полей; даты — тоже две равные колонки */
+  .finder { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 10px; }
   .finder-title { grid-column: 1 / -1; max-width: none; }
-  .finder label:nth-of-type(3) { grid-column: 1; }
-  .finder label:nth-of-type(4) { grid-column: 2 / -1; }
-  .finder .btn { grid-column: 1 / -1; }
+  .finder label:nth-of-type(1) { grid-column: 1; grid-row: 2; }
+  .finder label:nth-of-type(2) { grid-column: 2; grid-row: 2; }
+  .finder .swap { grid-column: 1 / -1; grid-row: 2; justify-self: center; align-self: end; position: relative; z-index: 1;
+    width: 36px; height: 36px; margin-bottom: 6px; padding: 0; border-radius: 50%; font-size: 17px; line-height: 1;
+    display: grid; place-items: center; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  .finder label:nth-of-type(1) { margin-right: 18px; }
+  .finder label:nth-of-type(2) { margin-left: 18px; }
+  .finder label:nth-of-type(3) { grid-column: 1; grid-row: 3; }
+  .finder label:nth-of-type(4) { grid-column: 2; grid-row: 3; }
+  .finder .btn { grid-column: 1 / -1; grid-row: 4; }
+  .finder-msg { grid-row: 5; }
 }
 
 /* кнопка «Мы в Telegram» в шапке */
