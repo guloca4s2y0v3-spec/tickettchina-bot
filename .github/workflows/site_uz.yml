@@ -43,9 +43,11 @@ jobs:
       - name: Сообщить Яндексу об обновлении (IndexNow)
         run: |
           python - <<'EOF'
-          import json, urllib.request
+          import glob, json, os, re, urllib.request
           urls = open("_site_uz/urls.txt", encoding="utf-8").read().split()
-          key = open(next(p for p in __import__("glob").glob("_site_uz/*.txt") if not p.endswith("urls.txt")), encoding="utf-8").read().strip()
+          # Ключ — файл с именем из 32 знаков (не robots.txt и не urls.txt)
+          key = next(os.path.basename(p)[:-4] for p in glob.glob("_site_uz/*.txt")
+                     if re.fullmatch(r"[0-9a-f]{32}\.txt", os.path.basename(p)))
           body = json.dumps({"host": "bilety-v-uzbekistan.ru", "key": key,
                              "keyLocation": f"https://bilety-v-uzbekistan.ru/{key}.txt", "urlList": urls}).encode()
           # Яндекс и Bing; ошибка не критична — поисковики всё равно найдут sitemap
