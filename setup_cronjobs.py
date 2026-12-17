@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 API = "https://api.cron-job.org"
-REPO = "romandarkcox-hue/tickettchina-bot"
+REPO = "guloca4s2y0v3-spec/tickettchina-bot"
 POST = 1  # код метода POST в API cron-job.org
 PREFIX = ("tickettchina", "dobroeytro")  # задания с таким началом названия — наши; лишние удаляются
 
