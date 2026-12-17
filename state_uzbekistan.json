@@ -23,27 +23,13 @@
     {
       "id": "KZN-SKD-2027-01-15-7913",
       "time": 1797494133.6956263
+    },
+    {
+      "id": "BSZ-TAS-2026-12-27-5790",
+      "time": 1797495936.620435
     }
   ],
   "queue": [
-    {
-      "flight_number": "220",
-      "link": "/search/BSZ2712TAS1?t=C617983815001798383000000085BSZTAS_0b22960f761fac68ea019b928a2872f2_5790&search_date=17122026&expected_price_uuid=01a28232-2d6e-8030-252c-624b2da818ca&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BWmu72g2O3qmylcXMNmYtg&expected_price_source=share&expected_price_currency=rub&expected_price=5790",
-      "origin_airport": "BSZ",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-27T14:25:00+06:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "BSZ",
-      "price": 5790,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 85,
-      "duration_to": 85,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 3.513103448275862
-    },
     {
       "flight_number": "5575",
       "link": "/search/OVB1201AZN1?t=S717997633001799767200000185OVBAZN_ae6fe6de89aab8cb3b876d73396a0c36_8228&search_date=17122026&expected_price_uuid=01a282ab-bd53-8031-6a35-a436b7e19a4e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=W62QYwNc-pPVMzyhZxLItw&expected_price_source=share&expected_price_currency=rub&expected_price=8228",
@@ -202,6 +188,7 @@
     198644,
     2399794,
     196522,
-    4580837
+    4580837,
+    2413252
   ]
 }
