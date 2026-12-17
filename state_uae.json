@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-DXB-2026-12-15-6350",
-      "time": 1796882855.5544443
-    },
-    {
-      "id": "LED-DXB-2026-12-12-8657",
-      "time": 1796884531.9036977
-    },
-    {
       "id": "KZN-DXB-2026-12-10-7692",
       "time": 1796886333.9207058
     },
@@ -363,27 +355,13 @@
     {
       "id": "MOW-DXB-2026-12-18-7587",
       "time": 1797487636.7313566
+    },
+    {
+      "id": "LED-AUH-2026-12-19-10123",
+      "time": 1797489336.0065465
     }
   ],
   "queue": [
-    {
-      "flight_number": "204",
-      "link": "/search/LED1912AUH1?t=DP17977149001797786300001130LEDVKOAUH_06167a6870319f1d4e962923a26d9eb9_10123&search_date=17122026&expected_price_uuid=01a28238-0c01-8031-6a5c-c62ed77d77ef&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iwsXT8wbJ6VlmehG7OYB3g&expected_price_source=share&expected_price_currency=rub&expected_price=10123",
-      "origin_airport": "LED",
-      "destination_airport": "AUH",
-      "departure_at": "2026-12-19T21:15:00+03:00",
-      "airline": "DP",
-      "destination": "AUH",
-      "origin": "LED",
-      "price": 10123,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1130,
-      "duration_to": 500,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "753",
       "link": "/search/MOW2012AUH1?t=DP17977587001797786300000400VKOAUH_31e1917c249695c06508f5c423413f1a_7798&search_date=17122026&expected_price_uuid=01a28298-63f9-8030-e623-19ddc4f359ce&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=y6XL90bUeIqDZ8Wt2DPc2Q&expected_price_source=share&expected_price_currency=rub&expected_price=7798",
