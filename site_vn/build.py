@@ -454,14 +454,29 @@ def search_form(cfg):
 
 def home_page(cfg, routes, updated, articles):
     featured = ["MOW", "LED", "OVB", "SVX", "VVO", "KZN"]
-    board, used = [], set()
-    for code in RESORTS:
-        # Самый дешёвый билет в этот город из любого города вылета; города вылета на табло не повторяются
-        cands = sorted((x for x in routes if x["dest"] == code), key=lambda x: x["min_price"])
-        cands = [x for x in cands if x["origin"] not in used][:1] or cands[:1]
-        if cands:
-            x = cands[0]
-            used.add(x["origin"])
+    # Табло: только популярные города вылета. Москва — всегда, на то направление, куда из неё дешевле всего;
+    # в остальные города — самый дешёвый билет из популярных городов, города вылета не повторяются.
+    popular = ["MOW", "LED", "OVB", "SVX", "KZN", "VVO"]
+    dests = list(RESORTS)
+    pick = {}
+    moscow = sorted((x for x in routes if x["origin"] == "MOW" and x["dest"] in dests), key=lambda x: x["min_price"])
+    if moscow:
+        pick[moscow[0]["dest"]] = moscow[0]
+    used = {x["origin"] for x in pick.values()}
+    for code in dests:
+        if code in pick:
+            continue
+        cands = sorted((x for x in routes if x["dest"] == code and x["origin"] in popular), key=lambda x: x["min_price"])
+        fresh = [x for x in cands if x["origin"] not in used]
+        # Новый город вылета — если он не дороже самого дешёвого варианта больше чем на 30%
+        best = fresh[0] if fresh and fresh[0]["min_price"] <= cands[0]["min_price"] * 1.3 else (cands[:1] or [None])[0]
+        if best:
+            pick[code] = best
+            used.add(best["origin"])
+    board = []
+    for code in dests:
+        if code in pick:
+            x = pick[code]
             t = x["cheapest"]
             dep = datetime.fromisoformat(t["departure_at"])
             # Название ведёт на календарь цен, кнопка «Купить» — сразу к этому билету
