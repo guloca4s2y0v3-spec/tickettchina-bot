@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-DXB-2026-12-10-7692",
-      "time": 1796886333.9207058
-    },
-    {
       "id": "MRV-DXB-2026-12-16-8798",
       "time": 1796888140.289195
     },
@@ -359,27 +355,13 @@
     {
       "id": "LED-AUH-2026-12-19-10123",
       "time": 1797489336.0065465
+    },
+    {
+      "id": "MOW-AUH-2026-12-20-7798",
+      "time": 1797491135.8998177
     }
   ],
   "queue": [
-    {
-      "flight_number": "753",
-      "link": "/search/MOW2012AUH1?t=DP17977587001797786300000400VKOAUH_31e1917c249695c06508f5c423413f1a_7798&search_date=17122026&expected_price_uuid=01a28298-63f9-8030-e623-19ddc4f359ce&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=y6XL90bUeIqDZ8Wt2DPc2Q&expected_price_source=share&expected_price_currency=rub&expected_price=7798",
-      "origin_airport": "VKO",
-      "destination_airport": "AUH",
-      "departure_at": "2026-12-20T09:25:00+03:00",
-      "airline": "DP",
-      "destination": "AUH",
-      "origin": "MOW",
-      "price": 7798,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 400,
-      "duration_to": 400,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0
-    },
     {
       "flight_number": "406",
       "link": "/search/SVX2012AUH1?t=DP17977458001797786300000735SVXVKOAUH_e05501fb43ff4b4bc03e64763d6a8b1a_10647&search_date=17122026&expected_price_uuid=01a28274-5c37-8031-6fc5-145d60495bf6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rJ4bvzmhXcez9Dj8u9fiPQ&expected_price_source=share&expected_price_currency=rub&expected_price=10647",
