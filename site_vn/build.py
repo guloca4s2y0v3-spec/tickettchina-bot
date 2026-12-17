@@ -378,6 +378,7 @@ def resort_page(code, cfg, routes, updated):
 <li>{icon("sun")}<span><small>Лучшие месяцы</small><b>{esc(months[0])} – {esc(months[-1])}</b></span></li>
 </ul>
 </div></section>
+{search_form(cfg, code, f"Билет {to_place(name)} на свою дату")}
 <div class="band"><div class="wrap split">
 <div class="on-light">
 <h2>Откуда дешевле улететь {esc(to_place(name))}</h2>
@@ -397,6 +398,76 @@ def resort_page(code, cfg, routes, updated):
 <div class="band tight"><div class="wrap">{tg_box()}</div></div>"""
     schema = [breadcrumbs([("Главная", f"{BASE_URL}/"), (f"Билеты {to_place(name)}", BASE_URL + path)])]
     return finish(page(title, description, path, body, schema, image=dest_photo), [cfg["links"].get("ad_label")])
+
+
+# Туры Travelata по курортам: адрес страницы курорта; у городов вылета — свой поддомен (spb.travelata.ru …)
+TOUR_RESORTS = [
+    ("NHA", "Нячанг", "nha_trang", "nha-trang", "Самый популярный курорт: пляж в центре города, острова и Винперл"),
+    ("PQC", "Фукуок", "phu-quoc", "fukuok", "Остров с белыми пляжами, сезон с ноября по апрель"),
+    ("DAD", "Дананг", "da-nang", "danang", "Длинные пляжи, Мраморные горы и Хойан рядом"),
+    (None, "Фантхьет и Муйне", "phan_thiet", "muine", "Песчаные дюны, кайтсёрфинг и тихие пляжи"),
+]
+TOUR_CITIES = [("", "Москвы"), ("spb", "Санкт-Петербурга"), ("kzn", "Казани"), ("ekburg", "Екатеринбурга"),
+               ("nsk", "Новосибирска"), ("vladivostok", "Владивостока"), ("ufa", "Уфы"), ("samara", "Самары"),
+               ("tyumen", "Тюмени"), ("chelyabinsk", "Челябинска"), ("barnaul", "Барнаула"),
+               ("rostov-on-don", "Ростова-на-Дону")]
+
+
+def tour_link(cfg, url, sub_id):
+    tours, links = cfg["tours"], cfg["links"]
+    params = {"campaign_id": tours["campaign_id"], "marker": links["marker"], "p": tours["p"], "trs": links["trs"],
+              "sub_id": sub_id}
+    if tours.get("erid"):
+        params["erid"] = tours["erid"]
+    return "https://tp.media/r?" + urllib.parse.urlencode(params) + "&u=" + urllib.parse.quote(url, safe="")
+
+
+def tours_section(cfg, routes):
+    """Раздел «Туры во Вьетнам»: курорты с переходом на Travelata, город вылета выбирается в списке."""
+    if not cfg.get("tours", {}).get("enabled"):
+        return ""
+    base = tour_link(cfg, "", "site_tour").rsplit("&u=", 1)[0] + "&u="
+    cards = []
+    for code, name, slug, photo_name, about in TOUR_RESORTS:
+        flight = [x["min_price"] for x in routes if x["dest"] == code and x["origin"] == "MOW"]
+        note = f'<small class="tour-flight">Перелёт из Москвы от {rub(min(flight))}</small>' if flight else ""
+        url = f"https://travelata.ru/vietnam/resorts/{slug}"
+        cards.append(f'<a class="tour" data-slug="{slug}" href="{esc(tour_link(cfg, url, "site_tour"))}" rel="sponsored nofollow" '
+                     f'style="background-image:url(/assets/photos/{photo_name}.webp)"><span class="tour-body">'
+                     f'<b>Туры {esc(("на " if code == "PQC" else "в ") + (TO_TOUR.get(name, name)))}</b><small>{esc(about)}</small>{note}'
+                     f'<span class="tour-btn">Смотреть туры</span></span></a>')
+    options = "".join(f'<option value="{sub}">из {esc(city)}</option>' for sub, city in TOUR_CITIES)
+    all_url = "https://travelata.ru/vietnam"
+    return f"""<section class="band"><div class="wrap">
+<div class="tours-head">
+<div><h2>Туры во Вьетнам</h2>
+<p class="intro">Перелёт, отель, трансфер и страховка одним заказом. Туры от всех крупных туроператоров собраны на Travelata —
+выберите город вылета и курорт, цены и даты смотрите на сайте.</p></div>
+<label class="tour-from"><span>Город вылета</span><select id="tour-from">{options}</select></label>
+</div>
+<div class="tours" id="tours" data-base="{esc(base)}">{''.join(cards)}</div>
+<p class="tours-all"><a class="btn" id="tours-all" data-slug="" href="{esc(tour_link(cfg, all_url, 'site_tour'))}" rel="sponsored nofollow">Все туры во Вьетнам</a></p>
+<p class="ad-inline">{esc(cfg["tours"].get("ad_label", ""))}</p>
+</div></section>""" + TOURS_JS
+
+
+TO_TOUR = {"Фукуок": "Фукуок", "Фантхьет и Муйне": "Фантхьет и Муйне"}
+
+TOURS_JS = """
+<script>
+(function(){
+  var sel = document.getElementById("tour-from"), box = document.getElementById("tours"); if (!sel || !box) return;
+  var links = Array.prototype.slice.call(box.querySelectorAll("a.tour")).concat([document.getElementById("tours-all")]);
+  sel.onchange = function(){
+    var host = (sel.value ? sel.value + "." : "") + "travelata.ru/vietnam";
+    links.forEach(function(a){
+      var slug = a.getAttribute("data-slug");
+      a.href = box.dataset.base + encodeURIComponent("https://" + host + (slug ? "/resorts/" + slug : ""));
+    });
+  };
+})();
+</script>
+"""
 
 
 # Скрипт формы поиска: собирает ссылку /search/MOW2101TAS1 и открывает её через партнёрскую переадресацию
@@ -423,7 +494,7 @@ FINDER_JS = """
 """
 
 
-def search_form(cfg):
+def search_form(cfg, to="NHA", title="Найти билет на свою дату"):
     """Полоса «Найти билет на свою дату»: города и даты → поиск Aviasales по партнёрской ссылке.
     Ссылка собирается в браузере: /search/MOW2101TAS1 (туда) или MOW2101TAS28011 (туда-обратно)."""
     home = ['NHA', 'PQC', 'DAD', 'HAN', 'SGN']
@@ -439,10 +510,10 @@ def search_form(cfg):
     today = datetime.now(MSK).date().isoformat()
     return f"""<section class="finder-band"><div class="wrap">
 <form class="finder" id="finder" data-base="{esc(base)}" novalidate>
-<h2 class="finder-title">{icon("calendar")}<span>Найти билет на свою дату</span></h2>
+<h2 class="finder-title">{icon("calendar")}<span>{esc(title)}</span></h2>
 <label><span>Откуда</span><select name="from">{options("MOW")}</select></label>
 <button type="button" class="swap" aria-label="Поменять города местами">⇄</button>
-<label><span>Куда</span><select name="to">{options("NHA")}</select></label>
+<label><span>Куда</span><select name="to">{options(to)}</select></label>
 <label><span>Туда</span><input type="date" name="d1" min="{today}" required></label>
 <label><span>Обратно</span><input type="date" name="d2" min="{today}"></label>
 <button type="submit" class="btn">Найти билеты</button>
@@ -538,6 +609,8 @@ def home_page(cfg, routes, updated, articles):
 <div class="resorts">{''.join(tiles)}</div>
 </div></section>
 
+{tours_section(cfg, routes)}
+
 <section class="band dark"><div class="wrap">
 <h2>Когда лучше ехать во Вьетнам</h2>
 <p class="intro">Погода на курортах по месяцам. Выбирайте курорт под даты отпуска — или даты под курорт.</p>
@@ -579,7 +652,8 @@ def home_page(cfg, routes, updated, articles):
 """
     schema = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": f"{BASE_URL}/",
                "inLanguage": "ru"}]
-    return finish(page(title, description, "/", body, schema, solid_top=False), [cfg["links"].get("ad_label")])
+    return finish(page(title, description, "/", body, schema, solid_top=False),
+                  [cfg["links"].get("ad_label"), cfg.get("tours", {}).get("ad_label")])
 
 
 def load_articles():

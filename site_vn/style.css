@@ -282,3 +282,26 @@ p { margin: 0 0 14px; }
   .finder label:nth-of-type(4) { grid-column: 2 / -1; }
   .finder .btn { grid-column: 1 / -1; }
 }
+
+/* ── туры ── */
+.tours-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 26px; }
+.tours-head .intro { margin-bottom: 0; }
+.tour-from { display: flex; flex-direction: column; gap: 5px; font-size: 13px; color: var(--ink-soft); min-width: 240px; }
+.tour-from select { height: 48px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--line); background: #fff;
+  font: 500 16px/1 var(--text); color: var(--ink); }
+.tours { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.tour { position: relative; overflow: hidden; display: flex; align-items: flex-end; min-height: 330px; border-radius: 22px;
+  background: var(--jade) center/cover no-repeat; color: #fff; text-decoration: none; }
+.tour::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4,30,28,.05) 20%, rgba(4,30,28,.88)); }
+.tour:hover { color: #fff; }
+.tour-body { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px; width: 100%; }
+.tour-body b { font: 700 19px/1.15 var(--display); }
+.tour-body small { color: rgba(255,255,255,.85); font-size: 14px; line-height: 1.4; }
+.tour-body .tour-flight { color: var(--saffron); font-weight: 500; }
+.tour-btn { align-self: flex-start; margin-top: 8px; padding: 10px 14px; border-radius: 12px; font: 700 13px/1 var(--display);
+  background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.4);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.tour:hover .tour-btn { background: var(--saffron); border-color: var(--saffron); color: #2b1a00; }
+.tours-all { margin: 22px 0 6px; }
+@media (max-width: 900px) { .tours { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .tours { grid-template-columns: 1fr; } .tour { min-height: 240px; } .tour-from { width: 100%; } }
