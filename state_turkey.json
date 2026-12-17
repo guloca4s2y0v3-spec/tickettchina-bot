@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-IST-2026-12-12-5901",
-      "time": 1796895060.4353616
-    },
-    {
       "id": "LED-IST-2026-12-11-7623",
       "time": 1796896872.0695329
     },
@@ -423,27 +419,13 @@
     {
       "id": "EVN-IST-2027-01-11-6249",
       "time": 1797498075.022226
+    },
+    {
+      "id": "LED-IST-2026-12-20-10449",
+      "time": 1797499863.5684116
     }
   ],
   "queue": [
-    {
-      "flight_number": "595",
-      "link": "/search/LED2012IST1?t=DP17978091001797954000002415LEDMCXIST_633924ab16821fb715831ff878178f02_10796&search_date=17122026&expected_price_uuid=01a2827d-987c-8030-e687-36445b962cc3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dKRIfTdkZd_AHVJaI338EA&expected_price_source=share&expected_price_currency=rub&expected_price=10796",
-      "origin_airport": "LED",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-20T23:25:00+03:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "LED",
-      "price": 10796,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 2415,
-      "duration_to": 390,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21.561839080459773
-    },
     {
       "flight_number": "180",
       "link": "/search/BAK1501IST1?t=VF17999922001800000300000195GYDSAW_0b3da8cd497d3259154e1e743512a104_6390&search_date=16122026&expected_price_uuid=01a27fdd-a877-8030-2cc6-f7e77128b465&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=6390",
@@ -1081,7 +1063,8 @@
     4395276,
     7382009,
     6829374,
-    3853019
+    3853019,
+    1402190
   ],
   "vk_date": "2026-12-17",
   "vk_done": 3,
