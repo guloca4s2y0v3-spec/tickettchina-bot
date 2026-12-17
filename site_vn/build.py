@@ -626,9 +626,7 @@ def home_page(cfg, routes, updated, articles):
 
 <section class="band on-light alt"><div class="wrap">
 <h2>Перед поездкой</h2>
-<ul class="guides">{guides}
-<li><a href="/poleznoe/">{icon("card")}<span><b>Деньги и карты</b><small>Российские карты во Вьетнаме не работают:
-берите наличные доллары и меняйте на донги на месте.</small></span></a></li></ul>
+<ul class="guides">{guides}</ul>
 </div></section>
 
 <div class="band tight"><div class="wrap">{tg_box()}</div></div>
