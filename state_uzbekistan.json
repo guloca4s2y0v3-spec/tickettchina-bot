@@ -55,29 +55,13 @@
     {
       "id": "NMA-MOW-2026-12-24-5224",
       "time": 1797508531.8020787
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "2964",
-      "link": "/search/NMA0101SVX1?t=U617987664001798777500000185NMASVX_91d71ad5464c2bc5eaa8619d3badf06f_10010&search_date=17122026&expected_price_uuid=01a28297-2aff-8030-e280-5d4f86f6aa6b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g0RdoYEDM9j0QWmSHT21Zw&expected_price_source=share&expected_price_currency=rub&expected_price=10010",
-      "origin_airport": "NMA",
-      "destination_airport": "SVX",
-      "departure_at": "2027-01-01T01:20:00+05:00",
-      "airline": "U6",
-      "destination": "SVX",
-      "origin": "NMA",
-      "price": 10010,
-      "gate": "Ural Airlines",
-      "return_transfers": 0,
-      "duration": 185,
-      "duration_to": 185,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "NMA-SVX-2027-01-01-9978",
+      "time": 1797510327.9462795
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-17",
   "queue_total": 13,
   "used_photos": [
@@ -94,6 +78,7 @@
     1687591,
     4630827,
     6902540,
-    3872941
+    3872941,
+    1197567
   ]
 }
