@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NQZ-PQC-2026-12-16-26212",
-      "time": 1796892036.2929382
-    },
-    {
       "id": "MOW-SGN-2027-01-07-28171",
       "time": 1796893837.7924063
     },
@@ -367,27 +363,13 @@
     {
       "id": "OVB-HAN-2027-01-14-26674",
       "time": 1797496832.5768526
+    },
+    {
+      "id": "IKT-NHA-2026-12-28-28331",
+      "time": 1797498634.316593
     }
   ],
   "queue": [
-    {
-      "flight_number": "840",
-      "link": "/search/IKT2812NHA1?t=SU17984406001798461900000415IKTCXR_8bd11aa1648741260d9e1e2b85e841e2_28245&search_date=17122026&expected_price_uuid=01a28299-052d-8030-ee44-ed087e302e2a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5TiMVVK0bFHkw9Jmoq31Qg&expected_price_source=share&expected_price_currency=rub&expected_price=28245",
-      "origin_airport": "IKT",
-      "destination_airport": "CXR",
-      "departure_at": "2026-12-28T06:50:00+08:00",
-      "airline": "SU",
-      "destination": "NHA",
-      "origin": "IKT",
-      "price": 28245,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 415,
-      "duration_to": 415,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 8.486436781609195
-    },
     {
       "flight_number": "5233",
       "link": "/search/OVB2712NHA1?t=SU17983758001798461900001435OVBIKTCXR_cfa36c050f4860f3d45ad3fbb079bcf8_43389&search_date=17122026&expected_price_uuid=01a2829e-cfb6-8030-a664-d9b7ff2b12dc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=8slUBs1V617WGDojFm0_XQ&expected_price_source=share&expected_price_currency=rub&expected_price=43389",
@@ -672,7 +654,8 @@
     5827132,
     6564874,
     2158275,
-    5111601
+    5111601,
+    4873622
   ],
   "queue_total": 13
 }
