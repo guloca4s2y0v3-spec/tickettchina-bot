@@ -348,6 +348,7 @@ def route_page(r, cfg, routes, updated):
 <p class="crumbs"><a href="/">Главная</a> › <a href="{hub}">{esc(hub_name)}</a> › {esc(d if reverse else o)}</p>
 <h1>Авиабилеты {esc(o)} — {esc(d)}</h1>
 <p class="from-price">от {price}</p>
+<p><a class="btn hero-buy" href="{esc(ticket_link(cheapest, links))}" rel="sponsored nofollow">Купить на {cdate.day} {MONTHS[cdate.month - 1]} за {price}</a></p>
 <ul class="chips">{chips_html}</ul>
 </div></section>
 <div class="band"><div class="wrap split">
@@ -442,9 +443,12 @@ def home_page(cfg, routes, updated, articles):
             x = min(cands, key=lambda x: x["min_price"])
             t = x["cheapest"]
             dep = datetime.fromisoformat(t["departure_at"])
-            board.append(f'<a class="fare" href="/{x["slug"]}/"><b>{esc(x["origin_name"])} — {esc(x["dest_name"])}</b>'
-                         f'<small>{short_date(dep)}, {"прямой" if t.get("transfers", 0) == 0 else "с пересадкой"}</small>'
-                         f'<span class="price">{rub(t["price"])}</span></a>')
+            # Название ведёт на календарь цен, кнопка «Купить» — сразу к этому билету
+            board.append(f'<div class="fare"><a class="fare-route" href="/{x["slug"]}/">'
+                         f'<b>{esc(x["origin_name"])} — {esc(x["dest_name"])}</b>'
+                         f'<small>{short_date(dep)}, {"прямой" if t.get("transfers", 0) == 0 else "с пересадкой"}</small></a>'
+                         f'<span class="price">{rub(t["price"])}</span>'
+                         f'<a class="buy" href="{esc(ticket_link(t, cfg["links"]))}" rel="sponsored nofollow">Купить</a></div>')
 
     tiles, small = [], []
     for code, c in CITIES.items():
@@ -508,7 +512,7 @@ def home_page(cfg, routes, updated, articles):
 <div class="board" aria-labelledby="board-title">
 <div class="board-head"><h2 id="board-title">Табло дешёвых билетов</h2><span>{esc(updated)}</span></div>
 {''.join(board)}
-<p class="board-note">В одну сторону, на одного взрослого. Нажмите — откроются все даты.</p>
+<p class="board-note">В одну сторону, на одного взрослого. «Купить» — сразу к билету, название — цены на все даты.</p>
 </div>
 </div></section>
 
