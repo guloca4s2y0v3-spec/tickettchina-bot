@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "BAK-DXB-2026-12-18-15308",
-      "time": 1796897142.1829255
-    },
-    {
-      "id": "DXB-MOW-2026-12-29-7170",
-      "time": 1796898935.5555577
-    },
-    {
       "id": "AUH-MOW-2026-12-31-9311",
       "time": 1796900733.89663
     },
@@ -363,47 +355,13 @@
     {
       "id": "BAK-DXB-2027-01-07-17024",
       "time": 1797501938.473433
+    },
+    {
+      "id": "AUH-MOW-2026-12-31-7532",
+      "time": 1797503739.5493367
     }
   ],
   "queue": [
-    {
-      "flight_number": "992",
-      "link": "/search/DXB3112MOW1?t=DP17987307001798750200000385DWCVKO_ba17a4594be25dfc525f4acd8faa4ba2_5290&search_date=17122026&expected_price_uuid=01a28296-d29a-8030-2f85-765fd4269509&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xPktT0YTstSxAgTN49HhgQ&expected_price_source=share&expected_price_currency=rub&expected_price=5290",
-      "origin_airport": "DWC",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-31T15:25:00+04:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "DXB",
-      "price": 5290,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 385,
-      "duration_to": 385,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
-    {
-      "flight_number": "531",
-      "link": "/search/AUH3112MOW1?t=SU17987385001798759500000410AUHSVO_c044e45428b3235eab385883ee3e4cf2_7533&search_date=17122026&expected_price_uuid=01a2827d-3e53-8030-23f0-ac1b74467c73&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=AW6UX48vWydYFxFsGdFTKg&expected_price_source=share&expected_price_currency=rub&expected_price=7533",
-      "origin_airport": "AUH",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-31T17:35:00+04:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "AUH",
-      "price": 7533,
-      "gate": "Nebo.Travel",
-      "return_transfers": 0,
-      "duration": 410,
-      "duration_to": 410,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "902",
       "link": "/search/DXB2112TAS1?t=HH17978508001797868800000240DWCTAS_0e245fa40ba25dfaba08f9e16d4e9790_12083&search_date=17122026&expected_price_uuid=01a28180-c68e-8030-6878-978d7446fc1d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=clTWeUn5QfqF9xYV4PzEKw&expected_price_source=share&expected_price_currency=rub&expected_price=12082",
