@@ -15,27 +15,13 @@
     {
       "id": "MOW-SKD-2027-01-15-6160",
       "time": 1797490527.9585247
+    },
+    {
+      "id": "NQZ-TAS-2026-12-18-5779",
+      "time": 1797492328.3500445
     }
   ],
   "queue": [
-    {
-      "flight_number": "208",
-      "link": "/search/NQZ2212TAS1?t=C617979723001797980400000135NQZTAS_d7ac8e3c56f8cb4a2c6f703c67295eea_5741&search_date=17122026&expected_price_uuid=01a28282-a27d-8030-6821-e8709c666363&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5sBibI-L6hwh7VkpQv02Yw&expected_price_source=share&expected_price_currency=rub&expected_price=5741",
-      "origin_airport": "NQZ",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-22T20:45:00+06:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "NQZ",
-      "price": 5741,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 135,
-      "duration_to": 135,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.205873015873016
-    },
     {
       "flight_number": "6844",
       "link": "/search/KZN1501SKD1?t=DP18000336001800241500003345KZNSVOVKOSKD_e440da7d7638be3d98d69a1585120a31_7179&search_date=17122026&expected_price_uuid=01a2821b-a247-8030-e86c-042c4839c2bd&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eeRDQ5vNsLQcC44wykh8uw&expected_price_source=share&expected_price_currency=rub&expected_price=7179",
@@ -228,6 +214,7 @@
     196870,
     197035,
     198644,
-    2399794
+    2399794,
+    196522
   ]
 }
