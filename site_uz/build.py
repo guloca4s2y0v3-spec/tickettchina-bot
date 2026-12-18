@@ -175,7 +175,9 @@ def page(title, description, path, body, schema=None, solid_top=True, image="/as
 <meta property="og:image" content="{BASE_URL}{image}">
 <meta property="og:locale" content="ru_RU">
 <meta name="theme-color" content="#0b2147">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/unbounded-cyrillic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 {schema_tag}
