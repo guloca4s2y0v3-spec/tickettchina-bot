@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-BKK-2027-01-09-34257",
-      "time": 1796982645.4538317
-    },
-    {
-      "id": "LED-HKT-2026-12-14-33784",
-      "time": 1796984442.746789
-    },
-    {
       "id": "HKT-MOW-2026-12-28-18194",
       "time": 1796986243.2638526
     },
@@ -367,27 +359,13 @@
     {
       "id": "LED-HKT-2027-01-14-35218",
       "time": 1797587440.548385
+    },
+    {
+      "id": "SVX-BKK-2026-12-21-36288",
+      "time": 1797589249.319805
     }
   ],
   "queue": [
-    {
-      "flight_number": "652",
-      "link": "/search/SVX2712BKK1?t=SU17983386001798375800000500SVXBKK_9b4133bf449166398a00884894d39d6a_35374&search_date=18122026&expected_price_uuid=01a287c7-6d6d-8031-6b35-14a6db4a9312&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g0JyqXRl6LrMEO70WbNGCQ&expected_price_source=share&expected_price_currency=rub&expected_price=35374",
-      "origin_airport": "SVX",
-      "destination_airport": "BKK",
-      "departure_at": "2026-12-27T02:30:00+05:00",
-      "airline": "SU",
-      "destination": "BKK",
-      "origin": "SVX",
-      "price": 35374,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 500,
-      "duration_to": 500,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 8.597432950191571
-    },
     {
       "flight_number": "530",
       "link": "/search/HKT2512MOW1?t=C617981865001798236300001070HKTTASSVO_9663034242d11fed3e54e613d9562efa_17170&search_date=18122026&expected_price_uuid=01a287cb-181c-8030-e69a-c1766d9f5e1a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qgroBpn4eGFKigufcvfMmw&expected_price_source=share&expected_price_currency=rub&expected_price=17170",
