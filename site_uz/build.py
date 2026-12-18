@@ -453,9 +453,10 @@ def city_page(code, cfg, routes, updated):
 </div>
 <aside class="side"><div class="side-box"><h3>Другие города Узбекистана</h3><ul class="plain">{others}</ul></div></aside>
 </div></div>
+{hotel_wide(HOTELS[code][0], HOTELS[code][2], photo(code), cfg) if code in HOTELS else ""}
 <div class="band tight"><div class="wrap">{tg_box()}</div></div>"""
     schema = [breadcrumbs([("Главная", f"{BASE_URL}/"), (f"Билеты {to_place(name)}", BASE_URL + path)])]
-    return finish(page(title, description, path, body, schema, image=photo(code)), [cfg["links"].get("ad_label")])
+    return finish(page(title, description, path, body, schema, image=photo(code)), [cfg["links"].get("ad_label"), hotels_label(cfg) if code in HOTELS else None])
 
 
 # Скрипт формы поиска: собирает ссылку /search/MOW2101TAS1 и открывает её через партнёрскую переадресацию
@@ -480,6 +481,52 @@ FINDER_JS = """
 })();
 </script>
 """
+
+
+# ── Отели (Островок через Travelpayouts; ссылки созданы API links/v1/create, sub_id=site_hotel) ──
+OSTROVOK_LABEL = "Реклама. ООО «Бронирование гостиниц», ИНН 7703389880. erid: 2VtzqxcX5Ts"
+
+
+def hotels_label(cfg):
+    return cfg["links"].get("hotels_ad_label") or OSTROVOK_LABEL
+
+
+def hotel_card(title, hint, url, photo_url):
+    return (f'<a class="hotel" href="{esc(url)}" rel="sponsored nofollow">'
+            f'<span class="hotel-ph" style="background-image:url({photo_url})"></span>'
+            f'<span class="hotel-body"><b>{esc(title)}</b><small>{esc(hint)}</small>'
+            f'<span class="hotel-btn">Смотреть отели</span></span></a>')
+
+
+def hotel_wide(title, url, photo_url, cfg):
+    """Широкая карточка «Отели в …» на странице курорта/города."""
+    return f"""<div class="band tight"><div class="wrap">
+<a class="hotel-wide" href="{esc(url)}" rel="sponsored nofollow" style="background-image:url({photo_url})">
+<span class="hotel-wide-body"><b>{esc(title)}</b>
+<small>Цены за ночь, фото и отзывы гостей на Островке. Оплата российской картой.</small>
+<span class="btn">Смотреть отели</span></span></a>
+<p class="ad-inline">{esc(hotels_label(cfg))}</p>
+</div></div>"""
+
+
+HOTELS = {  # код города: (заголовок, подсказка, ссылка)
+    "TAS": ("Отели в Ташкенте", "Центр, рядом с метро и аэропортом", "https://ostrovok.tpk.lu/jU8w9H6R?erid=2VtzqxcX5Ts"),
+    "SKD": ("Отели в Самарканде", "У Регистана и в старом городе", "https://ostrovok.tpk.lu/dN30Y7QZ?erid=2VtzqxcX5Ts"),
+    "BHK": ("Отели в Бухаре", "Гостевые дома в старом городе", "https://ostrovok.tpk.lu/TF9M8atz?erid=2VtzqxcX5Ts"),
+    "UGC": ("Отели в Хиве", "Ичан-Кала — около 35 км от аэропорта Ургенча", "https://ostrovok.tpk.lu/m6RU0aQp?erid=2VtzqxcX5Ts"),
+    "FEG": ("Отели в Фергане", "Ферганская долина и горы", "https://ostrovok.tpk.lu/h5XcsAX4?erid=2VtzqxcX5Ts"),
+}
+
+
+def hotels_section(cfg):
+    cards = "".join(hotel_card(t, h, u, photo(k)) for k, (t, h, u) in HOTELS.items())
+    return f"""<section class="band on-light"><div class="wrap">
+<h2>Дешёвые отели в Узбекистане</h2>
+<p class="intro">Отели, хостелы и гостевые дома в Ташкенте, Самарканде, Бухаре и Хиве — с ценами за ночь,
+фото и отзывами на Островке. Оплатить можно российской картой.</p>
+<div class="hotels">{cards}</div>
+<p class="ad-inline">{esc(hotels_label(cfg))}</p>
+</div></section>"""
 
 
 def search_form(cfg):
@@ -624,6 +671,8 @@ def home_page(cfg, routes, updated, articles):
 {small_html}
 </div></section>
 
+{hotels_section(cfg)}
+
 <section class="band dark"><div class="wrap">
 <h2>Когда лучше ехать в Узбекистан</h2>
 <p class="intro">Лучшее время — весна и ранняя осень. Летом в пустынных Бухаре и Хиве бывает +40 °C, зимой холодно.</p>
@@ -665,7 +714,7 @@ def home_page(cfg, routes, updated, articles):
 """
     schema = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": f"{BASE_URL}/",
                "inLanguage": "ru"}]
-    return finish(page(title, description, "/", body, schema, solid_top=False), [cfg["links"].get("ad_label")])
+    return finish(page(title, description, "/", body, schema, solid_top=False), [cfg["links"].get("ad_label"), hotels_label(cfg)])
 
 
 def load_articles():

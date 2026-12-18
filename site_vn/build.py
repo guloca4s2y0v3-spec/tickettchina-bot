@@ -292,7 +292,7 @@ def route_page(r, cfg, routes, updated):
     chips_html = "".join(f'<li>{icon(i)}<span><small>{esc(a)}</small><b>{esc(b)}</b></span></li>' for i, a, b in chips)
 
     tour = tours_button({"origin": r["origin"], "destination": code}, cfg)
-    hotels = links.get("hotels_url")
+    hotels = HOTELS[code][2] if code in HOTELS else links.get("hotels_url")
     labels = [links.get("ad_label")]
     side_links = []
     if hotels:
@@ -422,9 +422,57 @@ def resort_page(code, cfg, routes, updated):
         for c in RESORTS if c != code)}</ul></div>
 </aside>
 </div></div>
+{hotel_wide(HOTELS[code][0], HOTELS[code][2], dest_photo, cfg) if code in HOTELS else ""}
 <div class="band tight"><div class="wrap">{tg_box()}</div></div>"""
     schema = [breadcrumbs([("Главная", f"{BASE_URL}/"), (f"Билеты {to_place(name)}", BASE_URL + path)])]
-    return finish(page(title, description, path, body, schema, image=dest_photo), [cfg["links"].get("ad_label")])
+    return finish(page(title, description, path, body, schema, image=dest_photo), [cfg["links"].get("ad_label"), hotels_label(cfg) if code in HOTELS else None])
+
+
+# ── Отели (Островок через Travelpayouts; ссылки созданы API links/v1/create, sub_id=site_hotel) ──
+OSTROVOK_LABEL = "Реклама. ООО «Бронирование гостиниц», ИНН 7703389880. erid: 2VtzqxcX5Ts"
+
+
+def hotels_label(cfg):
+    return cfg["links"].get("hotels_ad_label") or OSTROVOK_LABEL
+
+
+def hotel_card(title, hint, url, photo_url):
+    return (f'<a class="hotel" href="{esc(url)}" rel="sponsored nofollow">'
+            f'<span class="hotel-ph" style="background-image:url({photo_url})"></span>'
+            f'<span class="hotel-body"><b>{esc(title)}</b><small>{esc(hint)}</small>'
+            f'<span class="hotel-btn">Смотреть отели</span></span></a>')
+
+
+def hotel_wide(title, url, photo_url, cfg):
+    """Широкая карточка «Отели в …» на странице курорта/города."""
+    return f"""<div class="band tight"><div class="wrap">
+<a class="hotel-wide" href="{esc(url)}" rel="sponsored nofollow" style="background-image:url({photo_url})">
+<span class="hotel-wide-body"><b>{esc(title)}</b>
+<small>Цены за ночь, фото и отзывы гостей на Островке. Оплата российской картой.</small>
+<span class="btn">Смотреть отели</span></span></a>
+<p class="ad-inline">{esc(hotels_label(cfg))}</p>
+</div></div>"""
+
+
+HOTELS = {  # код: (заголовок, подсказка, ссылка, фото)
+    "NHA": ("Отели в Нячанге", "Пляж в центре города, много недорогих отелей", "https://ostrovok.tpk.lu/pwnr8UVY?erid=2VtzqxcX5Ts", "nha-trang"),
+    "PQC": ("Отели на Фукуоке", "Отели у моря и бунгало на пляже", "https://ostrovok.tpk.lu/y9yjIAGv?erid=2VtzqxcX5Ts", "fukuok"),
+    "DAD": ("Отели в Дананге", "Длинные пляжи, Хойан в 30 км", "https://ostrovok.tpk.lu/jSfT9VGf?erid=2VtzqxcX5Ts", "danang"),
+    "HAN": ("Отели в Ханое", "Старый квартал и поездки в Халонг", "https://ostrovok.tpk.lu/4d12H3La?erid=2VtzqxcX5Ts", "hanoj"),
+    "SGN": ("Отели в Хошимине", "Центр мегаполиса юга", "https://ostrovok.tpk.lu/uFmdQNjI?erid=2VtzqxcX5Ts", "hoshimin"),
+    "PHT": ("Отели в Фантхьете и Муйне", "Дюны, кайтсёрфинг и тихие пляжи", "https://ostrovok.tpk.lu/7wdI2HHr?erid=2VtzqxcX5Ts", "muine"),
+}
+
+
+def hotels_section(cfg):
+    cards = "".join(hotel_card(t, h, u, f"/assets/photos/{p}.webp") for t, h, u, p in HOTELS.values())
+    return f"""<section class="band on-light"><div class="wrap">
+<h2>Дешёвые отели во Вьетнаме</h2>
+<p class="intro">Летите сами, без тура? Отели, апартаменты и гостевые дома на всех курортах — с ценами за ночь,
+фото и отзывами на Островке. Оплатить можно российской картой.</p>
+<div class="hotels">{cards}</div>
+<p class="ad-inline">{esc(hotels_label(cfg))}</p>
+</div></section>"""
 
 
 # Туры Travelata по курортам: адрес страницы курорта; у городов вылета — свой поддомен (spb.travelata.ru …)
@@ -679,6 +727,8 @@ def home_page(cfg, routes, updated, articles):
 
 {tours_section(cfg, routes)}
 
+{hotels_section(cfg)}
+
 <section class="band dark"><div class="wrap">
 <h2>Когда лучше ехать во Вьетнам</h2>
 <p class="intro">Погода на курортах по месяцам. Выбирайте курорт под даты отпуска — или даты под курорт.</p>
@@ -719,7 +769,7 @@ def home_page(cfg, routes, updated, articles):
     schema = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": f"{BASE_URL}/",
                "inLanguage": "ru"}]
     return finish(page(title, description, "/", body, schema, solid_top=False),
-                  [cfg["links"].get("ad_label"), cfg.get("tours", {}).get("ad_label")])
+                  [cfg["links"].get("ad_label"), cfg.get("tours", {}).get("ad_label"), hotels_label(cfg)])
 
 
 def load_articles():
