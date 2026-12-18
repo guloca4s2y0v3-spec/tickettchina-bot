@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-LED-2026-12-31-9252",
-      "time": 1796990471.0703888
-    },
-    {
       "id": "IST-BAK-2027-01-08-8700",
       "time": 1796992260.4969206
     },
@@ -419,28 +415,13 @@
     {
       "id": "AYT-MOW-2026-12-31-5037",
       "time": 1797593465.2416914
+    },
+    {
+      "id": "IST-BAK-2027-01-09-5714",
+      "time": 1797595272.306753
     }
   ],
   "queue": [
-    {
-      "flight_number": "181",
-      "link": "/search/IST0901BAK1?t=VF17994801001799494200000175SAWGYD_ea22ff12534e2d9a371a3734fc8ddb27_5747&search_date=18122026&expected_price_uuid=01a28765-d6aa-8031-25dc-16444037786f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XZKbZf9NfGVGVmZMrk_cpg&expected_price_source=share&expected_price_currency=rub&expected_price=5747",
-      "origin_airport": "SAW",
-      "destination_airport": "GYD",
-      "departure_at": "2027-01-09T07:35:00+03:00",
-      "airline": "VF",
-      "destination": "BAK",
-      "origin": "IST",
-      "price": 5747,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 175,
-      "duration_to": 175,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "840",
       "link": "/search/AYT1912LED1?t=DP17977002001797755700000925AYTVKOLED_1ee21391b9663f20eb8aae94f56fe17d_8517&search_date=18122026&expected_price_uuid=01a287a1-b462-8031-6c7e-a80c710506f8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VnTolPvRrN7ZJoVRqkBnAQ&expected_price_source=share&expected_price_currency=rub&expected_price=8517",
@@ -1005,9 +986,10 @@
     6657711,
     4696967,
     4260049,
-    5091165
+    5091165,
+    2825731
   ],
   "vk_date": "2026-12-18",
-  "vk_done": 4,
+  "vk_done": 5,
   "queue_total": 15
 }
