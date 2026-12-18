@@ -363,27 +363,13 @@
     {
       "id": "MOW-HAN-2027-01-11-27177",
       "time": 1797583237.6136603
+    },
+    {
+      "id": "NQZ-PQC-2026-12-21-24521",
+      "time": 1797585038.482806
     }
   ],
   "queue": [
-    {
-      "flight_number": "744",
-      "link": "/search/NQZ1812PQC1?t=DV17976123001797671100000860NQZALAPQC_425624e9b201b583e69fa67a090b0741_28985&search_date=18122026&expected_price_uuid=01a287a6-00cb-8031-699b-dd52711931f7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Go1NhEZlts3337yh0fvDKQ&expected_price_source=share&expected_price_currency=rub&expected_price=28985",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-18T16:45:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 28985,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 860,
-      "duration_to": 515,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 5.280000000000001
-    },
     {
       "flight_number": "3831",
       "link": "/search/SVX2112PQC1?t=N417978220001797861300000535SVXPQC_585bf484cccbee87915ceadf27b70728_41639&search_date=18122026&expected_price_uuid=01a287ac-e7ec-8030-e196-d0a5df843e2c&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=uKwaAxU-XQVyQ4M3XQovWw&expected_price_source=share&expected_price_currency=rub&expected_price=41639",
@@ -681,7 +667,8 @@
     7133579,
     599202,
     2922896,
-    1888213
+    1888213,
+    6702325
   ],
   "queue_total": 13
 }
