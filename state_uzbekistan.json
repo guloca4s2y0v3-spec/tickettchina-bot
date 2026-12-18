@@ -103,28 +103,13 @@
     {
       "id": "TAS-LED-2026-12-21-4759",
       "time": 1797593126.6832032
+    },
+    {
+      "id": "NMA-MOW-2026-12-26-5237",
+      "time": 1797594946.3435907
     }
   ],
   "queue": [
-    {
-      "flight_number": "2612",
-      "link": "/search/NMA2612MOW1?t=U617983119001798321200000275NMADME_5f09174bc3f321f876a4b560db1f6807_5221&search_date=18122026&expected_price_uuid=01a287d2-c3d6-8030-ab14-3bff6c4e5072&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BnwgiChIbJhGqNcCf7Vidg&expected_price_source=share&expected_price_currency=rub&expected_price=5221",
-      "origin_airport": "NMA",
-      "destination_airport": "DME",
-      "departure_at": "2026-12-26T19:05:00+05:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "NMA",
-      "price": 5221,
-      "gate": "Ural Airlines",
-      "return_transfers": 0,
-      "duration": 275,
-      "duration_to": 275,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "2964",
       "link": "/search/NMA0101SVX1?t=U617987664001798777500000185NMASVX_91d71ad5464c2bc5eaa8619d3badf06f_10024&search_date=18122026&expected_price_uuid=01a287bc-e5fd-8031-2de8-4fe7b2409d53&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g0RdoYEDM9j0QWmSHT21Zw&expected_price_source=share&expected_price_currency=rub&expected_price=10024",
@@ -173,6 +158,7 @@
     198684,
     1450087,
     5041209,
-    2093362
+    2093362,
+    838558
   ]
 }
