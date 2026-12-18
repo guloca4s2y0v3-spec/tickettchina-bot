@@ -151,6 +151,14 @@ def page(title, description, path, body, schema=None, solid_top=True, image="/as
         schema_tag = f'<script type="application/ld+json">{schema_json}</script>'
     nav = "".join(f'<a href="/{slugify(name)}/"{" class=\"keep\"" if i == 0 else ""}>{esc(name)}</a>'
                   for i, name in enumerate(["Ташкент", "Самарканд", "Бухара", "Ургенч", "Фергана"]))
+    names = ["Ташкент", "Самарканд", "Бухара", "Ургенч", "Фергана"]
+    roll = "".join(f"<span>{esc(x)}</span>" for x in names + names[:1])
+    nav_m = (f'<div class="nav-m"><button type="button" class="nav-m-btn" aria-expanded="false" aria-controls="nav-m-list" '
+             f'aria-label="Города: открыть список"><span class="tick"><span class="tick-size">{esc(max(names, key=len))}</span>'
+             f'<span class="tick-in" aria-hidden="true">{roll}</span><span class="tick-static">Города</span></span>'
+             f'<span class="caret" aria-hidden="true">▾</span></button>'
+             f'<div class="nav-m-list" id="nav-m-list" hidden>'
+             + "".join(f'<a href="/{slugify(x)}/">{esc(x)}</a>' for x in names) + "</div></div>")
     return f"""<!doctype html>
 <html lang="ru">
 <head>
@@ -175,9 +183,27 @@ def page(title, description, path, body, schema=None, solid_top=True, image="/as
 <body>
 <header class="top{' solid' if solid_top else ''}"><div class="wrap">
 <a class="logo" href="/">{icon("plane")}<span>Билеты в Узбекистан</span></a>
-<div class="top-right"><nav aria-label="Города">{nav}</nav>
+<div class="top-right">{nav_m}<nav aria-label="Города">{nav}</nav>
 <a class="tg-top" href="https://t.me/{CHANNEL}" aria-label="Наш Telegram-канал @{CHANNEL}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 4.1 2.9 11.2c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.8-1.4-1.1zM8.6 13.9l9-5.7c.4-.3.8-.1.5.2l-7.4 6.7-.3 3.2z"/></svg><span>Мы в Telegram</span></a></div>
 </div></header>
+<script>
+(function () {{
+  var box = document.querySelector(".nav-m"); if (!box) return;
+  var btn = box.querySelector(".nav-m-btn"), list = box.querySelector(".nav-m-list"), roll = box.querySelector(".tick-in");
+  var n = roll.children.length - 1, i = 0, open = false;
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function step() {{
+    if (open || still || document.hidden) return;
+    i++; roll.style.transition = "transform .45s ease"; roll.style.transform = "translateY(" + (-i * 100 / (n + 1)) + "%)";
+    if (i === n) setTimeout(function () {{ roll.style.transition = "none"; roll.style.transform = "translateY(0)"; i = 0; }}, 480);
+  }}
+  setInterval(step, 2500);
+  function toggle(v) {{ open = v; list.hidden = !v; btn.setAttribute("aria-expanded", v ? "true" : "false"); }}
+  btn.addEventListener("click", function (e) {{ e.stopPropagation(); toggle(!open); }});
+  document.addEventListener("click", function (e) {{ if (open && !box.contains(e.target)) toggle(false); }});
+  document.addEventListener("keydown", function (e) {{ if (e.key === "Escape" && open) {{ toggle(false); btn.focus(); }} }});
+}})();
+</script>
 <main>
 {body}
 </main>

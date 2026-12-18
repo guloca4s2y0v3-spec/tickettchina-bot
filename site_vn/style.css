@@ -223,7 +223,6 @@ p { margin: 0 0 14px; }
 }
 @media (max-width: 640px) {
   body { font-size: 16px; }
-  .top nav a:not(.keep) { display: none; }
   .band { padding: 60px 0; }
   .resorts { grid-template-columns: 1fr; }
   .resort:nth-child(1) { grid-column: span 1; }
@@ -325,5 +324,37 @@ p { margin: 0 0 14px; }
   box-shadow: 0 8px 22px rgba(42,171,238,.35); }
 .tg-top:hover { background: #1e9bdd; color: #fff; }
 .tg-top svg { width: 20px; height: 20px; fill: currentColor; }
-@media (max-width: 900px) { .top nav a:not(.keep) { display: none; } }
 @media (max-width: 640px) { .tg-top { height: 42px; padding: 0 12px; } .tg-top span { display: none; } .tg-top svg { width: 22px; height: 22px; } }
+
+/* ── мобильная кнопка-«табло» с курортами в шапке (только телефон; на ПК — обычное меню) ── */
+.nav-m { display: none; position: relative; }
+.nav-m-btn { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 14px 0 18px; border-radius: 999px;
+  background: var(--glass); border: 1px solid var(--glass-line); color: #fff; font: 500 15px/1 var(--text); cursor: pointer;
+  backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); }
+.nav-m-btn:focus-visible { outline: 3px solid var(--saffron); outline-offset: 2px; }
+.tick { display: grid; height: 1.2em; overflow: hidden; line-height: 1.2em; text-align: left; }
+.tick > * { grid-area: 1 / 1; }
+.tick-size { visibility: hidden; }
+.tick-in { display: flex; flex-direction: column; }
+.tick-in span { height: 1.2em; white-space: nowrap; }
+.tick-static { display: none; }
+.caret { font-size: 12px; opacity: .85; transition: transform .2s; }
+.nav-m-btn[aria-expanded="true"] .caret { transform: rotate(180deg); }
+.nav-m-list { position: absolute; right: 0; top: calc(100% + 8px); min-width: 200px; padding: 6px; border-radius: 18px; z-index: 20;
+  background: var(--jade-deep); border: 1px solid var(--glass-line); box-shadow: 0 12px 30px rgba(0,0,0,.3); }
+.nav-m-list[hidden] { display: none; }
+.nav-m-list a { display: block; padding: 12px 14px; border-radius: 12px; color: #fff; text-decoration: none; font-weight: 500; font-size: 16px; }
+.nav-m-list a:hover, .nav-m-list a:focus-visible { background: rgba(255,255,255,.12); color: #fff; }
+@media (max-width: 900px) {
+  .top nav { display: none; }
+  .nav-m { display: block; }
+}
+@media (max-width: 640px) {
+  .top .wrap { gap: 10px; }
+  .top-right { gap: 8px; }
+  .logo { font-size: 14px; gap: 8px; min-width: 0; }
+  .logo .glass-ico { width: 34px; height: 34px; flex: none; }
+  .nav-m-btn { height: 40px; padding: 0 10px 0 13px; gap: 6px; font-size: 14px; }
+  .tg-top { height: 40px; width: 40px; padding: 0; justify-content: center; flex: none; }
+}
+@media (prefers-reduced-motion: reduce) { .tick-in, .tick-size { display: none; } .tick-static { display: block; } }
