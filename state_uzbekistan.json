@@ -79,27 +79,13 @@
     {
       "id": "ALA-TAS-2027-01-11-5766",
       "time": 1797582331.5438643
+    },
+    {
+      "id": "LED-SKD-2027-01-16-8237",
+      "time": 1797584158.281159
     }
   ],
   "queue": [
-    {
-      "flight_number": "202",
-      "link": "/search/LED1601SKD1?t=DP18001212001800164400000600LEDVKOSKD_2828dd82715bd02b7b8262dc3c14ee6b_8223&search_date=18122026&expected_price_uuid=01a287d0-8ac8-8030-226b-d059460654ad&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1su0veksDTaMM2hLFU1JLQ&expected_price_source=share&expected_price_currency=rub&expected_price=8223",
-      "origin_airport": "LED",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-16T17:40:00+03:00",
-      "airline": "DP",
-      "destination": "SKD",
-      "origin": "LED",
-      "price": 8223,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 600,
-      "duration_to": 350,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 16.584439446943193
-    },
     {
       "flight_number": "729",
       "link": "/search/MOW1601FEG1?t=DP18000855001800108300000260VKOFEG_dea2204df42a62a18dc0e8080f99504e_9119&search_date=18122026&expected_price_uuid=01a287b5-5718-8031-2390-b084f53f607d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=N_0ql-wtRuw_S6hos8Zk4Q&expected_price_source=share&expected_price_currency=rub&expected_price=9119",
@@ -254,6 +240,7 @@
     4603984,
     196511,
     4580839,
-    4580850
+    4580850,
+    196913
   ]
 }
