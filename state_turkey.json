@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-IST-2026-12-12-9292",
-      "time": 1796985059.119697
-    },
-    {
       "id": "AYT-MOW-2026-12-31-4983",
       "time": 1796986874.1700003
     },
@@ -419,27 +415,13 @@
     {
       "id": "TBS-AYT-2026-12-24-6289",
       "time": 1797588080.154857
+    },
+    {
+      "id": "TAS-IST-2026-12-19-10966",
+      "time": 1797589869.655774
     }
   ],
   "queue": [
-    {
-      "flight_number": "742",
-      "link": "/search/TAS2012IST1?t=DP17977350001797784800000950TASVKOIST_7fd0b309627c05236ed13069fc76f321_11422&search_date=18122026&expected_price_uuid=01a287a3-421f-8030-626c-ebd4e92c6527&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bM4jbG4vpKeWXVCEgDik0A&expected_price_source=share&expected_price_currency=rub&expected_price=11422",
-      "origin_airport": "TAS",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-20T02:50:00+05:00",
-      "airline": "DP",
-      "destination": "IST",
-      "origin": "TAS",
-      "price": 11422,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 950,
-      "duration_to": 580,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 23.750614347998415
-    },
     {
       "flight_number": "784",
       "link": "/search/IST2512MOW1?t=U617982156001798232700000285ISTDME_8b354a5646743473acc70d49ebb212ee_3590&search_date=18122026&expected_price_uuid=01a287b8-f97b-8031-2064-70b58ded7cf7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Tv5RaK9rWD5EhEXtXBH-6w&expected_price_source=share&expected_price_currency=rub&expected_price=3590",
@@ -1058,9 +1040,10 @@
     7509311,
     3973359,
     2690469,
-    6657711
+    6657711,
+    4696967
   ],
   "vk_date": "2026-12-18",
-  "vk_done": 3,
+  "vk_done": 4,
   "queue_total": 15
 }
