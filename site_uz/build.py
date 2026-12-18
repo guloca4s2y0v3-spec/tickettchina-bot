@@ -214,6 +214,16 @@ def page(title, description, path, body, schema=None, solid_top=True, image="/as
 <p><a href="/poleznoe/">Полезное о поездке в Узбекистан</a></p>
 <p class="ad">{{AD_LABELS}}</p>
 </div></footer>
+<button type="button" class="to-top" id="to-top" aria-label="Наверх" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></button>
+<script>
+(function () {{
+  var b = document.getElementById("to-top"); if (!b) return;
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function upd() {{ var on = window.scrollY > window.innerHeight; b.hidden = false; b.classList.toggle("on", on); }}
+  window.addEventListener("scroll", upd, {{ passive: true }}); upd();
+  b.addEventListener("click", function () {{ window.scrollTo({{ top: 0, behavior: still ? "auto" : "smooth" }}); }});
+}})();
+</script>
 </body>
 </html>
 """
