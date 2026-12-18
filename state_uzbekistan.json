@@ -99,28 +99,13 @@
     {
       "id": "TAS-MOW-2026-12-21-3210",
       "time": 1797591332.2257328
+    },
+    {
+      "id": "TAS-LED-2026-12-21-4759",
+      "time": 1797593126.6832032
     }
   ],
   "queue": [
-    {
-      "flight_number": "742",
-      "link": "/search/TAS2012LED1?t=DP17977350001797755700000465TASVKOLED_b4f3b8e723821790ded3429cba67cf98_4790&search_date=18122026&expected_price_uuid=01a287c0-3f00-8030-aba3-f67d20261f08&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nAT4Mh5_0j_7hKR4sVxHEA&expected_price_source=share&expected_price_currency=rub&expected_price=4790",
-      "origin_airport": "TAS",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-20T02:50:00+05:00",
-      "airline": "DP",
-      "destination": "LED",
-      "origin": "TAS",
-      "price": 4790,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 465,
-      "duration_to": 360,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "2612",
       "link": "/search/NMA2612MOW1?t=U617983119001798321200000275NMADME_5f09174bc3f321f876a4b560db1f6807_5221&search_date=18122026&expected_price_uuid=01a287d2-c3d6-8030-ab14-3bff6c4e5072&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BnwgiChIbJhGqNcCf7Vidg&expected_price_source=share&expected_price_currency=rub&expected_price=5221",
@@ -187,6 +172,7 @@
     10144188,
     198684,
     1450087,
-    5041209
+    5041209,
+    2093362
   ]
 }
