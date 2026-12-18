@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "HKT-LED-2026-12-29-19427",
-      "time": 1796989841.5252755
-    },
-    {
       "id": "BKK-LED-2026-12-22-18737",
       "time": 1796991645.9425454
     },
@@ -363,28 +359,13 @@
     {
       "id": "HKT-LED-2026-12-25-17376",
       "time": 1797592847.3396857
+    },
+    {
+      "id": "BKK-MOW-2026-12-22-18623",
+      "time": 1797594647.3438206
     }
   ],
   "queue": [
-    {
-      "flight_number": "526",
-      "link": "/search/BKK2212MOW1?t=C617979267001797976800001075BKKTASSVO_7ab604750e35268b3f90a11a648f6243_18570&search_date=18122026&expected_price_uuid=01a287b8-bd5f-8031-25d6-c3f10fdbb01b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TsubbVZPnHs2-tGm_QatkQ&expected_price_source=share&expected_price_currency=rub&expected_price=18570",
-      "origin_airport": "BKK",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-22T08:05:00+07:00",
-      "airline": "C6",
-      "destination": "MOW",
-      "origin": "BKK",
-      "price": 18570,
-      "gate": "Centrum Air",
-      "return_transfers": 0,
-      "duration": 1075,
-      "duration_to": 680,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "526",
       "link": "/search/BKK2212LED1?t=C617979267001797978900001110BKKTASLED_c2c738f44dae394f3e0c0fff1a52b500_18910&search_date=18122026&expected_price_uuid=01a287cd-40c1-8030-ae59-a3b266e5bd98&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l29fX7rQDSUi6fiHIrE-Hg&expected_price_source=share&expected_price_currency=rub&expected_price=18910",
