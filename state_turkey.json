@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-BAK-2027-01-08-8700",
-      "time": 1796992260.4969206
-    },
-    {
       "id": "IST-TAS-2026-12-31-13819",
       "time": 1796994070.6691537
     },
@@ -419,28 +415,13 @@
     {
       "id": "IST-BAK-2027-01-09-5714",
       "time": 1797595272.306753
+    },
+    {
+      "id": "AYT-LED-2026-12-21-6973",
+      "time": 1797597067.6548588
     }
   ],
   "queue": [
-    {
-      "flight_number": "840",
-      "link": "/search/AYT1912LED1?t=DP17977002001797755700000925AYTVKOLED_1ee21391b9663f20eb8aae94f56fe17d_8517&search_date=18122026&expected_price_uuid=01a287a1-b462-8031-6c7e-a80c710506f8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VnTolPvRrN7ZJoVRqkBnAQ&expected_price_source=share&expected_price_currency=rub&expected_price=8517",
-      "origin_airport": "AYT",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-19T17:10:00+03:00",
-      "airline": "DP",
-      "destination": "LED",
-      "origin": "AYT",
-      "price": 8517,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 925,
-      "duration_to": 385,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "3002",
       "link": "/search/IST0101TAS1?t=VF17987976001798866600001030SAWESBTAS_0f08032ed4ab2ca2e7c2c77db7cd5af4_12996&search_date=18122026&expected_price_uuid=01a287a0-bd6a-8040-6308-7c65928ff7fe&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jq_jq6jVC7g0wtamiuNgHQ&expected_price_source=share&expected_price_currency=rub&expected_price=12996",
@@ -987,7 +968,8 @@
     4696967,
     4260049,
     5091165,
-    2825731
+    2825731,
+    3714290
   ],
   "vk_date": "2026-12-18",
   "vk_done": 5,
