@@ -87,27 +87,13 @@
     {
       "id": "MOW-FEG-2027-01-16-9062",
       "time": 1797585932.0327268
+    },
+    {
+      "id": "SVX-UGC-2027-01-04-14890",
+      "time": 1797587732.3903427
     }
   ],
   "queue": [
-    {
-      "flight_number": "2265",
-      "link": "/search/SVX0401UGC1?t=U617990400001799084400000740SVXTASUGC_60b9e8138ef44d720625eee79a4d4840_12028&search_date=18122026&expected_price_uuid=01a287a6-377f-8030-e0af-4929f576addf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YeAsF0XdzMHUiVBtf0Tobw&expected_price_source=share&expected_price_currency=rub&expected_price=12028",
-      "origin_airport": "SVX",
-      "destination_airport": "UGC",
-      "departure_at": "2027-01-04T05:20:00+05:00",
-      "airline": "U6",
-      "destination": "UGC",
-      "origin": "SVX",
-      "price": 12028,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 740,
-      "duration_to": 275,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "998",
       "link": "/search/SKD2012MOW1?t=DP17977482001797756600000260SKDVKO_7d5862dafa5566b75e8ee22268cadfbe_2880&search_date=18122026&expected_price_uuid=01a287c7-aaa8-8030-2687-2d2cf66adf20&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mOit3n9KqOTxMWV4XFtg2g&expected_price_source=share&expected_price_currency=rub&expected_price=2880",
@@ -228,6 +214,7 @@
     4580839,
     4580850,
     196913,
-    10144188
+    10144188,
+    198684
   ]
 }
