@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-HAN-2026-12-12-16286",
-      "time": 1796969622.6663795
-    },
-    {
-      "id": "ALA-PQC-2026-12-12-21738",
-      "time": 1796971235.8482668
-    },
-    {
       "id": "VVO-SGN-2027-01-10-18072",
       "time": 1796973039.3687453
     },
@@ -367,27 +359,13 @@
     {
       "id": "VVO-HAN-2027-01-13-17441",
       "time": 1797574412.0030766
+    },
+    {
+      "id": "ALA-PQC-2026-12-22-16881",
+      "time": 1797576060.262648
     }
   ],
   "queue": [
-    {
-      "flight_number": "161",
-      "link": "/search/ALA1812PQC1?t=KC17976333001797666900000440ALAPQC_a8e6c2607cfdedd5bb213feddfe4b4a5_21742&search_date=18122026&expected_price_uuid=01a287a7-09ad-8030-ecf6-0e9c115639aa&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=apDmZKWaTuKQ4Oj0HLmevQ&expected_price_source=share&expected_price_currency=rub&expected_price=21742",
-      "origin_airport": "ALA",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-18T22:35:00+06:00",
-      "airline": "KC",
-      "destination": "PQC",
-      "origin": "ALA",
-      "price": 21742,
-      "gate": "AviaOperator",
-      "return_transfers": 0,
-      "duration": 440,
-      "duration_to": 440,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 7.175172413793104
-    },
     {
       "flight_number": "5468",
       "link": "/search/VVO1401SGN1?t=VJ17998866001799982300001775VVOPKXSGN_ea6a48b83a2f8867b38802d435154e13_17983&search_date=18122026&expected_price_uuid=01a28785-141e-8031-2489-4915482846db&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DHj1BfWRLb1d3Q1aeGILhA&expected_price_source=share&expected_price_currency=rub&expected_price=17983",
@@ -770,7 +748,8 @@
     3934585,
     1573572,
     3709266,
-    4867726
+    4867726,
+    1530021
   ],
   "queue_total": 13
 }
