@@ -419,27 +419,13 @@
     {
       "id": "MOW-IST-2027-01-17-6475",
       "time": 1797579062.2987146
+    },
+    {
+      "id": "EVN-IST-2027-01-13-6245",
+      "time": 1797580872.302976
     }
   ],
   "queue": [
-    {
-      "flight_number": "553",
-      "link": "/search/EVN1301IST1?t=PC17998101001799815200000145EVNSAW_09c1e616916a8134de29d31d3818fc83_6244&search_date=17122026&expected_price_uuid=01a28492-4fdf-8031-2967-b985702f1ed7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_JAv6a69Jwk3O-huOZBDZw&expected_price_source=share&expected_price_currency=rub&expected_price=6245",
-      "origin_airport": "EVN",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-13T03:15:00+04:00",
-      "airline": "PC",
-      "destination": "IST",
-      "origin": "EVN",
-      "price": 6245,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 145,
-      "duration_to": 145,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.268888888888889
-    },
     {
       "flight_number": "202",
       "link": "/search/LED1301AYT1?t=DP17998620001799928600001110LEDVKOAYT_c3a1e0e0201cf089d5069f5411006d24_9540&search_date=18122026&expected_price_uuid=01a28768-de4a-8030-a579-f7a1be220e6e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mcLLE2CPyoM8ULVMcKDuWw&expected_price_source=share&expected_price_currency=rub&expected_price=9540",
@@ -1143,7 +1129,8 @@
     2135533,
     2644455,
     4386302,
-    889640
+    889640,
+    1139844
   ],
   "vk_date": "2026-12-18",
   "vk_done": 2,
