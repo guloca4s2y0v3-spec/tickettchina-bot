@@ -67,27 +67,13 @@
     {
       "id": "KZN-SKD-2027-01-16-6911",
       "time": 1797576948.3434358
+    },
+    {
+      "id": "NQZ-TAS-2026-12-20-5738",
+      "time": 1797578733.7080014
     }
   ],
   "queue": [
-    {
-      "flight_number": "208",
-      "link": "/search/NQZ2212TAS1?t=C617979723001797980400000135NQZTAS_d7ac8e3c56f8cb4a2c6f703c67295eea_5761&search_date=18122026&expected_price_uuid=01a287c1-a9bb-8030-2e58-9819a63c7b4c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5sBibI-L6hwh7VkpQv02Yw&expected_price_source=share&expected_price_currency=rub&expected_price=5761",
-      "origin_airport": "NQZ",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-22T20:45:00+06:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "NQZ",
-      "price": 5761,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 135,
-      "duration_to": 135,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.132512077294686
-    },
     {
       "flight_number": "446",
       "link": "/search/OVB1401TAS1?t=C617999520001799956800000200OVBTAS_fdbed66c0fcad2c1ec4053045591ca6c_6985&search_date=18122026&expected_price_uuid=01a287d1-2f63-8030-a4f0-fdcdf8619fef&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FSpqzTBDIWFXAsN0aCYn0Q&expected_price_source=share&expected_price_currency=rub&expected_price=6985",
@@ -293,6 +279,7 @@
     3872941,
     1197567,
     196942,
-    4603984
+    4603984,
+    196511
   ]
 }
