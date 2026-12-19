@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AUH-MOW-2026-12-30-8169",
-      "time": 1797073537.043781
-    },
-    {
       "id": "DXB-TAS-2026-12-22-12118",
       "time": 1797075331.1920898
     },
@@ -355,28 +351,13 @@
     {
       "id": "DXB-MOW-2026-12-31-4870",
       "time": 1797676555.6099157
+    },
+    {
+      "id": "AUH-MOW-2026-12-31-6689",
+      "time": 1797678358.889589
     }
   ],
   "queue": [
-    {
-      "flight_number": "531",
-      "link": "/search/AUH3112MOW1?t=SU17987385001798759500000410AUHSVO_c044e45428b3235eab385883ee3e4cf2_6689&search_date=19122026&expected_price_uuid=01a28ce0-79a2-8031-6f4e-f1f790317446&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=AW6UX48vWydYFxFsGdFTKg&expected_price_source=share&expected_price_currency=rub&expected_price=6689",
-      "origin_airport": "AUH",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-31T17:35:00+04:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "AUH",
-      "price": 6689,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 410,
-      "duration_to": 410,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "902",
       "link": "/search/DXB3112TAS1?t=HH17987382001798756200000240DWCTAS_378bc8fafbea48ac5be0325679240a80_12027&search_date=19122026&expected_price_uuid=01a28cb6-4017-8031-64b3-59099bca9cf6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=kw1eG6EongYO7h_nrsfJYA&expected_price_source=share&expected_price_currency=rub&expected_price=12027",
