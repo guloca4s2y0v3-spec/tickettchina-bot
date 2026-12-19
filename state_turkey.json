@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-MOW-2026-12-31-4980",
-      "time": 1797073272.0623784
-    },
-    {
       "id": "IST-MOW-2026-12-25-5630",
       "time": 1797075064.8748298
     },
@@ -419,28 +415,13 @@
     {
       "id": "TAS-IST-2026-12-22-12065",
       "time": 1797676262.5472794
+    },
+    {
+      "id": "IST-MOW-2026-12-26-3668",
+      "time": 1797678089.5397675
     }
   ],
   "queue": [
-    {
-      "flight_number": "784",
-      "link": "/search/IST0101MOW1?t=U617988204001798837500000285ISTDME_fbe00d10c9f5be3ff534b74d1bcd73cc_3633&search_date=19122026&expected_price_uuid=01a28ce3-1ebd-8030-a307-3e8603351f37&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Tv5RaK9rWD5EhEXtXBH-6w&expected_price_source=share&expected_price_currency=rub&expected_price=3633",
-      "origin_airport": "IST",
-      "destination_airport": "DME",
-      "departure_at": "2027-01-01T16:20:00+03:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "IST",
-      "price": 3633,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 285,
-      "duration_to": 285,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "860",
       "link": "/search/AYT2712MOW1?t=DP17983794001798396800000290AYTVKO_c0ae5a39fc2a97a3d22cb2d10940286a_4988&search_date=19122026&expected_price_uuid=01a28cd3-5e9b-8031-6608-eb72aa7fb37f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2dW41kgjKAtyLG-X2bDjGA&expected_price_source=share&expected_price_currency=rub&expected_price=4988",
@@ -1056,7 +1037,8 @@
     703340,
     7135192,
     2188885,
-    2378564
+    2378564,
+    4294240
   ],
   "vk_date": "2026-12-19",
   "vk_done": 4,
