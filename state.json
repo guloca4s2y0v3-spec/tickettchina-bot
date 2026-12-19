@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IKT-HRB-2026-12-18-11239",
-      "time": 1797065150.7995257
-    },
-    {
       "id": "KHV-BJS-2026-12-18-10715",
       "time": 1797066940.9613717
     },
@@ -311,28 +307,14 @@
     {
       "id": "KHV-SHA-2027-01-07-13634",
       "time": 1797668146.9078991
+    },
+    {
+      "id": "VVO-HRB-2026-12-21-6691",
+      "time": 1797669947.3272595
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6645",
-      "link": "/search/VVO2112HRB1?t=SU17978292001797827700000095VVOHRB_3fe6dcb45660f1d8646aae1ea033c7db_6691&search_date=19122026&expected_price_uuid=01a28ce6-f06f-8031-279c-7d772c5b1ea0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ROwb3k4CPFVGeQbITMLFZg&expected_price_source=share&expected_price_currency=rub&expected_price=6691",
-      "origin_airport": "VVO",
-      "destination_airport": "HRB",
-      "departure_at": "2026-12-21T05:00:00+10:00",
-      "airline": "FV",
-      "destination": "HRB",
-      "origin": "VVO",
-      "price": 6691,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 95,
-      "duration_to": 95,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "5725",
       "link": "/search/OVB0901BJS1?t=S717994606001799480100000265OVBPKX_fbf4526853ec8919238cb5adfad80223_15998&search_date=19122026&expected_price_uuid=01a28cca-7499-8030-269a-03ba098091b3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=G1Ua4V0WGCBWA2vjmFGLug&expected_price_source=share&expected_price_currency=rub&expected_price=15998",
@@ -927,9 +909,10 @@
     1025099,
     5672641,
     7766079,
-    1846009
+    1846009,
+    1587034
   ],
   "queue_total": 13,
   "vk_date": "2026-12-19",
-  "vk_done": 2
+  "vk_done": 3
 }
