@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KHV-HRB-2026-12-14-9315",
-      "time": 1797061548.9245808
-    },
-    {
       "id": "VVO-BJS-2026-12-13-7722",
       "time": 1797063342.6521473
     },
@@ -311,28 +307,14 @@
     {
       "id": "BQS-HRB-2026-12-21-14291",
       "time": 1797664548.2867668
+    },
+    {
+      "id": "VVO-BJS-2027-01-09-6691",
+      "time": 1797666344.1324096
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "5468",
-      "link": "/search/VVO0901BJS1?t=SU17994546001799457600000170VVOPKX_8d41c014166c3652b69471b101dcac1b_6691&search_date=19122026&expected_price_uuid=01a28cea-da20-8030-646d-a91fab5b8696&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6xMnBcHRHWTDCsEkDLayIQ&expected_price_source=share&expected_price_currency=rub&expected_price=6691",
-      "origin_airport": "VVO",
-      "destination_airport": "PKX",
-      "departure_at": "2027-01-09T00:30:00+10:00",
-      "airline": "HZ",
-      "destination": "BJS",
-      "origin": "VVO",
-      "price": 6691,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 170,
-      "duration_to": 170,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "6222",
       "link": "/search/KHV0701SHA1?t=S717993280001799370600000830KHVVVOPVG_7171d84d90ade11b7e04f28f43d3edb2_13634&search_date=19122026&expected_price_uuid=01a28ca1-a8e5-8031-666d-bc31d01f5acc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1Uy9gLCMdpzmxKVBWF9vcw&expected_price_source=share&expected_price_currency=rub&expected_price=13634",
@@ -961,9 +943,10 @@
     540123,
     2334304,
     1025099,
-    5672641
+    5672641,
+    7766079
   ],
   "queue_total": 13,
   "vk_date": "2026-12-19",
-  "vk_done": 1
+  "vk_done": 2
 }
