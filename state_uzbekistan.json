@@ -127,27 +127,13 @@
     {
       "id": "OVB-TAS-2027-01-18-6965",
       "time": 1797668730.8855574
+    },
+    {
+      "id": "ALA-TAS-2027-01-16-5763",
+      "time": 1797670532.5688965
     }
   ],
   "queue": [
-    {
-      "flight_number": "602",
-      "link": "/search/ALA1101TAS1?t=HH17996970001799702400000090ALATAS_7189ef47c271be63a23c3e5ddca9d284_5763&search_date=19122026&expected_price_uuid=01a28c83-5a5e-8030-602b-26c333ac8e55&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=frL2UcKn7IhwToFLO8mruA&expected_price_source=share&expected_price_currency=rub&expected_price=5763",
-      "origin_airport": "ALA",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-11T19:50:00+06:00",
-      "airline": "HH",
-      "destination": "TAS",
-      "origin": "ALA",
-      "price": 5763,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 90,
-      "duration_to": 90,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 4.402298850574713
-    },
     {
       "flight_number": "204",
       "link": "/search/LED1601SKD1?t=DP18001341001800250800001825LEDVKOSKD_81d0420b2b83e46c2e063d5abfe3d043_8737&search_date=19122026&expected_price_uuid=01a28cf8-4b22-8030-e7a6-f615c529f678&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jV5QPRRotVbfl2o1-vLFmA&expected_price_source=share&expected_price_currency=rub&expected_price=8737",
@@ -332,6 +318,7 @@
     4761903,
     2399796,
     4580848,
-    5270099
+    5270099,
+    198840
   ]
 }
