@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-NHA-2026-12-22-43151",
-      "time": 1797070234.7965043
-    },
-    {
       "id": "PQC-ALA-2026-12-13-9316",
       "time": 1797072047.9256003
     },
@@ -363,27 +359,13 @@
     {
       "id": "VVO-NHA-2026-12-25-33094",
       "time": 1797673244.5889812
+    },
+    {
+      "id": "SVX-PQC-2026-12-21-39470",
+      "time": 1797675039.67356
     }
   ],
   "queue": [
-    {
-      "flight_number": "1073",
-      "link": "/search/SVX2112PQC1?t=DV17978568001797930300001105SVXALAPQC_9e4260ec0aeaed91647d90b78e92e919_38055&search_date=19122026&expected_price_uuid=01a28cd9-73c5-8030-eb40-1d379720f773&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IVqeHSwJk0KbkSp-6wPQdQ&expected_price_source=share&expected_price_currency=rub&expected_price=38055",
-      "origin_airport": "SVX",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-21T12:40:00+05:00",
-      "airline": "WZ",
-      "destination": "PQC",
-      "origin": "SVX",
-      "price": 38055,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1105,
-      "duration_to": 590,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "295",
       "link": "/search/NHA2012MOW1?t=SU17977779001797803100000660CXRSVO_650e9ac23f1d5dd87d5e62a905f32d13_9555&search_date=19122026&expected_price_uuid=01a28ceb-fe96-8031-675f-1654eb0841da&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=7jaYM7GKtQZ4CdVzfCL5mQ&expected_price_source=share&expected_price_currency=rub&expected_price=9555",
@@ -660,7 +642,8 @@
     1649480,
     7659866,
     6530523,
-    4364342
+    4364342,
+    10115376
   ],
   "queue_total": 13
 }
