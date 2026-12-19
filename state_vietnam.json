@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "PQC-MOW-2026-12-14-17933",
-      "time": 1797075632.0247362
-    },
-    {
       "id": "NHA-OVB-2026-12-29-20506",
       "time": 1797077434.1899776
     },
@@ -363,28 +359,13 @@
     {
       "id": "PQC-ALA-2026-12-23-9363",
       "time": 1797678640.843029
+    },
+    {
+      "id": "PQC-MOW-2026-12-25-17075",
+      "time": 1797680438.1288106
     }
   ],
   "queue": [
-    {
-      "flight_number": "5357",
-      "link": "/search/PQC2512MOW1?t=DV17981982001798239600000930PQCNQZZIA_1fc1bf7b1304e93327ad269188c595dd_18093&search_date=19122026&expected_price_uuid=01a28c95-ce04-8031-6e1c-d54c2c53768b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qIZgceO3exqg3mkBDv4N8w&expected_price_source=share&expected_price_currency=rub&expected_price=18093",
-      "origin_airport": "PQC",
-      "destination_airport": "ZIA",
-      "departure_at": "2026-12-25T11:30:00+07:00",
-      "airline": "DV",
-      "destination": "MOW",
-      "origin": "PQC",
-      "price": 18093,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 930,
-      "duration_to": 835,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "67",
       "link": "/search/NHA2912OVB1?t=VJ17985474001798648800001690CXRNQZOVB_442da7cc4d7ae858964a06add0035382_19823&search_date=19122026&expected_price_uuid=01a28ce7-c3f8-8030-28f3-71dc7e221817&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FgSYpBEnYnTKHRndUhcVSA&expected_price_source=share&expected_price_currency=rub&expected_price=19823",
@@ -607,7 +588,8 @@
     4364342,
     10115376,
     4343180,
-    2594707
+    2594707,
+    1029677
   ],
   "queue_total": 13
 }
