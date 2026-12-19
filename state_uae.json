@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AER-DXB-2026-12-15-9211",
-      "time": 1797057331.490402
-    },
-    {
       "id": "KZN-DXB-2026-12-15-7539",
       "time": 1797059132.446937
     },
@@ -355,27 +351,13 @@
     {
       "id": "MOW-AUH-2026-12-21-7788",
       "time": 1797660421.8808014
+    },
+    {
+      "id": "SVX-AUH-2026-12-20-9904",
+      "time": 1797662139.461399
     }
   ],
   "queue": [
-    {
-      "flight_number": "406",
-      "link": "/search/SVX2012AUH1?t=DP17977458001797786300000735SVXVKOAUH_e05501fb43ff4b4bc03e64763d6a8b1a_9904&search_date=19122026&expected_price_uuid=01a28cb5-cda4-8040-6903-ce1fc28b9f79&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rJ4bvzmhXcez9Dj8u9fiPQ&expected_price_source=share&expected_price_currency=rub&expected_price=9904",
-      "origin_airport": "SVX",
-      "destination_airport": "AUH",
-      "departure_at": "2026-12-20T05:50:00+05:00",
-      "airline": "DP",
-      "destination": "AUH",
-      "origin": "SVX",
-      "price": 9904,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 735,
-      "duration_to": 560,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "991",
       "link": "/search/MOW2212DXB1?t=DP17979228001797950100000395VKODWC_ff2b80fe3a88d5aac206d18dcc76695b_8420&search_date=19122026&expected_price_uuid=01a28ce3-c0a5-8030-ef41-7e06ead74432&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=arTaAqB6GoSYOfteH1vdKg&expected_price_source=share&expected_price_currency=rub&expected_price=8420",
