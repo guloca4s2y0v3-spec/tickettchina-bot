@@ -788,7 +788,19 @@ def guides_page(cfg, articles):
 </div></div>"""
     return finish(page("Полезное о поездке в Узбекистан: виза, регистрация, деньги",
                        "Что нужно знать перед поездкой в Узбекистан: виза для россиян, регистрация, карты и наличные, сезоны.",
-                       "/poleznoe/", body), [])
+                       "/poleznoe/", body, guides_schema(articles)), [])
+
+
+def guides_schema(articles):
+    """Разметка для страницы «Полезное»: хлебные крошки и список статей."""
+    return [
+        breadcrumbs([("Главная", f"{BASE_URL}/"), ("Полезное", f"{BASE_URL}/poleznoe/")]),
+        {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Полезное", "inLanguage": "ru",
+         "url": f"{BASE_URL}/poleznoe/",
+         "mainEntity": {"@type": "ItemList", "itemListElement": [
+             {"@type": "ListItem", "position": i, "url": f"{BASE_URL}/poleznoe/{a['slug']}/", "name": a["h1"]}
+             for i, a in enumerate(articles, 1)]}},
+    ]
 
 
 FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#163a73"/>'
