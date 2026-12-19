@@ -313,7 +313,9 @@ p { margin: 0 0 14px; }
   background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.4);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 .tour:hover .tour-btn { background: var(--saffron); border-color: var(--saffron); color: #2b1a00; }
-.tours-all { margin: 22px 0 6px; }
+.tours-all { margin: 22px 0 6px; display: flex; flex-wrap: wrap; gap: 12px; }
+.tours-all .btn:not(.btn-hot) { background: transparent; color: var(--jade); box-shadow: inset 0 0 0 2px var(--jade); }
+.tours-all .btn:not(.btn-hot):hover { background: var(--jade); color: #fff; }
 @media (max-width: 900px) { .tours { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .tours { grid-template-columns: 1fr; } .tour { min-height: 240px; } .tour-from { width: 100%; } }
 

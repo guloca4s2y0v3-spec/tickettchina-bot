@@ -560,12 +560,13 @@ def tours_section(cfg, routes):
         flight = [x["min_price"] for x in routes if x["dest"] == code and x["origin"] == "MOW"]
         note = f'<small class="tour-flight">Перелёт из Москвы от {rub(min(flight))}</small>' if flight else ""
         url = f"https://travelata.ru/vietnam/resorts/{slug}"
-        cards.append(f'<a class="tour" data-slug="{slug}" href="{esc(tour_link(cfg, url, "site_tour"))}" rel="sponsored nofollow" '
+        cards.append(f'<a class="tour" data-path="/vietnam/resorts/{slug}" href="{esc(tour_link(cfg, url, "site_tour"))}" rel="sponsored nofollow" '
                      f'style="background-image:url(/assets/photos/{photo_name}.webp)"><span class="tour-body">'
                      f'<b>Туры {esc(("на " if code == "PQC" else "в ") + (TO_TOUR.get(name, name)))}</b><small>{esc(about)}</small>{note}'
                      f'<span class="tour-btn">Смотреть туры</span></span></a>')
     options = "".join(f'<option value="{sub}">из {esc(city)}</option>' for sub, city in TOUR_CITIES)
     all_url = "https://travelata.ru/vietnam"
+    hot_url = "https://travelata.ru/tury/vietnam"  # «Горящие туры» на Travelata: туры с ближайшим вылетом, обычно дешевле
     return f"""<section class="band"><div class="wrap">
 <div class="tours-head">
 <div><h2>Туры во Вьетнам</h2>
@@ -574,7 +575,8 @@ def tours_section(cfg, routes):
 <label class="tour-from"><span>Город вылета</span><select id="tour-from">{options}</select></label>
 </div>
 <div class="tours" id="tours" data-base="{esc(base)}">{''.join(cards)}</div>
-<p class="tours-all"><a class="btn" id="tours-all" data-slug="" href="{esc(tour_link(cfg, all_url, 'site_tour'))}" rel="sponsored nofollow">Все туры во Вьетнам</a></p>
+<p class="tours-all"><a class="btn btn-hot" id="tours-hot" data-path="/tury/vietnam" href="{esc(tour_link(cfg, hot_url, 'site_tour_hot'))}" rel="sponsored nofollow">🔥 Горящие туры во Вьетнам</a>
+<a class="btn" id="tours-all" data-path="/vietnam" href="{esc(tour_link(cfg, all_url, 'site_tour'))}" rel="sponsored nofollow">Все туры во Вьетнам</a></p>
 <p class="ad-inline">{esc(cfg["tours"].get("ad_label", ""))}</p>
 </div></section>""" + TOURS_JS
 
@@ -585,12 +587,13 @@ TOURS_JS = """
 <script>
 (function(){
   var sel = document.getElementById("tour-from"), box = document.getElementById("tours"); if (!sel || !box) return;
-  var links = Array.prototype.slice.call(box.querySelectorAll("a.tour")).concat([document.getElementById("tours-all")]);
+  var links = Array.prototype.slice.call(box.querySelectorAll("a.tour")).concat([document.getElementById("tours-hot"), document.getElementById("tours-all")]);
   sel.onchange = function(){
-    var host = (sel.value ? sel.value + "." : "") + "travelata.ru/vietnam";
+    var host = (sel.value ? sel.value + "." : "") + "travelata.ru";
     links.forEach(function(a){
-      var slug = a.getAttribute("data-slug");
-      a.href = box.dataset.base + encodeURIComponent("https://" + host + (slug ? "/resorts/" + slug : ""));
+      var base = box.dataset.base;
+      if (a.id === "tours-hot") base = base.replace("sub_id=site_tour", "sub_id=site_tour_hot");
+      a.href = base + encodeURIComponent("https://" + host + a.getAttribute("data-path"));
     });
   };
 })();
