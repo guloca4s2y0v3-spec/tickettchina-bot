@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-IST-2026-12-12-7703",
-      "time": 1797067857.1580515
-    },
-    {
       "id": "KZN-AYT-2026-12-15-6218",
       "time": 1797069669.041068
     },
@@ -419,27 +415,13 @@
     {
       "id": "TBS-AYT-2026-12-24-6238",
       "time": 1797670896.662819
+    },
+    {
+      "id": "LED-IST-2027-01-17-8965",
+      "time": 1797672664.2745373
     }
   ],
   "queue": [
-    {
-      "flight_number": "6502",
-      "link": "/search/LED1201IST1?t=N417997732001799856900001395LEDKZNIST_06f8443e64068cf1cc6e52db8cc85865_9669&search_date=19122026&expected_price_uuid=01a28cbb-0e89-8030-aec5-72a8b168a357&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5HKPp1V3t_KNY6zXI2njLQ&expected_price_source=share&expected_price_currency=rub&expected_price=9669",
-      "origin_airport": "LED",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-12T17:00:00+03:00",
-      "airline": "N4",
-      "destination": "IST",
-      "origin": "LED",
-      "price": 9669,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1395,
-      "duration_to": 435,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 20.62087575259989
-    },
     {
       "flight_number": "228",
       "link": "/search/TBS1701IST1?t=VF18001659001800171900000160TBSSAW_e416721e35640d1525a3b7274a3db372_6370&search_date=18122026&expected_price_uuid=01a28897-cc8e-8031-6ac6-12e4905c34dc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=afRty9eSVKI1E-GlOWjosA&expected_price_source=share&expected_price_currency=rub&expected_price=6354",
@@ -1107,7 +1089,8 @@
     4923062,
     1094404,
     2314409,
-    703340
+    703340,
+    7135192
   ],
   "vk_date": "2026-12-19",
   "vk_done": 3,
