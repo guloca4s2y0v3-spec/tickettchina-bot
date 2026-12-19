@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-NHA-2026-12-12-40458",
-      "time": 1797068433.674989
-    },
-    {
       "id": "OVB-NHA-2026-12-22-43151",
       "time": 1797070234.7965043
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-NHA-2027-01-13-31622",
       "time": 1797671437.2902586
+    },
+    {
+      "id": "VVO-NHA-2026-12-25-33094",
+      "time": 1797673244.5889812
     }
   ],
   "queue": [
-    {
-      "flight_number": "832",
-      "link": "/search/VVO2512NHA1?t=SU17981718001798187400000440VVOCXR_0e019be232eb72aa82f9584b45fc9be6_33094&search_date=19122026&expected_price_uuid=01a28ced-0fa5-8031-664b-4bc5061b9ecd&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dLKh8dfZcxIAioasskxbfA&expected_price_source=share&expected_price_currency=rub&expected_price=33094",
-      "origin_airport": "VVO",
-      "destination_airport": "CXR",
-      "departure_at": "2026-12-25T04:10:00+10:00",
-      "airline": "SU",
-      "destination": "NHA",
-      "origin": "VVO",
-      "price": 33094,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 440,
-      "duration_to": 440,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 8.427183908045976
-    },
     {
       "flight_number": "1073",
       "link": "/search/SVX2112PQC1?t=DV17978568001797930300001105SVXALAPQC_9e4260ec0aeaed91647d90b78e92e919_38055&search_date=19122026&expected_price_uuid=01a28cd9-73c5-8030-eb40-1d379720f773&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IVqeHSwJk0KbkSp-6wPQdQ&expected_price_source=share&expected_price_currency=rub&expected_price=38055",
@@ -677,7 +659,8 @@
     2123648,
     1649480,
     7659866,
-    6530523
+    6530523,
+    4364342
   ],
   "queue_total": 13
 }
