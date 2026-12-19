@@ -363,27 +363,13 @@
     {
       "id": "NQZ-PQC-2026-12-21-22199",
       "time": 1797662442.1639912
+    },
+    {
+      "id": "VVO-SGN-2027-01-18-18324",
+      "time": 1797664238.849624
     }
   ],
   "queue": [
-    {
-      "flight_number": "6241",
-      "link": "/search/VVO1801SGN1?t=VJ18002541001800500700004290VVOPKXSGN_64ddda96effefcadc329c7ca048201c5_18324&search_date=19122026&expected_price_uuid=01a28c8b-0f54-8030-e164-bd61cdfbc126&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-_Fn2Nj0IFkLweo0mSwxOw&expected_price_source=share&expected_price_currency=rub&expected_price=18324",
-      "origin_airport": "VVO",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-18T06:35:00+10:00",
-      "airline": "S7",
-      "destination": "SGN",
-      "origin": "VVO",
-      "price": 18324,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 4290,
-      "duration_to": 485,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "844",
       "link": "/search/MOW1301HAN1?t=EY17998842001799950200000860SVOAUHHAN_a39d3cd1d46346af5111c65face1a024_27471&search_date=18122026&expected_price_uuid=01a28b34-8352-8031-6fa2-1d9036cdfbc9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hqs3wfHAaQBv2JkRHfOIiw&expected_price_source=share&expected_price_currency=rub&expected_price=27471",
@@ -762,7 +748,8 @@
     4620664,
     5236163,
     3062039,
-    3062032
+    3062032,
+    1202818
   ],
   "queue_total": 13
 }
