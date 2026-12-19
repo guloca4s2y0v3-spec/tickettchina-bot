@@ -372,3 +372,12 @@ p { margin: 0 0 14px; }
 .to-top svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 @media (max-width: 640px) { .to-top { width: 46px; height: 46px; right: 14px; bottom: calc(18px + env(safe-area-inset-bottom)); } }
 @media (prefers-reduced-motion: reduce) { .to-top { transition: none; } }
+
+/* Таблицы по месяцам в статьях: на телефоне прокручиваются вбок */
+.table-scroll { overflow-x: auto; margin: 10px 0 24px; border-radius: 16px; -webkit-overflow-scrolling: touch; }
+.table-scroll .facts { margin: 0; min-width: 560px; }
+.facts th { padding: 12px 16px; text-align: left; font-weight: 600; font-size: 14px; color: var(--ink-soft); border-bottom: 1px solid var(--line); background: rgba(0,0,0,.025); }
+.facts.cols td { font-size: 15px; }
+.facts.cols td:first-child { width: 96px; color: var(--ink-soft); }
+.facts.cols td small { display: block; color: var(--ink-soft); font-size: 13px; margin-top: 2px; }
+@media (max-width: 640px) { .facts.cols th, .facts.cols td { padding: 10px 10px; font-size: 14px; } .facts.cols td:first-child { width: 78px; } }
