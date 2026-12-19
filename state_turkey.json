@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-AYT-2026-12-15-6218",
-      "time": 1797069669.041068
-    },
-    {
       "id": "TAS-IST-2026-12-14-8758",
       "time": 1797071456.2567956
     },
@@ -419,27 +415,13 @@
     {
       "id": "LED-IST-2027-01-17-8965",
       "time": 1797672664.2745373
+    },
+    {
+      "id": "TBS-IST-2027-01-17-6354",
+      "time": 1797674479.4993083
     }
   ],
   "queue": [
-    {
-      "flight_number": "228",
-      "link": "/search/TBS1701IST1?t=VF18001659001800171900000160TBSSAW_e416721e35640d1525a3b7274a3db372_6370&search_date=18122026&expected_price_uuid=01a28897-cc8e-8031-6ac6-12e4905c34dc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=afRty9eSVKI1E-GlOWjosA&expected_price_source=share&expected_price_currency=rub&expected_price=6354",
-      "origin_airport": "TBS",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-17T06:05:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "TBS",
-      "price": 6354,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 160,
-      "duration_to": 160,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.694252873563219
-    },
     {
       "flight_number": "303",
       "link": "/search/TAS2212IST1?t=C617979648001797978000000340TASIST_816cb74141a28cbe83ade0d71e9d961c_12029&search_date=19122026&expected_price_uuid=01a28cd6-b555-8030-a91b-6dd55eec1a03&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1FoTmk0NzIAtNncDebXxVQ&expected_price_source=share&expected_price_currency=rub&expected_price=12029",
@@ -1090,7 +1072,8 @@
     1094404,
     2314409,
     703340,
-    7135192
+    7135192,
+    2188885
   ],
   "vk_date": "2026-12-19",
   "vk_done": 3,
