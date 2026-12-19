@@ -599,8 +599,16 @@ def main():
             save_state(state, state_path)  # чтобы при сбое посередине не повторить уже отправленное
 
     def report(text):
-        if is_real_run and admin_chat:
-            send_telegram(text, admin_chat, bot_token)
+        # Служебное сообщение админу: сбой сети тут не должен ронять публикацию в канал
+        if not (is_real_run and admin_chat):
+            return
+        for attempt in range(3):
+            try:
+                send_telegram(text, admin_chat, bot_token)
+                return
+            except Exception as e:
+                print(f"Отчёт админу не ушёл (попытка {attempt + 1}/3): {e}")
+                time.sleep(5 * (attempt + 1))
 
     if args.vk_test:
         if not vk_post.ready(cfg):
