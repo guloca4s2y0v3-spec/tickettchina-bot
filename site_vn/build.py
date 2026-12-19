@@ -225,6 +225,33 @@ def finish(html_text, labels):
     return html_text.replace("{AD_LABELS}", "<br>".join(esc(x) for x in dict.fromkeys(labels) if x))
 
 
+
+ARTICLES = {}  # slug -> статья; заполняется в build(), нужен блоку «Полезно перед поездкой»
+
+
+def related_box(slugs, default_icon):
+    """Блок «Полезно перед поездкой» на страницах билетов: 2–3 подходящие статьи, как в разделе «Полезное»."""
+    items = "".join(
+        f'<li><a href="/poleznoe/{a["slug"]}/">{icon(a.get("icon", default_icon))}<span><b>{esc(a["h1"])}</b>'
+        f'<small>{esc(a["description"][:140].rsplit(" ", 1)[0])}…</small></span></a></li>'
+        for a in (ARTICLES.get(s) for s in slugs) if a)
+    if not items:
+        return ""
+    return (f'<section class="band on-light related"><div class="wrap"><h2>Полезно перед поездкой</h2>'
+            f'<ul class="guides">{items}</ul></div></section>')
+
+
+RELATED = {  # код курорта -> статьи; None — для остальных
+    "NHA": ["nyachang-zimoj", "nyachang-ili-fukuok", "kogda-deshevle-letet-vo-vetnam"],
+    "PQC": ["nyachang-ili-fukuok", "pogoda-vo-vetname-po-mesyacam", "kogda-deshevle-letet-vo-vetnam"],
+    None: ["pogoda-vo-vetname-po-mesyacam", "kogda-deshevle-letet-vo-vetnam", "viza-vo-vetnam-dlya-rossiyan"],
+}
+
+
+def related_for(code):
+    return related_box(RELATED.get(code, RELATED[None]), "lantern")
+
+
 def tg_box(text="Каждый день — самые дешёвые билеты во Вьетнам из Москвы, Петербурга, Сибири и СНГ. "
                 "Без спама, только цены и ссылки."):
     return f"""<section class="tg">{icon("send")}
@@ -384,6 +411,7 @@ def route_page(r, cfg, routes, updated):
 </div>
 {side}
 </div></div>
+{related_for(r["dest"])}
 <div class="band tight"><div class="wrap">{tg_box()}</div></div>
 """
     schema = [
@@ -440,6 +468,7 @@ def resort_page(code, cfg, routes, updated):
 </aside>
 </div></div>
 {hotel_wide(HOTELS[code][0], HOTELS[code][2], dest_photo, cfg) if code in HOTELS else ""}
+{related_for(code)}
 <div class="band tight"><div class="wrap">{tg_box()}</div></div>"""
     schema = [breadcrumbs([("Главная", f"{BASE_URL}/"), (f"Билеты {to_place(name)}", BASE_URL + path)])]
     return finish(page(title, description, path, body, schema, image=dest_photo), [cfg["links"].get("ad_label"), hotels_label(cfg) if code in HOTELS else None])
@@ -902,6 +931,7 @@ def build(out, token, origins, use_cache):
     updated = f"{now.day} {MONTHS[now.month - 1]} {now.year}"
     routes = collect(cfg, token, origins, use_cache)
     articles = load_articles()
+    ARTICLES.update({a["slug"]: a for a in articles})
     # Цены по месяцам в статьях («Когда дешевле лететь» и др.) — свежие при каждой сборке
     mcache = json.loads(CACHE.read_text(encoding="utf-8")) if use_cache and CACHE.exists() else {}
     month_prices.apply(articles, token, mcache, rub, updated, now.date())

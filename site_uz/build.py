@@ -252,6 +252,36 @@ def finish(html_text, labels):
     return html_text.replace("{AD_LABELS}", "<br>".join(esc(x) for x in dict.fromkeys(labels) if x))
 
 
+
+ARTICLES = {}  # slug -> статья; заполняется в build(), нужен блоку «Полезно перед поездкой»
+
+
+def related_box(slugs, default_icon):
+    """Блок «Полезно перед поездкой» на страницах билетов: 2–3 подходящие статьи, как в разделе «Полезное»."""
+    items = "".join(
+        f'<li><a href="/poleznoe/{a["slug"]}/">{icon(a.get("icon", default_icon))}<span><b>{esc(a["h1"])}</b>'
+        f'<small>{esc(a["description"][:140].rsplit(" ", 1)[0])}…</small></span></a></li>'
+        for a in (ARTICLES.get(s) for s in slugs) if a)
+    if not items:
+        return ""
+    return (f'<section class="band on-light related"><div class="wrap"><h2>Полезно перед поездкой</h2>'
+            f'<ul class="guides">{items}</ul></div></section>')
+
+
+RELATED = {  # код города -> статьи; None — для остальных, "back" — для рейсов обратно в Россию
+    "TAS": ["kogda-deshevle-letet-v-tashkent", "chto-posmotret-v-uzbekistane-za-nedelyu", "viza-v-uzbekistan-dlya-rossiyan"],
+    "SKD": ["chto-posmotret-v-uzbekistane-za-nedelyu", "kak-dobratsya-iz-tashkenta-v-samarkand-i-buharu", "kogda-deshevle-letet-v-tashkent"],
+    "BHK": ["chto-posmotret-v-uzbekistane-za-nedelyu", "kak-dobratsya-iz-tashkenta-v-samarkand-i-buharu", "kogda-deshevle-letet-v-tashkent"],
+    "UGC": ["chto-posmotret-v-uzbekistane-za-nedelyu", "kak-dobratsya-iz-tashkenta-v-samarkand-i-buharu", "kogda-deshevle-letet-v-tashkent"],
+    None: ["kogda-deshevle-letet-v-tashkent", "chto-posmotret-v-uzbekistane-za-nedelyu", "viza-v-uzbekistan-dlya-rossiyan"],
+    "back": ["kogda-deshevle-letet-v-tashkent", "kak-platit-za-granitsej"],
+}
+
+
+def related_for(code):
+    return related_box(RELATED.get(code, RELATED[None]), "dome")
+
+
 def tg_box(text="Каждый день — самые дешёвые билеты в Узбекистан и обратно: Москва, Петербург, Казань, "
                 "Сибирь и СНГ. Без спама, только цены и ссылки."):
     return f"""<section class="tg">{icon("send")}
@@ -415,6 +445,7 @@ def route_page(r, cfg, routes, updated):
 </div>
 {side}
 </div></div>
+{related_for(("back" if r["origin"] in CITIES else r["dest"]))}
 <div class="band tight"><div class="wrap">{tg_box()}</div></div>
 """
     schema = [
@@ -471,6 +502,7 @@ def city_page(code, cfg, routes, updated):
 <aside class="side"><div class="side-box"><h3>Другие города Узбекистана</h3><ul class="plain">{others}</ul></div></aside>
 </div></div>
 {hotel_wide(HOTELS[code][0], HOTELS[code][2], photo(code), cfg) if code in HOTELS else ""}
+{related_for(code)}
 <div class="band tight"><div class="wrap">{tg_box()}</div></div>"""
     schema = [breadcrumbs([("Главная", f"{BASE_URL}/"), (f"Билеты {to_place(name)}", BASE_URL + path)])]
     return finish(page(title, description, path, body, schema, image=photo(code)), [cfg["links"].get("ad_label"), hotels_label(cfg) if code in HOTELS else None])
@@ -843,6 +875,7 @@ def build(out, token, origins, use_cache):
     updated = f"{now.day} {MONTHS[now.month - 1]} {now.year}"
     routes = collect(cfg, token, origins, use_cache)
     articles = load_articles()
+    ARTICLES.update({a["slug"]: a for a in articles})
     # Цены по месяцам в статьях («Когда дешевле лететь» и др.) — свежие при каждой сборке
     mcache = json.loads(CACHE.read_text(encoding="utf-8")) if use_cache and CACHE.exists() else {}
     month_prices.apply(articles, token, mcache, rub, updated, now.date())
