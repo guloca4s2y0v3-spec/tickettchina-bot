@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-BKK-2027-01-09-33792",
-      "time": 1797069042.1413875
-    },
-    {
       "id": "LED-HKT-2026-12-13-33856",
       "time": 1797070842.213676
     },
@@ -363,27 +359,13 @@
     {
       "id": "SVX-HKT-2026-12-20-32886",
       "time": 1797672044.404188
+    },
+    {
+      "id": "LED-BKK-2027-01-15-34445",
+      "time": 1797673851.6597621
     }
   ],
   "queue": [
-    {
-      "flight_number": "3816",
-      "link": "/search/LED1601BKK1?t=3U18001380001800231000001310LEDTFUBKK_ee916437dce268d9567ebb01be8dce7a_34853&search_date=18122026&expected_price_uuid=01a28b84-2fa8-8030-a37f-b2bc4464afc7&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=GiQCqMXuWrVH9qv-9vov6g&expected_price_source=share&expected_price_currency=rub&expected_price=34758",
-      "origin_airport": "LED",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-16T22:20:00+03:00",
-      "airline": "3U",
-      "destination": "BKK",
-      "origin": "LED",
-      "price": 34758,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1310,
-      "duration_to": 710,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 4.4824302134646965
-    },
     {
       "flight_number": "3816",
       "link": "/search/LED1601HKT1?t=3U18001380001800229500001285LEDTFUHKT_dd0835d42717b74dc7fa362a1e1c51d8_34853&search_date=18122026&expected_price_uuid=01a28b86-bddf-8030-eeec-4571c1de0e84&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=0mvpn-NI9oGQIkppBw-G-g&expected_price_source=share&expected_price_currency=rub&expected_price=34758",
