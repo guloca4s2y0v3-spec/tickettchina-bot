@@ -404,3 +404,7 @@ p { margin: 0 0 14px; }
 .facts.cols td:first-child { width: 96px; color: var(--ink-soft); }
 .facts.cols td small { display: block; color: var(--ink-soft); font-size: 13px; margin-top: 2px; }
 @media (max-width: 640px) { .facts.cols th, .facts.cols td { padding: 10px 10px; font-size: 14px; } .facts.cols td:first-child { width: 78px; } }
+
+/* Блок «Полезно перед поездкой» с цветным фоном: отступ до плашки Telegram */
+.band.related + .band.tight { padding-top: 56px; }
+@media (max-width: 640px) { .band.related + .band.tight { padding-top: 36px; } }

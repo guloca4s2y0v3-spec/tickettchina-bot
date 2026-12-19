@@ -237,7 +237,7 @@ def related_box(slugs, default_icon):
         for a in (ARTICLES.get(s) for s in slugs) if a)
     if not items:
         return ""
-    return (f'<section class="band on-light related"><div class="wrap"><h2>Полезно перед поездкой</h2>'
+    return (f'<section class="band on-light alt related"><div class="wrap"><h2>Полезно перед поездкой</h2>'
             f'<ul class="guides">{items}</ul></div></section>')
 
 
