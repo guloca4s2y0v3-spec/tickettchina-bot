@@ -115,6 +115,10 @@ def hours_text(minutes):
 
 # ── каркас страницы ──
 
+# Версия стилей: браузеры держат style.css в кэше 45 дней, новая версия — новый адрес
+CSS_VER = __import__("hashlib").md5((HERE / "style.css").read_bytes()).hexdigest()[:8]
+
+
 def page(title, description, path, body, schema=None, solid_top=True, image="/assets/photos/hero.webp"):
     canonical = BASE_URL + path
     schema_tag = ""
@@ -151,7 +155,7 @@ def page(title, description, path, body, schema=None, solid_top=True, image="/as
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/unbounded-cyrillic-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v={CSS_VER}">
 {schema_tag}
 </head>
 <body>
