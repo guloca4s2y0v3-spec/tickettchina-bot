@@ -23,6 +23,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 sys.path.insert(0, str(HERE.parent / "site"))
 from bot import AIRLINES, MONTHS, MSK, WEEKDAYS, format_price, load_config, tours_button  # noqa: E402
+import month_prices  # noqa: E402
 from build import (DAYS_AHEAD, FROM_CASE, MONTH_NOM, breadcrumbs, days_word, esc,  # noqa: E402
                    fetch_by_day, in_place, short_date, slugify, ticket_link, to_place)
 
@@ -901,6 +902,11 @@ def build(out, token, origins, use_cache):
     updated = f"{now.day} {MONTHS[now.month - 1]} {now.year}"
     routes = collect(cfg, token, origins, use_cache)
     articles = load_articles()
+    # Цены по месяцам в статьях («Когда дешевле лететь» и др.) — свежие при каждой сборке
+    mcache = json.loads(CACHE.read_text(encoding="utf-8")) if use_cache and CACHE.exists() else {}
+    month_prices.apply(articles, token, mcache, rub, updated, now.date())
+    if use_cache:
+        CACHE.write_text(json.dumps(mcache, ensure_ascii=False), encoding="utf-8")
 
     if out.exists():
         shutil.rmtree(out)
