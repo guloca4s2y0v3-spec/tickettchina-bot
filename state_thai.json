@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-HKT-2026-12-14-30723",
-      "time": 1797067240.7871895
-    },
-    {
       "id": "LED-BKK-2027-01-09-33792",
       "time": 1797069042.1413875
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-BKK-2027-01-11-28476",
       "time": 1797670245.896665
+    },
+    {
+      "id": "SVX-HKT-2026-12-20-32886",
+      "time": 1797672044.404188
     }
   ],
   "queue": [
-    {
-      "flight_number": "6416",
-      "link": "/search/SVX1601HKT1?t=S718001125001800218100001640SVXIKTHKT_21b30477d7287247c82c5b52f910ee25_32205&search_date=19122026&expected_price_uuid=01a28cdd-ee29-8040-2846-05fcc2325c84&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5irm2OdeKi9ELHVboEgYlQ&expected_price_source=share&expected_price_currency=rub&expected_price=32205",
-      "origin_airport": "SVX",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-16T15:15:00+05:00",
-      "airline": "S7",
-      "destination": "HKT",
-      "origin": "SVX",
-      "price": 32205,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 1640,
-      "duration_to": 675,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.537625276031935
-    },
     {
       "flight_number": "3816",
       "link": "/search/LED1601BKK1?t=3U18001380001800231000001310LEDTFUBKK_ee916437dce268d9567ebb01be8dce7a_34853&search_date=18122026&expected_price_uuid=01a28b84-2fa8-8030-a37f-b2bc4464afc7&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=GiQCqMXuWrVH9qv-9vov6g&expected_price_source=share&expected_price_currency=rub&expected_price=34758",
