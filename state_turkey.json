@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-IST-2026-12-14-8758",
-      "time": 1797071456.2567956
-    },
-    {
       "id": "AYT-MOW-2026-12-31-4980",
       "time": 1797073272.0623784
     },
@@ -419,27 +415,13 @@
     {
       "id": "TBS-IST-2027-01-17-6354",
       "time": 1797674479.4993083
+    },
+    {
+      "id": "TAS-IST-2026-12-22-12065",
+      "time": 1797676262.5472794
     }
   ],
   "queue": [
-    {
-      "flight_number": "303",
-      "link": "/search/TAS2212IST1?t=C617979648001797978000000340TASIST_816cb74141a28cbe83ade0d71e9d961c_12029&search_date=19122026&expected_price_uuid=01a28cd6-b555-8030-a91b-6dd55eec1a03&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1FoTmk0NzIAtNncDebXxVQ&expected_price_source=share&expected_price_currency=rub&expected_price=12029",
-      "origin_airport": "TAS",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-22T18:40:00+05:00",
-      "airline": "C6",
-      "destination": "IST",
-      "origin": "TAS",
-      "price": 12029,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 340,
-      "duration_to": 340,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 23.744986127625843
-    },
     {
       "flight_number": "784",
       "link": "/search/IST0101MOW1?t=U617988204001798837500000285ISTDME_fbe00d10c9f5be3ff534b74d1bcd73cc_3633&search_date=19122026&expected_price_uuid=01a28ce3-1ebd-8030-a307-3e8603351f37&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Tv5RaK9rWD5EhEXtXBH-6w&expected_price_source=share&expected_price_currency=rub&expected_price=3633",
@@ -1073,9 +1055,10 @@
     2314409,
     703340,
     7135192,
-    2188885
+    2188885,
+    2378564
   ],
   "vk_date": "2026-12-19",
-  "vk_done": 3,
+  "vk_done": 4,
   "queue_total": 15
 }
