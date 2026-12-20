@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-IST-2026-12-13-5868",
-      "time": 1797148866.9971044
-    },
-    {
       "id": "MRV-IST-2026-12-13-7878",
       "time": 1797150657.2769446
     },
@@ -419,27 +415,13 @@
     {
       "id": "MOW-IST-2027-01-11-7630",
       "time": 1797751862.761948
+    },
+    {
+      "id": "EVN-IST-2027-01-18-6284",
+      "time": 1797753685.5046368
     }
   ],
   "queue": [
-    {
-      "flight_number": "553",
-      "link": "/search/EVN1801IST1?t=PC18002421001800247200000145EVNSAW_fcc20e0cf592d32da8487a77d725bf36_6299&search_date=18122026&expected_price_uuid=01a28896-9814-8030-2cc8-ab2e48dae0de&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=_JAv6a69Jwk3O-huOZBDZw&expected_price_source=share&expected_price_currency=rub&expected_price=6284",
-      "origin_airport": "EVN",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-18T03:15:00+04:00",
-      "airline": "PC",
-      "destination": "IST",
-      "origin": "EVN",
-      "price": 6284,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 145,
-      "duration_to": 145,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.2844444444444445
-    },
     {
       "flight_number": "6069",
       "link": "/search/MRV2312IST1?t=A417980302001798038900000145MRVIST_5a85983be7e5c6e37bc880911cf7156d_7928&search_date=20122026&expected_price_uuid=01a291ee-3001-8031-66ae-80b8d8a7c103&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=m8d5yK8ZB9_Ig5fmDSwOfg&expected_price_source=share&expected_price_currency=rub&expected_price=7928",
@@ -1173,7 +1155,8 @@
     5733525,
     7709633,
     7709666,
-    3731144
+    3731144,
+    594623
   ],
   "vk_date": "2026-12-20",
   "vk_done": 2,
