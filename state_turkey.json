@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-AER-2026-12-31-4328",
-      "time": 1797159677.7211313
-    },
-    {
       "id": "IST-KRR-2026-12-20-4823",
       "time": 1797161465.0003452
     },
@@ -419,28 +415,13 @@
     {
       "id": "TAS-IST-2026-12-25-12321",
       "time": 1797762668.4909997
+    },
+    {
+      "id": "IST-MOW-2027-01-01-3633",
+      "time": 1797764489.214515
     }
   ],
   "queue": [
-    {
-      "flight_number": "784",
-      "link": "/search/IST2712MOW1?t=U617983884001798405500000285ISTDME_43675310939151ea78b42ed08e0a0c27_3714&search_date=20122026&expected_price_uuid=01a291ea-aa50-8030-eb3e-4b0902e4b2a9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Tv5RaK9rWD5EhEXtXBH-6w&expected_price_source=share&expected_price_currency=rub&expected_price=3714",
-      "origin_airport": "IST",
-      "destination_airport": "DME",
-      "departure_at": "2026-12-27T16:20:00+03:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "IST",
-      "price": 3714,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 285,
-      "duration_to": 285,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "840",
       "link": "/search/AYT2112MOW1?t=DP17978574001797874800000290AYTVKO_4a178926248953714b2d8135384715bc_4973&search_date=20122026&expected_price_uuid=01a29205-f1f5-8030-6f5f-cc7c0a20ba30&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=zXL0wfEW6mqySn3mM223vw&expected_price_source=share&expected_price_currency=rub&expected_price=4973",
@@ -1071,7 +1052,8 @@
     4808344,
     4685503,
     2387512,
-    2589036
+    2589036,
+    4575242
   ],
   "vk_date": "2026-12-20",
   "vk_done": 4,
