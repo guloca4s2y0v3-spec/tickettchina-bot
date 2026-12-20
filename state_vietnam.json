@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "PQC-MOW-2026-12-19-18876",
-      "time": 1797162038.0356033
-    },
-    {
       "id": "NHA-OVB-2026-12-29-20503",
       "time": 1797163843.077085
     },
@@ -363,28 +359,13 @@
     {
       "id": "NHA-MOW-2026-12-27-12881",
       "time": 1797765037.258381
+    },
+    {
+      "id": "PQC-TAS-2026-12-30-18086",
+      "time": 1797766838.6779697
     }
   ],
   "queue": [
-    {
-      "flight_number": "221",
-      "link": "/search/PQC2312TAS1?t=9G17980479001798146600001765PQCALATAS_41011203bca4f1d3c72ee1ace365bc17_18111&search_date=20122026&expected_price_uuid=01a291be-7505-8031-2513-3bc7e4f9a442&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ytWqB5pB-IN22Xc6hEqKrQ&expected_price_source=share&expected_price_currency=rub&expected_price=18111",
-      "origin_airport": "PQC",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-23T17:45:00+07:00",
-      "airline": "9G",
-      "destination": "TAS",
-      "origin": "PQC",
-      "price": 18111,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1765,
-      "duration_to": 580,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "5208",
       "link": "/search/NHA0101SVX1?t=DV17988054001798918500002005CXRALASVX_6a20acd5450975a169dcdcf26fa953bb_21704&search_date=20122026&expected_price_uuid=01a29203-f784-8030-ede4-3fe8554e599b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8bzW1tFWI4l0DFBydczK_g&expected_price_source=share&expected_price_currency=rub&expected_price=21704",
@@ -620,7 +601,8 @@
     10448845,
     7122554,
     9702045,
-    7198196
+    7198196,
+    4689094
   ],
   "queue_total": 13
 }
