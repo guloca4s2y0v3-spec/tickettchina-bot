@@ -211,29 +211,13 @@
     {
       "id": "NMA-SVX-2026-12-21-9591",
       "time": 1797767731.4907582
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "9857",
-      "link": "/search/NMA2312UFA1?t=HY17980536001798065900000205NMAUFA_83986570da5310180374b2b8949a6220_10992&search_date=20122026&expected_price_uuid=01a2920c-cb22-8040-a172-9759dd274244&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=re1xdg8D8Nq-QHBk9hmdLA&expected_price_source=share&expected_price_currency=rub&expected_price=10992",
-      "origin_airport": "NMA",
-      "destination_airport": "UFA",
-      "departure_at": "2026-12-23T19:20:00+05:00",
-      "airline": "HY",
-      "destination": "UFA",
-      "origin": "NMA",
-      "price": 10992,
-      "gate": "Uzbekistan airways",
-      "return_transfers": 0,
-      "duration": 205,
-      "duration_to": 205,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
+      "id": "NMA-UFA-2026-12-30-10932",
+      "time": 1797769530.8143678
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-20",
   "queue_total": 13,
   "used_photos": [
@@ -289,6 +273,7 @@
     863531,
     4455946,
     6603359,
-    3563157
+    3563157,
+    5075824
   ]
 }
