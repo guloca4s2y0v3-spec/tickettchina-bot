@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BAK-IST-2026-12-22-7001",
-      "time": 1797147054.3601315
-    },
-    {
       "id": "MOW-IST-2026-12-13-5868",
       "time": 1797148866.9971044
     },
@@ -419,27 +415,13 @@
     {
       "id": "TBS-AYT-2026-12-24-5910",
       "time": 1797750077.2599766
+    },
+    {
+      "id": "MOW-IST-2027-01-11-7630",
+      "time": 1797751862.761948
     }
   ],
   "queue": [
-    {
-      "flight_number": "783",
-      "link": "/search/MOW1201IST1?t=U617997480001799766900000315DMEIST_8cbdfc94237b203b5f348600f8105d22_7701&search_date=20122026&expected_price_uuid=01a291fb-7ec0-8031-2b2a-662f18d42d0f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GBNGmHsybOSMy6p7E7zcgA&expected_price_source=share&expected_price_currency=rub&expected_price=7701",
-      "origin_airport": "DME",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-12T10:00:00+03:00",
-      "airline": "U6",
-      "destination": "IST",
-      "origin": "MOW",
-      "price": 7701,
-      "gate": "Nebo.Travel",
-      "return_transfers": 0,
-      "duration": 315,
-      "duration_to": 315,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 23.05111111111111
-    },
     {
       "flight_number": "553",
       "link": "/search/EVN1801IST1?t=PC18002421001800247200000145EVNSAW_fcc20e0cf592d32da8487a77d725bf36_6299&search_date=18122026&expected_price_uuid=01a28896-9814-8030-2cc8-ab2e48dae0de&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=_JAv6a69Jwk3O-huOZBDZw&expected_price_source=share&expected_price_currency=rub&expected_price=6284",
@@ -1190,9 +1172,10 @@
     196522,
     5733525,
     7709633,
-    7709666
+    7709666,
+    3731144
   ],
   "vk_date": "2026-12-20",
-  "vk_done": 1,
+  "vk_done": 2,
   "queue_total": 15
 }
