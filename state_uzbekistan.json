@@ -171,27 +171,13 @@
     {
       "id": "OVB-TAS-2027-01-18-6944",
       "time": 1797749753.2348855
+    },
+    {
+      "id": "NQZ-TAS-2026-12-22-5802",
+      "time": 1797751530.6956928
     }
   ],
   "queue": [
-    {
-      "flight_number": "7927",
-      "link": "/search/NQZ1901TAS1?t=FS18003414001800350400000150NQZTAS_6c9b9f53ff28e6a94cdab15ee0ba56ce_6031&search_date=20122026&expected_price_uuid=01a2913c-4ef0-8030-63a1-f90ade989ac7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vqWXzkNZ6eyqv93KbWx9PA&expected_price_source=share&expected_price_currency=rub&expected_price=6031",
-      "origin_airport": "NQZ",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-19T06:50:00+06:00",
-      "airline": "FS",
-      "destination": "TAS",
-      "origin": "NQZ",
-      "price": 6031,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 150,
-      "duration_to": 150,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.373492063492064
-    },
     {
       "flight_number": "6842",
       "link": "/search/KZN1801SKD1?t=DP18003075001800414300001660KZNSVOVKOSKD_2b98f6e190155670aa16e72610fedf65_7910&search_date=20122026&expected_price_uuid=01a291ed-7aa6-8030-e22b-271bac27c554&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VvYwAeEa8KaB87xIPRdbPA&expected_price_source=share&expected_price_currency=rub&expected_price=7910",
@@ -423,6 +409,7 @@
     5108082,
     1197606,
     4689094,
-    1725210
+    1725210,
+    4580841
   ]
 }
