@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "HKT-LED-2026-12-29-19089",
-      "time": 1797160844.9587312
-    },
-    {
       "id": "BKK-MOW-2026-12-22-19103",
       "time": 1797162648.836652
     },
@@ -363,28 +359,13 @@
     {
       "id": "HKT-MOW-2026-12-22-16536",
       "time": 1797763848.8514576
+    },
+    {
+      "id": "HKT-LED-2026-12-25-17158",
+      "time": 1797765650.2861893
     }
   ],
   "queue": [
-    {
-      "flight_number": "530",
-      "link": "/search/HKT2512LED1?t=C617981865001798294200002035HKTTASLED_f1ccb04ea025d513bd9abba69eb0eac7_18134&search_date=20122026&expected_price_uuid=01a29201-9a62-8030-afae-8eca1a2967f1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XvTt1XehAcKbomd90cECLQ&expected_price_source=share&expected_price_currency=rub&expected_price=18134",
-      "origin_airport": "HKT",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-25T08:15:00+07:00",
-      "airline": "C6",
-      "destination": "LED",
-      "origin": "HKT",
-      "price": 18134,
-      "gate": "SuperKassa",
-      "return_transfers": 0,
-      "duration": 2035,
-      "duration_to": 755,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "526",
       "link": "/search/BKK2212MOW1?t=C617979267001797976800001075BKKTASSVO_7ab604750e35268b3f90a11a648f6243_18390&search_date=20122026&expected_price_uuid=01a29218-cc54-8031-606c-2aceb5e4df7c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TsubbVZPnHs2-tGm_QatkQ&expected_price_source=share&expected_price_currency=rub&expected_price=18390",
