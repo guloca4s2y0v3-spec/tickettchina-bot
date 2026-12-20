@@ -363,27 +363,13 @@
     {
       "id": "MOW-HKT-2027-01-10-27087",
       "time": 1797753046.8967738
+    },
+    {
+      "id": "VVO-HKT-2027-01-17-20711",
+      "time": 1797754850.3604052
     }
   ],
   "queue": [
-    {
-      "flight_number": "6245",
-      "link": "/search/VVO1701HKT1?t=9C18002286001800278100001005VVOPVGHKT_24a9d04710f993aad099f7057992d5a7_20711&search_date=20122026&expected_price_uuid=01a29216-52b4-8030-6232-415c4b443182&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=SwZ8zND9Jf2-9Jz5SyEMRA&expected_price_source=share&expected_price_currency=rub&expected_price=20711",
-      "origin_airport": "VVO",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-17T23:30:00+10:00",
-      "airline": "S7",
-      "destination": "HKT",
-      "origin": "VVO",
-      "price": 20711,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1005,
-      "duration_to": 565,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.08
-    },
     {
       "flight_number": "5751",
       "link": "/search/OVB1801BKK1?t=S718003036001800397800001570OVBTFUDMK_34bd3cb528a98a5662304abb63390ff6_28189&search_date=20122026&expected_price_uuid=01a291fb-8603-8030-e46c-1d3c90c00635&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Ygkza4-tMJDvQCL8LAhcfQ&expected_price_source=share&expected_price_currency=rub&expected_price=28189",
