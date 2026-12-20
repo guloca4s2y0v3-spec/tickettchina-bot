@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-URC-2026-12-16-18458",
-      "time": 1797153343.4776084
-    },
-    {
       "id": "ALA-URC-2026-12-16-8384",
       "time": 1797155144.3895366
     },
@@ -315,28 +311,14 @@
     {
       "id": "BQS-HRB-2026-12-21-14300",
       "time": 1797756349.049575
+    },
+    {
+      "id": "NQZ-URC-2027-01-07-7783",
+      "time": 1797758152.051932
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "7961",
-      "link": "/search/NQZ0701URC1?t=FS17993502001799370000000150NQZURC_718e0b2d1a89359fffc928caf6597c00_7841&search_date=19122026&expected_price_uuid=01a28d70-86c7-8030-e9ce-5e25d43c4949&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YE09JVIbnt6WgFicfAo2uA&expected_price_source=share&expected_price_currency=rub&expected_price=7841",
-      "origin_airport": "NQZ",
-      "destination_airport": "URC",
-      "departure_at": "2027-01-07T19:30:00+06:00",
-      "airline": "FS",
-      "destination": "URC",
-      "origin": "NQZ",
-      "price": 7841,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 150,
-      "duration_to": 150,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "1002",
       "link": "/search/MOW0701URC1?t=DV17993214001799387400000800VKOCITURC_08c1e36190eccc2cd6bed0c1f13fccd9_18602&search_date=19122026&expected_price_uuid=01a28e2d-a7c6-8030-ac8a-667890c9b1b2&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=8bJUduzOYwQBYFX4r2Ty4g&expected_price_source=share&expected_price_currency=rub&expected_price=18602",
@@ -909,9 +891,10 @@
     3608266,
     8415024,
     175970,
-    7970677
+    7970677,
+    2203720
   ],
   "queue_total": 13,
   "vk_date": "2026-12-20",
-  "vk_done": 3
+  "vk_done": 4
 }
