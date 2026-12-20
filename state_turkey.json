@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TBS-AYT-2026-12-24-6226",
-      "time": 1797156065.2366748
-    },
-    {
       "id": "TAS-IST-2026-12-15-10699",
       "time": 1797157859.210463
     },
@@ -419,27 +415,13 @@
     {
       "id": "LED-AYT-2027-01-15-9458",
       "time": 1797759071.5565484
+    },
+    {
+      "id": "TBS-IST-2027-01-14-6411",
+      "time": 1797760876.9575973
     }
   ],
   "queue": [
-    {
-      "flight_number": "228",
-      "link": "/search/TBS1801IST1?t=VF18002523001800258300000160TBSSAW_1e8d727ef2f18ec52682d0e776ef4fd2_6370&search_date=18122026&expected_price_uuid=01a28939-d540-8030-67e3-00f635520e75&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=afRty9eSVKI1E-GlOWjosA&expected_price_source=share&expected_price_currency=rub&expected_price=6376",
-      "origin_airport": "TBS",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-18T06:05:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "TBS",
-      "price": 6376,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 160,
-      "duration_to": 160,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.751111111111111
-    },
     {
       "flight_number": "575",
       "link": "/search/TAS2312IST1?t=HH17980023001798014300000320TASIST_711eb0d140fac83476bca1ab2f73c20e_12349&search_date=20122026&expected_price_uuid=01a29104-3147-8040-20be-c23e422ba76b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=leoj9beTy9Is91zI7loiRA&expected_price_source=share&expected_price_currency=rub&expected_price=12349",
@@ -1105,7 +1087,8 @@
     594623,
     2426555,
     4808344,
-    4685503
+    4685503,
+    2387512
   ],
   "vk_date": "2026-12-20",
   "vk_done": 3,
