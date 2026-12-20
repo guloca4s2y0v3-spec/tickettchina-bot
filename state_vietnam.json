@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-SGN-2027-01-11-29859",
-      "time": 1797153037.058574
-    },
-    {
       "id": "OVB-NHA-2026-12-30-48373",
       "time": 1797154843.1259131
     },
@@ -367,27 +363,13 @@
     {
       "id": "NQZ-PQC-2026-12-22-31030",
       "time": 1797757836.113367
+    },
+    {
+      "id": "OVB-NHA-2026-12-30-43765",
+      "time": 1797759638.9024515
     }
   ],
   "queue": [
-    {
-      "flight_number": "830",
-      "link": "/search/OVB0201NHA1?t=SU17989341001798961700000460OVBCXR_d34a44832a9efbb2a1374cb3198fbbd7_44001&search_date=20122026&expected_price_uuid=01a291ff-c5a6-8030-ef8b-2a15e8ac9590&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iDjNo3g2fNqoPZJBzt0V7w&expected_price_source=share&expected_price_currency=rub&expected_price=44001",
-      "origin_airport": "OVB",
-      "destination_airport": "CXR",
-      "departure_at": "2027-01-02T23:55:00+07:00",
-      "airline": "SU",
-      "destination": "NHA",
-      "origin": "OVB",
-      "price": 44001,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 460,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 15.327142857142857
-    },
     {
       "flight_number": "2893",
       "link": "/search/SVX0101HAN1?t=VJ17987991001798995000003145SVXALAHAN_051dfd141315124e8880b5bd54332ed3_46478&search_date=19122026&expected_price_uuid=01a2904e-f413-8031-685d-4b2f07e02939&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=QMi7lVB1p3Apo8pYHg25cw&expected_price_source=share&expected_price_currency=rub&expected_price=46478",
@@ -694,7 +676,8 @@
     7137007,
     4967534,
     4176310,
-    1014710
+    1014710,
+    10448845
   ],
   "queue_total": 13
 }
