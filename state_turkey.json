@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-BAK-2027-01-12-7760",
-      "time": 1797165057.718663
-    },
-    {
       "id": "IST-TAS-2027-01-01-13102",
       "time": 1797166875.1465094
     },
@@ -419,28 +415,13 @@
     {
       "id": "IST-BAK-2027-01-08-6697",
       "time": 1797768070.791166
+    },
+    {
+      "id": "AYT-KRR-2026-12-31-7470",
+      "time": 1797769862.4301174
     }
   ],
   "queue": [
-    {
-      "flight_number": "4999",
-      "link": "/search/AYT3112KRR1?t=DP17986896001798750800001020AYTSAWISTKRR_a6c465eca8fe6bcaa540458814da0579_7470&search_date=20122026&expected_price_uuid=01a291fb-9a1c-8030-a5d4-5198007fb2a8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=3PAskS9tEOQF1sxIAjjPjA&expected_price_source=share&expected_price_currency=rub&expected_price=7470",
-      "origin_airport": "AYT",
-      "destination_airport": "KRR",
-      "departure_at": "2026-12-31T04:00:00+03:00",
-      "airline": "PC",
-      "destination": "KRR",
-      "origin": "AYT",
-      "price": 7470,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1020,
-      "duration_to": 205,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "3002",
       "link": "/search/IST0101TAS1?t=VF17987976001798866600001030SAWESBTAS_0f08032ed4ab2ca2e7c2c77db7cd5af4_13131&search_date=20122026&expected_price_uuid=01a291f7-6e64-8040-26da-ea0ddf1366a7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jq_jq6jVC7g0wtamiuNgHQ&expected_price_source=share&expected_price_currency=rub&expected_price=13131",
@@ -1017,7 +998,8 @@
     2589036,
     4575242,
     1687591,
-    2586300
+    2586300,
+    6306412
   ],
   "vk_date": "2026-12-20",
   "vk_done": 5,
