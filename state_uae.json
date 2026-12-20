@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AUH-TAS-2026-12-31-15763",
-      "time": 1797159933.2973387
-    },
-    {
       "id": "SHJ-BAK-2027-01-12-16635",
       "time": 1797161732.1842844
     },
@@ -355,47 +351,13 @@
     {
       "id": "DXB-MOW-2026-12-31-4858",
       "time": 1797762948.48657
+    },
+    {
+      "id": "SHJ-BAK-2027-01-12-15471",
+      "time": 1797764738.4049442
     }
   ],
   "queue": [
-    {
-      "flight_number": "902",
-      "link": "/search/DXB3112TAS1?t=HH17987382001798756200000240DWCTAS_378bc8fafbea48ac5be0325679240a80_12017&search_date=20122026&expected_price_uuid=01a291a5-1a0e-8031-279d-fae1a56458e0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=kw1eG6EongYO7h_nrsfJYA&expected_price_source=share&expected_price_currency=rub&expected_price=12017",
-      "origin_airport": "DWC",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-31T17:30:00+04:00",
-      "airline": "HH",
-      "destination": "TAS",
-      "origin": "DXB",
-      "price": 12017,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 240,
-      "duration_to": 240,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
-    {
-      "flight_number": "305",
-      "link": "/search/SHJ1201BAK1?t=G917997402001799755200000250SHJGYD_c5f231696c22e62303666aec36fcd07a_15471&search_date=19122026&expected_price_uuid=01a28e97-97eb-8030-ea8f-94ad27a146f3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eNvC298mI7i9ygTg7pxP5w&expected_price_source=share&expected_price_currency=rub&expected_price=15471",
-      "origin_airport": "SHJ",
-      "destination_airport": "GYD",
-      "departure_at": "2027-01-12T07:50:00+04:00",
-      "airline": "G9",
-      "destination": "BAK",
-      "origin": "SHJ",
-      "price": 15471,
-      "gate": "Farera",
-      "return_transfers": 0,
-      "duration": 250,
-      "duration_to": 250,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22,
-      "reverse": true
-    },
     {
       "flight_number": "830",
       "link": "/search/AUH3112TAS1?t=EY17987496001798765800000210AUHTAS_7fbe146279e399fc7328fe1c205c600f_15761&search_date=19122026&expected_price_uuid=01a28cc3-08fa-8031-660b-f08bc31e2909&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0Naj7sTp8Egm1CXJEH9ioA&expected_price_source=share&expected_price_currency=rub&expected_price=15761",
