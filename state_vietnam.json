@@ -363,29 +363,13 @@
     {
       "id": "PQC-TAS-2026-12-30-18086",
       "time": 1797766838.6779697
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "5208",
-      "link": "/search/NHA0101SVX1?t=DV17988054001798918500002005CXRALASVX_6a20acd5450975a169dcdcf26fa953bb_21704&search_date=20122026&expected_price_uuid=01a29203-f784-8030-ede4-3fe8554e599b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8bzW1tFWI4l0DFBydczK_g&expected_price_source=share&expected_price_currency=rub&expected_price=21704",
-      "origin_airport": "CXR",
-      "destination_airport": "SVX",
-      "departure_at": "2027-01-01T12:10:00+07:00",
-      "airline": "DV",
-      "destination": "SVX",
-      "origin": "NHA",
-      "price": 21704,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 2005,
-      "duration_to": 625,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "NHA-SVX-2026-12-26-21333",
+      "time": 1797768635.2823637
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-20",
   "used_photos": [
     164753,
@@ -602,7 +586,8 @@
     7122554,
     9702045,
     7198196,
-    4689094
+    4689094,
+    3817146
   ],
   "queue_total": 13
 }
