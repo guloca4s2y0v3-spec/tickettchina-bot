@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IKT-NHA-2026-12-21-28434",
-      "time": 1797151237.076282
-    },
-    {
       "id": "OVB-SGN-2027-01-11-29859",
       "time": 1797153037.058574
     },
@@ -367,27 +363,13 @@
     {
       "id": "OVB-HAN-2027-01-13-28575",
       "time": 1797756036.671739
+    },
+    {
+      "id": "NQZ-PQC-2026-12-22-31030",
+      "time": 1797757836.113367
     }
   ],
   "queue": [
-    {
-      "flight_number": "622",
-      "link": "/search/NQZ2112PQC1?t=KC17978370001797927300001385NQZALAPQC_e99c8310dfb46aacd614059f01ec5bed_30663&search_date=20122026&expected_price_uuid=01a2920a-7114-8030-2984-c434383b84c5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bVlME3aVaL7NqmqQNCsGFA&expected_price_source=share&expected_price_currency=rub&expected_price=30663",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-21T07:10:00+06:00",
-      "airline": "KC",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 30663,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1385,
-      "duration_to": 560,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 5.280000000000001
-    },
     {
       "flight_number": "830",
       "link": "/search/OVB0201NHA1?t=SU17989341001798961700000460OVBCXR_d34a44832a9efbb2a1374cb3198fbbd7_44001&search_date=20122026&expected_price_uuid=01a291ff-c5a6-8030-ef8b-2a15e8ac9590&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iDjNo3g2fNqoPZJBzt0V7w&expected_price_source=share&expected_price_currency=rub&expected_price=44001",
@@ -711,7 +693,8 @@
     5235204,
     7137007,
     4967534,
-    4176310
+    4176310,
+    1014710
   ],
   "queue_total": 13
 }
