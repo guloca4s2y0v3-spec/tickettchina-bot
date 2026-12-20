@@ -191,27 +191,13 @@
     {
       "id": "LED-UGC-2027-01-15-13447",
       "time": 1797758752.0514796
+    },
+    {
+      "id": "SVX-FEG-2027-01-16-13746",
+      "time": 1797760532.5756817
     }
   ],
   "queue": [
-    {
-      "flight_number": "6542",
-      "link": "/search/SVX1601FEG1?t=DP18001251001800194700001160SVXSVOVKOFEG_5c5b9529af6677a3690a8bc0d22cbeb5_13746&search_date=19122026&expected_price_uuid=01a28f4c-8471-8031-2e41-c397b9dfab74&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=q1k6gOOMIIpcrPRqDCAenw&expected_price_source=share&expected_price_currency=rub&expected_price=13746",
-      "origin_airport": "SVX",
-      "destination_airport": "FEG",
-      "departure_at": "2027-01-16T18:45:00+05:00",
-      "airline": "DP",
-      "destination": "FEG",
-      "origin": "SVX",
-      "price": 13746,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1160,
-      "duration_to": 415,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "714",
       "link": "/search/SKD2212MOW1?t=DP17979117001797920100000260SKDVKO_da17f26b743e3d9210dc6f7b95d50eef_2865&search_date=20122026&expected_price_uuid=01a2921f-3134-8030-e4e7-0bfd979f85ce&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9SSenQy05MZww_DtFmxd_Q&expected_price_source=share&expected_price_currency=rub&expected_price=2865",
@@ -358,6 +344,7 @@
     4579315,
     196871,
     197018,
-    7925367
+    7925367,
+    4767871
   ]
 }
