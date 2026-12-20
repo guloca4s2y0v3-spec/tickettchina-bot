@@ -175,27 +175,13 @@
     {
       "id": "NQZ-TAS-2026-12-22-5802",
       "time": 1797751530.6956928
+    },
+    {
+      "id": "KZN-SKD-2027-01-18-7910",
+      "time": 1797753331.0892859
     }
   ],
   "queue": [
-    {
-      "flight_number": "6842",
-      "link": "/search/KZN1801SKD1?t=DP18003075001800414300001660KZNSVOVKOSKD_2b98f6e190155670aa16e72610fedf65_7910&search_date=20122026&expected_price_uuid=01a291ed-7aa6-8030-e22b-271bac27c554&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VvYwAeEa8KaB87xIPRdbPA&expected_price_source=share&expected_price_currency=rub&expected_price=7910",
-      "origin_airport": "KZN",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-18T21:25:00+03:00",
-      "airline": "DP",
-      "destination": "SKD",
-      "origin": "KZN",
-      "price": 7910,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1660,
-      "duration_to": 355,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.098193760262726
-    },
     {
       "flight_number": "713",
       "link": "/search/MOW1801SKD1?t=DP18003060001800327900000245VKOSKD_7968170965da2d0c8f353cb799f37cf4_6128&search_date=20122026&expected_price_uuid=01a2920b-9477-8030-ee39-18b81f360131&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BeIJsKTWr9O2hifXBZuGuQ&expected_price_source=share&expected_price_currency=rub&expected_price=6128",
@@ -410,6 +396,7 @@
     1197606,
     4689094,
     1725210,
-    4580841
+    4580841,
+    4579315
   ]
 }
