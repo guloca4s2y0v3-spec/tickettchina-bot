@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-DXB-2026-12-15-7508",
-      "time": 1797145532.1335618
-    },
-    {
       "id": "SVX-DXB-2026-12-16-10818",
       "time": 1797147339.144758
     },
@@ -355,27 +351,13 @@
     {
       "id": "SVX-DXB-2026-12-21-8598",
       "time": 1797748547.5688536
+    },
+    {
+      "id": "KRR-DXB-2026-12-20-6689",
+      "time": 1797750340.6373541
     }
   ],
   "queue": [
-    {
-      "flight_number": "768",
-      "link": "/search/KRR2012DXB1?t=SU17977734001797791400000240KRRDWC_c4006f3c60987f143132b81c7cdeef59_6689&search_date=20122026&expected_price_uuid=01a2920b-3de7-8030-6ceb-34bd8dd82672&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=GWzspc5hz4qTRklaS0ifXg&expected_price_source=share&expected_price_currency=rub&expected_price=6689",
-      "origin_airport": "KRR",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-20T13:30:00+03:00",
-      "airline": "SU",
-      "destination": "DXB",
-      "origin": "KRR",
-      "price": 6689,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 240,
-      "duration_to": 240,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 9.142342638204706
-    },
     {
       "flight_number": "204",
       "link": "/search/LED2012DXB1?t=DP17977956001797858600000990LEDVKODWC_755caa428a77e0cb97b857e7918a7e47_10015&search_date=20122026&expected_price_uuid=01a29205-f2d1-8030-a967-a04ecf78be40&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=m6lIQobZip_upBjiN6wypw&expected_price_source=share&expected_price_currency=rub&expected_price=10015",
