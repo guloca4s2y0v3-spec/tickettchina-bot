@@ -355,27 +355,13 @@
     {
       "id": "BAK-DXB-2026-12-21-17041",
       "time": 1797759335.7422185
+    },
+    {
+      "id": "EVN-SHJ-2027-01-18-17014",
+      "time": 1797761136.1177151
     }
   ],
   "queue": [
-    {
-      "flight_number": "245",
-      "link": "/search/EVN1301SHJ1?t=G917998632001799874900000195EVNSHJ_5b5eb30e0737f45e1a88db501b6d3a32_18612&search_date=17122026&expected_price_uuid=01a28492-0e77-8031-237d-c8e25ac18379&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=DDM0v5Nn78mj-cziBP-m3g&expected_price_source=share&expected_price_currency=rub&expected_price=18614",
-      "origin_airport": "EVN",
-      "destination_airport": "SHJ",
-      "departure_at": "2027-01-13T18:00:00+04:00",
-      "airline": "G9",
-      "destination": "SHJ",
-      "origin": "EVN",
-      "price": 18614,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 195,
-      "duration_to": 195,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 8.15080459770115
-    },
     {
       "flight_number": "992",
       "link": "/search/DXB3112MOW1?t=DP17987307001798750200000385DWCVKO_ba17a4594be25dfc525f4acd8faa4ba2_4879&search_date=20122026&expected_price_uuid=01a2920e-3604-8030-62af-7fb4565113ec&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xPktT0YTstSxAgTN49HhgQ&expected_price_source=share&expected_price_currency=rub&expected_price=4879",
