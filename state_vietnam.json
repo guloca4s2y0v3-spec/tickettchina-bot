@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NQZ-PQC-2026-12-16-24979",
-      "time": 1797144047.0402393
-    },
-    {
       "id": "ALA-PQC-2026-12-14-15177",
       "time": 1797145833.0396507
     },
@@ -363,27 +359,13 @@
     {
       "id": "VVO-HAN-2027-01-14-17624",
       "time": 1797747289.4674468
+    },
+    {
+      "id": "ALA-PQC-2026-12-22-23084",
+      "time": 1797748852.1118214
     }
   ],
   "queue": [
-    {
-      "flight_number": "161",
-      "link": "/search/ALA2212PQC1?t=KC17979789001798012500000440ALAPQC_ae003a04749d36a746def9f7dd8b156b_23084&search_date=20122026&expected_price_uuid=01a291f8-5727-8030-6916-1d417d448ed1&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=apDmZKWaTuKQ4Oj0HLmevQ&expected_price_source=share&expected_price_currency=rub&expected_price=23084",
-      "origin_airport": "ALA",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-22T22:35:00+06:00",
-      "airline": "KC",
-      "destination": "PQC",
-      "origin": "ALA",
-      "price": 23084,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 440,
-      "duration_to": 440,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 7.129655172413793
-    },
     {
       "flight_number": "6501",
       "link": "/search/KHV1701HAN1?t=VJ18001488001800324300003105KHVPKXHAN_02b465eb5320566af04e534dcb89d25d_17975&search_date=20122026&expected_price_uuid=01a29135-ab1d-8030-ef03-6ddb0e735b50&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Zlyhaei0BeFlXepap-HObA&expected_price_source=share&expected_price_currency=rub&expected_price=17975",
@@ -792,7 +774,8 @@
     2594707,
     1029677,
     2359972,
-    3581132
+    3581132,
+    1262813
   ],
   "queue_total": 13
 }
