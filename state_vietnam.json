@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IKT-HAN-2027-01-13-18661",
-      "time": 1797237635.294588
-    },
-    {
       "id": "IKT-NHA-2026-12-18-26888",
       "time": 1797239434.3318176
     },
@@ -367,27 +363,13 @@
     {
       "id": "KHV-HAN-2027-01-12-18560",
       "time": 1797840656.5618196
+    },
+    {
+      "id": "OVB-HAN-2027-01-13-28181",
+      "time": 1797842439.0068128
     }
   ],
   "queue": [
-    {
-      "flight_number": "5723",
-      "link": "/search/OVB1301HAN1?t=S717998830001799978700001595OVBPKXHAN_00e98e64bb1147dc2c63fcebc3cc944d_28180&search_date=20122026&expected_price_uuid=01a29474-6b24-8031-21a5-48c8da7e3704&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GVlUxIRiW5QcO0pxSnbVTg&expected_price_source=share&expected_price_currency=rub&expected_price=28181",
-      "origin_airport": "OVB",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-13T23:30:00+07:00",
-      "airline": "S7",
-      "destination": "HAN",
-      "origin": "OVB",
-      "price": 28181,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1595,
-      "duration_to": 500,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "8111",
       "link": "/search/NQZ1701PQC1?t=KC18002211001800304200001265NQZBKKPQC_cc3b02a2b35d98968c5c53edb20c748b_34522&search_date=20122026&expected_price_uuid=01a29406-235f-8030-211f-66b34e325097&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=T4E_x4S89xl4c-5oLfhGZA&expected_price_source=share&expected_price_currency=rub&expected_price=34524",
@@ -741,7 +723,8 @@
     4990095,
     9944334,
     7659865,
-    3776916
+    3776916,
+    6520941
   ],
   "queue_total": 13
 }
