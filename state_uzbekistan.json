@@ -235,27 +235,13 @@
     {
       "id": "MOW-SKD-2027-01-15-6135",
       "time": 1797841530.5760453
+    },
+    {
+      "id": "LED-SKD-2027-01-16-9227",
+      "time": 1797843336.4711154
     }
   ],
   "queue": [
-    {
-      "flight_number": "204",
-      "link": "/search/LED1601SKD1?t=DP18001341001800250800001825LEDVKOSKD_81d0420b2b83e46c2e063d5abfe3d043_8752&search_date=21122026&expected_price_uuid=01a29744-fae1-8030-a848-521708b66e7c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jV5QPRRotVbfl2o1-vLFmA&expected_price_source=share&expected_price_currency=rub&expected_price=8747",
-      "origin_airport": "LED",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-16T21:15:00+03:00",
-      "airline": "DP",
-      "destination": "SKD",
-      "origin": "LED",
-      "price": 8747,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1825,
-      "duration_to": 350,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 16.604237547892723
-    },
     {
       "flight_number": "729",
       "link": "/search/MOW1701FEG1?t=DP18001719001800194700000260VKOFEG_656d9ca8696d747455f6bc8078f13d01_9032&search_date=21122026&expected_price_uuid=01a29740-0cba-8030-2fe5-57845b2bd00e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=N_0ql-wtRuw_S6hos8Zk4Q&expected_price_source=share&expected_price_currency=rub&expected_price=9027",
@@ -449,6 +435,7 @@
     4580836,
     3129330,
     196925,
-    196894
+    196894,
+    196943
   ]
 }
