@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MRV-DXB-2026-12-15-10935",
-      "time": 1797233738.4644296
-    },
-    {
       "id": "LED-DXB-2026-12-15-7859",
       "time": 1797235543.1211796
     },
@@ -355,27 +351,13 @@
     {
       "id": "KZN-DXB-2026-12-21-9449",
       "time": 1797836760.1845899
+    },
+    {
+      "id": "LED-DXB-2026-12-21-10645",
+      "time": 1797838555.5749075
     }
   ],
   "queue": [
-    {
-      "flight_number": "6139",
-      "link": "/search/LED2112DXB1?t=UT17978580001797951600001500LEDVKODWC_496d1df06a56c84d21d7319a46be1074_10253&search_date=21122026&expected_price_uuid=01a2972a-063f-8031-2d4d-568dc4bd1a54&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=AVYugTmc7lPnjubXQX-JEg&expected_price_source=share&expected_price_currency=rub&expected_price=10248",
-      "origin_airport": "LED",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-21T13:00:00+03:00",
-      "airline": "FV",
-      "destination": "DXB",
-      "origin": "LED",
-      "price": 10248,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1500,
-      "duration_to": 470,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "436",
       "link": "/search/UFA2212DXB1?t=DP17979228001797960600000690UFAVKODWC_9802ce57030a5407e98cc8ffb7570ae9_9456&search_date=21122026&expected_price_uuid=01a29706-db22-8030-e11b-045b891df75b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YDnSOjAC2_as0dxuYz92bQ&expected_price_source=share&expected_price_currency=rub&expected_price=9456",
