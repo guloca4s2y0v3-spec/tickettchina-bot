@@ -255,48 +255,13 @@
     {
       "id": "TAS-LED-2026-12-25-4694",
       "time": 1797850533.480492
-    }
-  ],
-  "queue": [
-    {
-      "flight_number": "2612",
-      "link": "/search/NMA2412MOW1?t=U617981235001798132800000275NMADME_0046112631da9fdccbfcc679f392db15_5199&search_date=21122026&expected_price_uuid=01a29746-67fd-8030-e14b-7f2701fc2e34&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=j0dGH2HSzWVNsl-JSdSFJw&expected_price_source=share&expected_price_currency=rub&expected_price=5196",
-      "origin_airport": "NMA",
-      "destination_airport": "DME",
-      "departure_at": "2026-12-24T14:45:00+05:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "NMA",
-      "price": 5196,
-      "gate": "Ural Airlines",
-      "return_transfers": 0,
-      "duration": 275,
-      "duration_to": 275,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
     },
     {
-      "flight_number": "2964",
-      "link": "/search/NMA2712SVX1?t=U617983344001798345500000185NMASVX_c63b8814b0c44a3a83437c9a6354d566_11317&search_date=21122026&expected_price_uuid=01a29734-3ee0-8030-6d34-d86729511be4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g0RdoYEDM9j0QWmSHT21Zw&expected_price_source=share&expected_price_currency=rub&expected_price=11311",
-      "origin_airport": "NMA",
-      "destination_airport": "SVX",
-      "departure_at": "2026-12-27T01:20:00+05:00",
-      "airline": "U6",
-      "destination": "SVX",
-      "origin": "NMA",
-      "price": 11311,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 185,
-      "duration_to": 185,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
+      "id": "NMA-SVX-2026-12-22-10100",
+      "time": 1797852333.5099916
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-21",
   "queue_total": 13,
   "used_photos": [
@@ -363,6 +328,7 @@
     2399795,
     1406161,
     177842,
-    706352
+    706352,
+    1197683
   ]
 }
