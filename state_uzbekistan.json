@@ -247,47 +247,13 @@
     {
       "id": "SVX-NMA-2027-01-12-13007",
       "time": 1797846933.7320306
+    },
+    {
+      "id": "TAS-MOW-2026-12-24-3241",
+      "time": 1797848735.4588704
     }
   ],
   "queue": [
-    {
-      "flight_number": "714",
-      "link": "/search/SKD2312MOW1?t=DP17979981001798006500000260SKDVKO_c6ecb0f33c3b1c5f92ece785fdf4473c_2865&search_date=21122026&expected_price_uuid=01a29745-2679-8031-2a0e-81dc223ada31&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9SSenQy05MZww_DtFmxd_Q&expected_price_source=share&expected_price_currency=rub&expected_price=2863",
-      "origin_airport": "SKD",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-23T03:55:00+05:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "SKD",
-      "price": 2863,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 260,
-      "duration_to": 260,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
-    {
-      "flight_number": "742",
-      "link": "/search/TAS2412MOW1?t=DP17980806001798089300000265TASVKO_e897f63d291802405853565153b80e96_3245&search_date=21122026&expected_price_uuid=01a2974d-07cb-8030-e861-41dd476562de&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Bb7y2wrv56P2jwk1l-lbHg&expected_price_source=share&expected_price_currency=rub&expected_price=3246",
-      "origin_airport": "TAS",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-24T02:50:00+05:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "TAS",
-      "price": 3246,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 265,
-      "duration_to": 265,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "742",
       "link": "/search/TAS2412LED1?t=DP17980806001798106700000555TASVKOLED_35c440e3f8b3775965e11a898f559023_4695&search_date=21122026&expected_price_uuid=01a29745-ddab-8031-27e5-10be1e590d27&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Y5_LNNsjGayHSZCaegzD7Q&expected_price_source=share&expected_price_currency=rub&expected_price=4693",
@@ -410,6 +376,7 @@
     196894,
     196943,
     2399795,
-    1406161
+    1406161,
+    177842
   ]
 }
