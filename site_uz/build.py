@@ -246,7 +246,7 @@ GOALS_JS = """<script>
     if (h.indexOf("t.me/") > -1) goal("telegram");
     else if (h.indexOf("ostrovok") > -1 || h.indexOf("trip.com") > -1) goal("hotel");
     else if (h.indexOf("campaign_id=18") > -1) goal(h.indexOf("site_tour_hot") > -1 ? "tour_hot" : "tour");
-    else if (h.indexOf("tp.media") > -1) goal("buy");
+    else if (h.indexOf("tp.media") > -1) goal("buy"); else if (h.indexOf("platipomiru") > -1) goal("card");
   }, true);
   window.siteGoal = goal;  // форма поиска зовёт siteGoal("search") в момент перехода на Aviasales
 })();
