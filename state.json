@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BQS-BJS-2026-12-16-15457",
-      "time": 1797237948.0409286
-    },
-    {
       "id": "IKT-BJS-2026-12-15-8316",
       "time": 1797239744.038204
     },
@@ -319,28 +315,14 @@
     {
       "id": "NQZ-URC-2027-01-09-7851",
       "time": 1797840949.0023267
+    },
+    {
+      "id": "YKS-BJS-2027-01-09-17087",
+      "time": 1797842752.2134848
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6402",
-      "link": "/search/YKS0901BJS1?t=S717994759001799555700001390YKSIKTPKX_bb0663ff7a2eda5e9be8b81fdeb0ff2f_17102&search_date=21122026&expected_price_uuid=01a29734-a57b-8030-2e2b-2e4307f52c07&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=FSHIlOoAIRTv7KVpUXL-Kg&expected_price_source=share&expected_price_currency=rub&expected_price=17093",
-      "origin_airport": "YKS",
-      "destination_airport": "PKX",
-      "departure_at": "2027-01-09T06:25:00+09:00",
-      "airline": "S7",
-      "destination": "BJS",
-      "origin": "YKS",
-      "price": 17093,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 1390,
-      "duration_to": 365,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "706",
       "link": "/search/ALA0501URC1?t=DV17991888001799290500001515ALACITURC_b0e8f3b5e68729e76d4ffd0818b0ec67_8736&search_date=20122026&expected_price_uuid=01a29192-c0f2-8030-e6ea-37dab96275c5&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=gnUdXWggC_hDGtf5rCuuFQ&expected_price_source=share&expected_price_currency=rub&expected_price=8766",
@@ -943,7 +925,8 @@
     2046882,
     4636264,
     1850461,
-    2611199
+    2611199,
+    1655503
   ],
   "queue_total": 13,
   "vk_date": "2026-12-21",
