@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IKT-NHA-2026-12-18-26888",
-      "time": 1797239434.3318176
-    },
-    {
       "id": "OVB-HAN-2027-01-09-27973",
       "time": 1797241242.148436
     },
@@ -367,27 +363,13 @@
     {
       "id": "OVB-HAN-2027-01-13-28181",
       "time": 1797842439.0068128
+    },
+    {
+      "id": "NQZ-PQC-2026-12-22-30084",
+      "time": 1797844258.7031949
     }
   ],
   "queue": [
-    {
-      "flight_number": "8111",
-      "link": "/search/NQZ1701PQC1?t=KC18002211001800304200001265NQZBKKPQC_cc3b02a2b35d98968c5c53edb20c748b_34522&search_date=20122026&expected_price_uuid=01a29406-235f-8030-211f-66b34e325097&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=T4E_x4S89xl4c-5oLfhGZA&expected_price_source=share&expected_price_currency=rub&expected_price=34524",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2027-01-17T21:25:00+06:00",
-      "airline": "KC",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 34524,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 1265,
-      "duration_to": 545,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 5.280000000000001
-    },
     {
       "flight_number": "5277",
       "link": "/search/OVB0101NHA1?t=SU17987619001798805400000725OVBIKTCXR_cb9b8506773748182c675cfcccc377ed_43471&search_date=21122026&expected_price_uuid=01a296a6-b344-8031-63b9-efce1fc0c5e3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=UKqur8dQKUU1FkLflrjqeg&expected_price_source=share&expected_price_currency=rub&expected_price=43494",
@@ -724,7 +706,8 @@
     9944334,
     7659865,
     3776916,
-    6520941
+    6520941,
+    5106648
   ],
   "queue_total": 13
 }
