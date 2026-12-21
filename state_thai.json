@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "HKT-MOW-2026-12-29-17683",
-      "time": 1797245446.8830385
-    },
-    {
       "id": "BKK-MOW-2026-12-25-19051",
       "time": 1797247244.2077239
     },
@@ -363,28 +359,13 @@
     {
       "id": "LED-HKT-2027-01-19-31685",
       "time": 1797848464.7746236
+    },
+    {
+      "id": "HKT-MOW-2026-12-25-16532",
+      "time": 1797850260.4641774
     }
   ],
   "queue": [
-    {
-      "flight_number": "3482",
-      "link": "/search/HKT2512MOW1?t=EO17982225001798244400000605HKTSVO_6fa603bfc9c87960174374357157a3e8_16536&search_date=21122026&expected_price_uuid=01a29747-68a0-8031-2b17-25b76afc49b9&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=-LE0-3GjCssLpmUxF5uQYg&expected_price_source=share&expected_price_currency=rub&expected_price=16527",
-      "origin_airport": "HKT",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-25T18:15:00+07:00",
-      "airline": "EO",
-      "destination": "MOW",
-      "origin": "HKT",
-      "price": 16527,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 605,
-      "duration_to": 605,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "530",
       "link": "/search/HKT2512LED1?t=C617981865001798294200002035HKTTASLED_f1ccb04ea025d513bd9abba69eb0eac7_18254&search_date=21122026&expected_price_uuid=01a2971c-9432-8031-67b6-e6ab4ccf246b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XvTt1XehAcKbomd90cECLQ&expected_price_source=share&expected_price_currency=rub&expected_price=18244",
