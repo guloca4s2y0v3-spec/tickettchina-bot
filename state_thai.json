@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-HKT-2027-01-13-33850",
-      "time": 1797240046.2051444
-    },
-    {
       "id": "LED-BKK-2027-01-09-34655",
       "time": 1797241845.6059015
     },
@@ -363,27 +359,13 @@
     {
       "id": "SVX-BKK-2026-12-21-24816",
       "time": 1797843049.416987
+    },
+    {
+      "id": "MOW-HKT-2026-12-21-28154",
+      "time": 1797844847.6004088
     }
   ],
   "queue": [
-    {
-      "flight_number": "8004",
-      "link": "/search/MOW1201HKT1?t=CZ17997957001799877300001120SVOCANHKT_655f9a24f4d5afbd3ba95d4656c56572_27022&search_date=21122026&expected_price_uuid=01a29741-0985-8030-270c-a29a0029d413&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=VHDsg2yct26ax9eKKaJiaA&expected_price_source=share&expected_price_currency=rub&expected_price=27008",
-      "origin_airport": "SVO",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-12T23:15:00+03:00",
-      "airline": "CZ",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 27008,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1120,
-      "duration_to": 995,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 27.32333333333333
-    },
     {
       "flight_number": "5227",
       "link": "/search/NQZ2312HKT1?t=VSV17979876001798021800000450NQZHKT_c0a9a003cd0a5a4671e1d203c57d6275_27904&search_date=21122026&expected_price_uuid=01a2972a-4abb-8031-263a-2ae0ca32dbcf&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=JtMJWaAdjdrqieC5LKPcXQ&expected_price_source=share&expected_price_currency=rub&expected_price=27889",
