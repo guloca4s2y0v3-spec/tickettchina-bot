@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-HAN-2027-01-01-46942",
-      "time": 1797244834.836001
-    },
-    {
       "id": "PQC-ALA-2026-12-17-8787",
       "time": 1797246642.888637
     },
@@ -367,47 +363,13 @@
     {
       "id": "SVX-HAN-2027-01-01-46410",
       "time": 1797847839.4887977
+    },
+    {
+      "id": "NHA-MOW-2026-12-24-11259",
+      "time": 1797849646.4536402
     }
   ],
   "queue": [
-    {
-      "flight_number": "221",
-      "link": "/search/PQC2512ALA1?t=9G17982207001798242900000490PQCALA_6bf373b6a3bf78c8821941c3ee0d8fef_6580&search_date=21122026&expected_price_uuid=01a29738-6444-8030-2046-013471c30aa7&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=eL9RCeYmraGKGbocx_Szgg&expected_price_source=share&expected_price_currency=rub&expected_price=6577",
-      "origin_airport": "PQC",
-      "destination_airport": "ALA",
-      "departure_at": "2026-12-25T17:45:00+07:00",
-      "airline": "9G",
-      "destination": "ALA",
-      "origin": "PQC",
-      "price": 6577,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 490,
-      "duration_to": 490,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
-    {
-      "flight_number": "295",
-      "link": "/search/NHA2312MOW1?t=SU17980371001798062300000660CXRSVO_a934597d92e3ae2b4c58b81cc3b6ffb2_12201&search_date=21122026&expected_price_uuid=01a2973e-5401-8030-638c-41d96ac56697&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=7jaYM7GKtQZ4CdVzfCL5mQ&expected_price_source=share&expected_price_currency=rub&expected_price=12195",
-      "origin_airport": "CXR",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-23T14:45:00+07:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "NHA",
-      "price": 12195,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 660,
-      "duration_to": 660,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "67",
       "link": "/search/NHA2912OVB1?t=VJ17985474001798648800001690CXRNQZOVB_442da7cc4d7ae858964a06add0035382_17473&search_date=21122026&expected_price_uuid=01a2973d-09b0-8030-e52a-523d8aff9526&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FgSYpBEnYnTKHRndUhcVSA&expected_price_source=share&expected_price_currency=rub&expected_price=17464",
@@ -673,7 +635,8 @@
     6520941,
     5106648,
     7924464,
-    4867697
+    4867697,
+    1687591
   ],
   "queue_total": 13
 }
