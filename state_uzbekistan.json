@@ -227,27 +227,13 @@
     {
       "id": "ALA-TAS-2027-01-18-5597",
       "time": 1797837933.4436386
+    },
+    {
+      "id": "KZN-SKD-2027-01-16-7488",
+      "time": 1797839733.4370563
     }
   ],
   "queue": [
-    {
-      "flight_number": "5844",
-      "link": "/search/KZN1601SKD1?t=DP18001389001800250800001745KZNSVOVKOSKD_88fb89cb8bc20cd4e2d86411b73f44a6_7847&search_date=21122026&expected_price_uuid=01a29734-1348-8030-e367-0846b107fdb7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aqCfrUwPjDYAC9h85HnyBA&expected_price_source=share&expected_price_currency=rub&expected_price=7843",
-      "origin_airport": "KZN",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-16T22:35:00+03:00",
-      "airline": "DP",
-      "destination": "SKD",
-      "origin": "KZN",
-      "price": 7843,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1745,
-      "duration_to": 360,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.716584564860426
-    },
     {
       "flight_number": "713",
       "link": "/search/MOW1501SKD1?t=DP18000468001800068700000245VKOSKD_cfe91fc14aa02f0cd880efb8ee709f1b_6110&search_date=21122026&expected_price_uuid=01a29744-3066-8031-674e-fdfeab2b4b26&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BeIJsKTWr9O2hifXBZuGuQ&expected_price_source=share&expected_price_currency=rub&expected_price=6107",
@@ -475,6 +461,7 @@
     5075824,
     1634109,
     4580836,
-    3129330
+    3129330,
+    196925
   ]
 }
