@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "BAK-IST-2026-12-22-7202",
-      "time": 1797237068.3932343
-    },
-    {
-      "id": "AER-IST-2026-12-16-6367",
-      "time": 1797238880.3101366
-    },
-    {
       "id": "LED-IST-2026-12-16-7323",
       "time": 1797240667.3065739
     },
@@ -423,27 +415,13 @@
     {
       "id": "MRV-IST-2027-01-15-7923",
       "time": 1797841864.2108073
+    },
+    {
+      "id": "TBS-AYT-2026-12-24-6452",
+      "time": 1797843688.578797
     }
   ],
   "queue": [
-    {
-      "flight_number": "303",
-      "link": "/search/TBS2412AYT1?t=XQ17980902001798095300000145TBSAYT_72ef9776024c02507bf6d0ac5aa5ff6d_6244&search_date=21122026&expected_price_uuid=01a29708-4d4c-8030-ae89-f1b52cf54a80&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZiDXKIIN3PLNAh8JHZKNuQ&expected_price_source=share&expected_price_currency=rub&expected_price=6244",
-      "origin_airport": "TBS",
-      "destination_airport": "AYT",
-      "departure_at": "2026-12-24T05:30:00+04:00",
-      "airline": "XQ",
-      "destination": "AYT",
-      "origin": "TBS",
-      "price": 6244,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 145,
-      "duration_to": 145,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 2.6644444444444444
-    },
     {
       "flight_number": "118",
       "link": "/search/LED1801IST1?t=2S18002832001800297300000235LEDIST_3e9a1d10cf662cf402956bbd0464ab3d_8965&search_date=21122026&expected_price_uuid=01a2972b-fa67-8030-2726-51270d0e750d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jCpl3tL4zjOfnXFjwARWEw&expected_price_source=share&expected_price_currency=rub&expected_price=8962",
@@ -1158,9 +1136,10 @@
     4560738,
     2350512,
     4917447,
-    4042109
+    4042109,
+    451272
   ],
   "vk_date": "2026-12-21",
-  "vk_done": 2,
+  "vk_done": 3,
   "queue_total": 15
 }
