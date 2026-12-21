@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-AUH-2026-12-17-13444",
-      "time": 1797237338.9494398
-    },
-    {
       "id": "OVB-DXB-2026-12-15-13090",
       "time": 1797239136.2092617
     },
@@ -355,27 +351,13 @@
     {
       "id": "UFA-DXB-2026-12-22-9058",
       "time": 1797840348.796904
+    },
+    {
+      "id": "SVX-DXB-2026-12-21-9677",
+      "time": 1797842144.275396
     }
   ],
   "queue": [
-    {
-      "flight_number": "6542",
-      "link": "/search/SVX2112DXB1?t=UT17978787001797951600001275SVXSVOVKODWC_b7d346449df4b86d19eb173e426548eb_10538&search_date=21122026&expected_price_uuid=01a29731-0c11-8031-2ccd-08f097445a4a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=fB20whpbu9rNAwJeEqbfMg&expected_price_source=share&expected_price_currency=rub&expected_price=10532",
-      "origin_airport": "SVX",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-21T18:45:00+05:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "SVX",
-      "price": 10532,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1275,
-      "duration_to": 535,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.80471264367816
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB2212DXB1?t=UT17979258001798038000002050OVBSVOVKODWC_8c4901806433a6fd8effc142c7b6d386_14762&search_date=21122026&expected_price_uuid=01a29731-f26e-8030-25d9-9a09b8e67041&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=oYfk1I6v87hsHdd4kM31Bg&expected_price_source=share&expected_price_currency=rub&expected_price=14754",
