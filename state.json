@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-BJS-2026-12-17-9834",
-      "time": 1797236149.0551853
-    },
-    {
       "id": "BQS-BJS-2026-12-16-15457",
       "time": 1797237948.0409286
     },
@@ -319,28 +315,14 @@
     {
       "id": "BQS-HRB-2026-12-22-14469",
       "time": 1797839146.4598022
+    },
+    {
+      "id": "NQZ-URC-2027-01-09-7851",
+      "time": 1797840949.0023267
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "7961",
-      "link": "/search/NQZ0901URC1?t=FS17995230001799542800000150NQZURC_c4a9bd9dbfac4b65ffb3eb4db2eeaff3_7851&search_date=19122026&expected_price_uuid=01a28c54-bee2-8031-6572-b6f603afcda5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YE09JVIbnt6WgFicfAo2uA&expected_price_source=share&expected_price_currency=rub&expected_price=7851",
-      "origin_airport": "NQZ",
-      "destination_airport": "URC",
-      "departure_at": "2027-01-09T19:30:00+06:00",
-      "airline": "FS",
-      "destination": "URC",
-      "origin": "NQZ",
-      "price": 7851,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 150,
-      "duration_to": 150,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21
-    },
     {
       "flight_number": "6402",
       "link": "/search/YKS0901BJS1?t=S717994759001799555700001390YKSIKTPKX_bb0663ff7a2eda5e9be8b81fdeb0ff2f_17102&search_date=21122026&expected_price_uuid=01a29734-a57b-8030-2e2b-2e4307f52c07&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=FSHIlOoAIRTv7KVpUXL-Kg&expected_price_source=share&expected_price_currency=rub&expected_price=17093",
@@ -960,9 +942,10 @@
     2111811,
     2046882,
     4636264,
-    1850461
+    1850461,
+    2611199
   ],
   "queue_total": 13,
   "vk_date": "2026-12-21",
-  "vk_done": 2
+  "vk_done": 3
 }
