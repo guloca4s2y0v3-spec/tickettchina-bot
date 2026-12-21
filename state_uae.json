@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BAK-DXB-2026-12-18-18439",
-      "time": 1797242740.8171206
-    },
-    {
       "id": "DXB-MOW-2026-12-28-7165",
       "time": 1797244536.338865
     },
@@ -355,46 +351,13 @@
     {
       "id": "BAK-DXB-2026-12-21-17239",
       "time": 1797845739.579516
+    },
+    {
+      "id": "DXB-MOW-2026-12-31-4825",
+      "time": 1797847542.3417897
     }
   ],
   "queue": [
-    {
-      "flight_number": "247",
-      "link": "/search/EVN1901SHJ1?t=G918003606001800372300000195EVNSHJ_bac7547324b474c7b5b25c5e3b86346f_18294&search_date=17122026&expected_price_uuid=01a284c2-7132-8030-a12e-3d4e14aee2fb&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Q1bLFH4Nbe-HkPlRCj8xaw&expected_price_source=share&expected_price_currency=rub&expected_price=18295",
-      "origin_airport": "EVN",
-      "destination_airport": "SHJ",
-      "departure_at": "2027-01-19T12:10:00+04:00",
-      "airline": "G9",
-      "destination": "SHJ",
-      "origin": "EVN",
-      "price": 18295,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 195,
-      "duration_to": 195,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 8.18206896551724
-    },
-    {
-      "flight_number": "772",
-      "link": "/search/DXB3112MOW1?t=DP17987343001798753800000385DWCVKO_7ba60fb3505139880d01930c298f0908_4863&search_date=21122026&expected_price_uuid=01a29730-51ee-8030-2c36-9ec6e8b4e6f2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mA-FyBweU_BEU0ph0HmlNQ&expected_price_source=share&expected_price_currency=rub&expected_price=4860",
-      "origin_airport": "DWC",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-31T16:25:00+04:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "DXB",
-      "price": 4860,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 385,
-      "duration_to": 385,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "531",
       "link": "/search/AUH3112MOW1?t=SU17987385001798759500000410AUHSVO_c044e45428b3235eab385883ee3e4cf2_6578&search_date=21122026&expected_price_uuid=01a29724-1fa5-8030-e5a7-2910d21c6c19&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=AW6UX48vWydYFxFsGdFTKg&expected_price_source=share&expected_price_currency=rub&expected_price=6575",
