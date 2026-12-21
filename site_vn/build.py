@@ -208,6 +208,23 @@ def page(title, description, path, body, schema=None, solid_top=True, image="/as
 """
 
 
+GOALS_JS = """<script>
+(function(){
+  // Цели Метрики: какие кнопки нажимают. Названия целей заведены в Метрике (JavaScript-событие).
+  function goal(name){ try { if (window.ym) ym(METRIKA, "reachGoal", name); } catch (e) {} }
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a[href]"); if (!a) return;
+    var h = a.href;
+    if (h.indexOf("t.me/") > -1) goal("telegram");
+    else if (h.indexOf("ostrovok") > -1 || h.indexOf("trip.com") > -1) goal("hotel");
+    else if (h.indexOf("campaign_id=18") > -1) goal(h.indexOf("site_tour_hot") > -1 ? "tour_hot" : "tour");
+    else if (h.indexOf("tp.media") > -1) goal("buy");
+  }, true);
+  window.siteGoal = goal;  // форма поиска зовёт siteGoal("search") в момент перехода на Aviasales
+})();
+</script>"""
+
+
 def metrika():
     if not METRIKA_ID:
         return ""
@@ -216,7 +233,8 @@ def metrika():
             "k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})"
             '(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");\n'
             f'ym({METRIKA_ID},"init",{{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true}});</script>\n'
-            f'<noscript><div><img src="https://mc.yandex.ru/watch/{METRIKA_ID}" style="position:absolute;left:-9999px" alt=""></div></noscript>')
+            f'<noscript><div><img src="https://mc.yandex.ru/watch/{METRIKA_ID}" style="position:absolute;left:-9999px" alt=""></div></noscript>'
+            + GOALS_JS.replace("METRIKA", METRIKA_ID))
 
 
 def finish(html_text, labels):
@@ -652,6 +670,7 @@ FINDER_JS = """
     if (f.d2.value && f.d2.value < f.d1.value) { msg.textContent = "Дата обратно раньше даты туда"; return; }
     var path = "/search/" + f.from.value + dm(f.d1.value) + f.to.value + (f.d2.value ? dm(f.d2.value) : "") + "1";
     msg.className = "finder-msg"; msg.textContent = "Открываем поиск…";
+    if (window.siteGoal) siteGoal("search");
     location.href = f.dataset.base + encodeURIComponent("https://www.aviasales.ru" + path);
   };
 })();
