@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-DXB-2026-12-15-6251",
-      "time": 1797228640.1691546
-    },
-    {
       "id": "AER-DXB-2026-12-15-9384",
       "time": 1797230142.5529573
     },
@@ -359,27 +355,13 @@
     {
       "id": "MOW-DXB-2026-12-22-7517",
       "time": 1797833287.2381988
+    },
+    {
+      "id": "MRV-DXB-2026-12-21-9600",
+      "time": 1797834936.4327793
     }
   ],
   "queue": [
-    {
-      "flight_number": "6912",
-      "link": "/search/MRV2112DXB1?t=UT17978817001797951600001105MRVSVOVKODWC_5bd65ea3f939a6d7393a35a08a664dd0_9590&search_date=21122026&expected_price_uuid=01a29730-4b37-8031-6339-2dd7ac7c8d98&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=0bcKVUT-up4a_sEe_RYcpw&expected_price_source=share&expected_price_currency=rub&expected_price=9585",
-      "origin_airport": "MRV",
-      "destination_airport": "DWC",
-      "departure_at": "2026-12-21T19:35:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "MRV",
-      "price": 9585,
-      "gate": "SuperKassa",
-      "return_transfers": 0,
-      "duration": 1105,
-      "duration_to": 575,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.345306513409962
-    },
     {
       "flight_number": "6842",
       "link": "/search/KZN2112DXB1?t=DP17978883001797960600001145KZNSVOVKODWC_464b588e5cac9313527f0bea118a7f0e_9451&search_date=20122026&expected_price_uuid=01a295d8-d259-8030-a572-a58020c15bf4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jj-3ZHeOEYcX24PTqHLsPg&expected_price_source=share&expected_price_currency=rub&expected_price=9449",
