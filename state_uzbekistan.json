@@ -267,27 +267,13 @@
     {
       "id": "ALA-TAS-2027-01-18-5594",
       "time": 1797922556.34247
+    },
+    {
+      "id": "KZN-SKD-2027-01-19-7897",
+      "time": 1797924333.1254592
     }
   ],
   "queue": [
-    {
-      "flight_number": "5844",
-      "link": "/search/KZN1601SKD1?t=DP18001389001800327900003030KZNSVOVKOSKD_bc538c9674928b6544f7157fe4a2753f_7443&search_date=22122026&expected_price_uuid=01a29c38-7a98-8040-a699-77ac5c541a84&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=QYNvOYkL_4OIWjjL5S7sCg&expected_price_source=share&expected_price_currency=rub&expected_price=7443",
-      "origin_airport": "KZN",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-16T22:35:00+03:00",
-      "airline": "DP",
-      "destination": "SKD",
-      "origin": "KZN",
-      "price": 7443,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 3030,
-      "duration_to": 355,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.689874110563764
-    },
     {
       "flight_number": "7927",
       "link": "/search/NQZ1901TAS1?t=FS18003414001800350400000150NQZTAS_6c9b9f53ff28e6a94cdab15ee0ba56ce_6388&search_date=22122026&expected_price_uuid=01a29b9f-0b6d-8030-6272-db4b6d755dbb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vqWXzkNZ6eyqv93KbWx9PA&expected_price_source=share&expected_price_currency=rub&expected_price=6390",
@@ -525,6 +511,7 @@
     706352,
     1197683,
     4584957,
-    4580844
+    4580844,
+    4590248
   ]
 }
