@@ -423,28 +423,13 @@
     {
       "id": "AYT-LED-2026-12-24-6629",
       "time": 1797940875.5257447
+    },
+    {
+      "id": "IST-BAK-2027-01-19-6910",
+      "time": 1797942666.132223
     }
   ],
   "queue": [
-    {
-      "flight_number": "2438",
-      "link": "/search/IST1901BAK1?t=W618004002001800485400001360ISTBUDGYD_3f94c470211e7798f19d91ff171fe15f_6952&search_date=22122026&expected_price_uuid=01a29ba5-65a8-8030-e9b0-3946934e0eb4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qLFlSlpqpD_GPpKtXz5Lqw&expected_price_source=share&expected_price_currency=rub&expected_price=6954",
-      "origin_airport": "IST",
-      "destination_airport": "GYD",
-      "departure_at": "2027-01-19T23:10:00+03:00",
-      "airline": "W6",
-      "destination": "BAK",
-      "origin": "IST",
-      "price": 6954,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1360,
-      "duration_to": 340,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "3012",
       "link": "/search/IST0301TAS1?t=VF17989632001799038500001135SAWESBTAS_94fe86b9bdf62aec501b41ecbbf46ca1_13108&search_date=22122026&expected_price_uuid=01a29c2b-5ab9-8030-212b-78b5ebc39f73&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uIauDkVH49eEgaC6wwbsVA&expected_price_source=share&expected_price_currency=rub&expected_price=13109",
@@ -1051,7 +1036,8 @@
     4930646,
     3934585,
     1568042,
-    3369489
+    3369489,
+    3881184
   ],
   "vk_date": "2026-12-22",
   "vk_done": 5,
