@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-HKT-2026-12-18-34270",
-      "time": 1797328242.7479434
-    },
-    {
       "id": "SVX-HKT-2026-12-18-28127",
       "time": 1797330042.4752605
     },
@@ -363,27 +359,13 @@
     {
       "id": "SVX-BKK-2027-01-18-28274",
       "time": 1797931246.3380144
+    },
+    {
+      "id": "MOW-HKT-2027-01-08-24248",
+      "time": 1797933051.7690802
     }
   ],
   "queue": [
-    {
-      "flight_number": "806",
-      "link": "/search/MOW1201HKT1?t=G917997948001799909100001665DMESHJHKT_a293d09290d8305ad4284c0612a704ef_31617&search_date=22122026&expected_price_uuid=01a29c61-2190-8030-ac64-58bec98233ae&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-QBdlLCSUKSaeYiOUMKC9g&expected_price_source=share&expected_price_currency=rub&expected_price=31610",
-      "origin_airport": "DME",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-12T23:00:00+03:00",
-      "airline": "G9",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 31610,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1665,
-      "duration_to": 770,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 27.540546967895363
-    },
     {
       "flight_number": "3816",
       "link": "/search/LED1901HKT1?t=3U18003972001800488700001285LEDTFUHKT_0ab494ead7aa23a086a35fe31dc0cce4_31689&search_date=22122026&expected_price_uuid=01a29c64-86d1-8030-2a28-7bb6f0dd48bf&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1_0%7CR0%7CTBC1&itinerary_key=0mvpn-NI9oGQIkppBw-G-g&expected_price_source=share&expected_price_currency=rub&expected_price=31682",
