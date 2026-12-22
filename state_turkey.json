@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-MOW-2026-12-25-3598",
-      "time": 1797334255.9799836
-    },
-    {
       "id": "AYT-MOW-2026-12-31-4954",
       "time": 1797336073.4745889
     },
@@ -423,28 +419,13 @@
     {
       "id": "IST-MOW-2026-12-25-3057",
       "time": 1797937293.8789153
+    },
+    {
+      "id": "AYT-MOW-2026-12-24-4953",
+      "time": 1797939067.0914164
     }
   ],
   "queue": [
-    {
-      "flight_number": "1576",
-      "link": "/search/AYT2512MOW1?t=PC17982378001798254300000275AYTVKO_2c9acfe18b4f287133c7c92db7cc1eeb_4943&search_date=22122026&expected_price_uuid=01a29c54-cc99-8030-a5ca-343dd16dd50f&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=qRneGlB5nxbHzi-SKqCgug&expected_price_source=share&expected_price_currency=rub&expected_price=4942",
-      "origin_airport": "AYT",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-25T22:30:00+03:00",
-      "airline": "PC",
-      "destination": "MOW",
-      "origin": "AYT",
-      "price": 4942,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 275,
-      "duration_to": 275,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "840",
       "link": "/search/AYT2212LED1?t=DP17979438001798014900001185AYTVKOLED_711a5321960806a35112e0d4eab9a60a_6319&search_date=21122026&expected_price_uuid=01a29ad4-1bd6-8030-e624-933c6313ed80&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-YDeiRQiZH25DjG4FkevwQ&expected_price_source=share&expected_price_currency=rub&expected_price=6320",
@@ -1087,7 +1068,8 @@
     775927,
     4431334,
     4930646,
-    3934585
+    3934585,
+    1568042
   ],
   "vk_date": "2026-12-22",
   "vk_done": 4,
