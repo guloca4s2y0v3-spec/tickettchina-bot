@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-DXB-2026-12-16-6252",
-      "time": 1797314875.4087524
-    },
-    {
       "id": "MRV-DXB-2026-12-21-8998",
       "time": 1797316535.455959
     },
@@ -355,27 +351,13 @@
     {
       "id": "AER-DXB-2027-01-19-6304",
       "time": 1797919628.6389127
+    },
+    {
+      "id": "MRV-DXB-2027-01-19-8758",
+      "time": 1797921332.4318194
     }
   ],
   "queue": [
-    {
-      "flight_number": "6109",
-      "link": "/search/MRV1901DXB1?t=A418003684001800418200000770MRVAERDWC_f453d71595f893b70ba57ecae372f679_8760&search_date=22122026&expected_price_uuid=01a29c4a-f807-8030-6b5b-941e65d60710&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eMlBjR6moqoK11Tmm9n18A&expected_price_source=share&expected_price_currency=rub&expected_price=8758",
-      "origin_airport": "MRV",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-19T14:20:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "MRV",
-      "price": 8758,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 770,
-      "duration_to": 330,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.27969348659004
-    },
     {
       "flight_number": "753",
       "link": "/search/MOW2312AUH1?t=DP17980179001798045500000400VKOAUH_29431fa922d377e6cc6f202f0e2f1ead_7806&search_date=22122026&expected_price_uuid=01a29c5a-208a-8030-66b7-3002f3953c7d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=y6XL90bUeIqDZ8Wt2DPc2Q&expected_price_source=share&expected_price_currency=rub&expected_price=7804",
