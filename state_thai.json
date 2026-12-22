@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-BKK-2026-12-19-27156",
-      "time": 1797321042.5187125
-    },
-    {
       "id": "VVO-BKK-2027-01-08-21021",
       "time": 1797322839.6378167
     },
@@ -363,27 +359,13 @@
     {
       "id": "ALA-BKK-2027-01-21-19911",
       "time": 1797924065.6869678
+    },
+    {
+      "id": "OVB-BKK-2027-01-18-24823",
+      "time": 1797925846.9960222
     }
   ],
   "queue": [
-    {
-      "flight_number": "446",
-      "link": "/search/OVB1101BKK1?t=C617996343001799736000001695OVBTASBKK_b778bd18c33e8984a42494fd3e71da08_24822&search_date=22122026&expected_price_uuid=01a29c65-748b-8030-ef37-a0d1f61c3949&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7qgWtT0OH3oHEQOKMEVmAg&expected_price_source=share&expected_price_currency=rub&expected_price=24816",
-      "origin_airport": "OVB",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-11T02:25:00+07:00",
-      "airline": "C6",
-      "destination": "BKK",
-      "origin": "OVB",
-      "price": 24816,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1695,
-      "duration_to": 600,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 15.45551724137931
-    },
     {
       "flight_number": "523",
       "link": "/search/TAS1001BKK1?t=C617995488001799579100000385TASBKK_c5709d666fc90ca637b9d624ffbba4a7_20883&search_date=22122026&expected_price_uuid=01a29c28-e739-8030-6dfc-4b9db678219a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dd1SsGw0CxBL13hszB5lJw&expected_price_source=share&expected_price_currency=rub&expected_price=20883",
