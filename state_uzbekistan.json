@@ -299,28 +299,13 @@
     {
       "id": "TAS-ALA-2027-01-15-5360",
       "time": 1797936932.5131998
+    },
+    {
+      "id": "NMA-UFA-2026-12-30-11014",
+      "time": 1797938735.4944003
     }
   ],
   "queue": [
-    {
-      "flight_number": "9857",
-      "link": "/search/NMA2312UFA1?t=HY17980536001798065900000205NMAUFA_83986570da5310180374b2b8949a6220_10992&search_date=22122026&expected_price_uuid=01a29c27-93be-8030-25c9-aa9c399a7529&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=re1xdg8D8Nq-QHBk9hmdLA&expected_price_source=share&expected_price_currency=rub&expected_price=10992",
-      "origin_airport": "NMA",
-      "destination_airport": "UFA",
-      "departure_at": "2026-12-23T19:20:00+05:00",
-      "airline": "HY",
-      "destination": "UFA",
-      "origin": "NMA",
-      "price": 10992,
-      "gate": "Uzbekistan airways",
-      "return_transfers": 0,
-      "duration": 205,
-      "duration_to": 205,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 29,
-      "reverse": true
-    },
     {
       "flight_number": "2964",
       "link": "/search/NMA3012SVX1?t=U617985936001798604700000185NMASVX_c8f323a0e8708f09e66473ac320e8250_11317&search_date=22122026&expected_price_uuid=01a29c69-b8a3-8030-6dc9-ca4f8591571f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g0RdoYEDM9j0QWmSHT21Zw&expected_price_source=share&expected_price_currency=rub&expected_price=11314",
@@ -418,6 +403,7 @@
     4764766,
     2123697,
     3496460,
-    4895888
+    4895888,
+    3503413
   ]
 }
