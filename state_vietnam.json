@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-SGN-2027-01-12-29522",
-      "time": 1797324037.5737982
-    },
-    {
       "id": "IKT-NHA-2026-12-25-31923",
       "time": 1797325842.0547109
     },
@@ -359,27 +355,13 @@
     {
       "id": "KHV-HAN-2027-01-12-18390",
       "time": 1797927038.8030427
+    },
+    {
+      "id": "MOW-HAN-2027-01-18-26884",
+      "time": 1797928839.4321473
     }
   ],
   "queue": [
-    {
-      "flight_number": "842",
-      "link": "/search/MOW1101HAN1?t=EY17996709001799777400001535SVOAUHHAN_3af5b0cbc2ea6c8f116f4e100c2c4c74_26910&search_date=22122026&expected_price_uuid=01a29c57-df18-8031-26f4-c5ac4909db0a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jnGB7lMPLRvxtnEKToT0PQ&expected_price_source=share&expected_price_currency=rub&expected_price=26904",
-      "origin_airport": "SVO",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-11T12:35:00+03:00",
-      "airline": "EY",
-      "destination": "HAN",
-      "origin": "MOW",
-      "price": 26904,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 1535,
-      "duration_to": 730,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "8111",
       "link": "/search/NQZ1701PQC1?t=KC18002211001800304200001265NQZBKKPQC_cc3b02a2b35d98968c5c53edb20c748b_32752&search_date=21122026&expected_price_uuid=01a29862-4ba2-8030-e66c-6cfcf562699e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=T4E_x4S89xl4c-5oLfhGZA&expected_price_source=share&expected_price_currency=rub&expected_price=32542",
@@ -744,7 +726,8 @@
     7039435,
     3039580,
     6839482,
-    4860929
+    4860929,
+    7162463
   ],
   "queue_total": 13
 }
