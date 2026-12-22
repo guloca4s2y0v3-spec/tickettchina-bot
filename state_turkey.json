@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MRV-IST-2026-12-15-7766",
-      "time": 1797328874.3137145
-    },
-    {
       "id": "TBS-AYT-2026-12-24-6176",
       "time": 1797330666.11681
     },
@@ -423,27 +419,13 @@
     {
       "id": "LED-IST-2027-01-12-8957",
       "time": 1797931866.4415534
+    },
+    {
+      "id": "AER-AYT-2027-01-18-6371",
+      "time": 1797933675.1488042
     }
   ],
   "queue": [
-    {
-      "flight_number": "5051",
-      "link": "/search/AER1801AYT1?t=A418002520001800260400000140AERAYT_269f825245a2100adfe8db42dde2e8df_6370&search_date=22122026&expected_price_uuid=01a29c36-55be-8030-e680-77c1b6297021&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GjqSPunZ98lvCL7r2AkAow&expected_price_source=share&expected_price_currency=rub&expected_price=6370",
-      "origin_airport": "AER",
-      "destination_airport": "AYT",
-      "departure_at": "2027-01-18T06:00:00+03:00",
-      "airline": "A4",
-      "destination": "AYT",
-      "origin": "AER",
-      "price": 6370,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 140,
-      "duration_to": 140,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 10.02206896551724
-    },
     {
       "flight_number": "303",
       "link": "/search/TAS2612IST1?t=C617983104001798323600000340TASIST_e4ba886d924841e1eb83ce98c08e04b1_11879&search_date=22122026&expected_price_uuid=01a29c53-7693-8031-6600-bd21a210fb17&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1FoTmk0NzIAtNncDebXxVQ&expected_price_source=share&expected_price_currency=rub&expected_price=11876",
@@ -1139,7 +1121,8 @@
     1215368,
     5530783,
     4076043,
-    775927
+    775927,
+    4431334
   ],
   "vk_date": "2026-12-22",
   "vk_done": 3,
