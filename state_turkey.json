@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-IST-2026-12-16-5841",
-      "time": 1797323458.47605
-    },
-    {
       "id": "LED-IST-2026-12-16-7287",
       "time": 1797325277.2557042
     },
@@ -423,27 +419,13 @@
     {
       "id": "EVN-IST-2027-01-18-6020",
       "time": 1797926476.3571596
+    },
+    {
+      "id": "MRV-IST-2026-12-23-7927",
+      "time": 1797928263.199665
     }
   ],
   "queue": [
-    {
-      "flight_number": "6069",
-      "link": "/search/MRV2412IST1?t=A417981244001798134300000165MRVIST_9a31c75a2fbc3f17804f9aa0391f8ea8_7928&search_date=22122026&expected_price_uuid=01a29c42-a554-8030-2fd0-86d75a145901&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bc0Rt_PMYI4CY0Ka4Djj0g&expected_price_source=share&expected_price_currency=rub&expected_price=7927",
-      "origin_airport": "MRV",
-      "destination_airport": "IST",
-      "departure_at": "2026-12-24T15:00:00+03:00",
-      "airline": "A4",
-      "destination": "IST",
-      "origin": "MRV",
-      "price": 7927,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 165,
-      "duration_to": 165,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 13.984137931034482
-    },
     {
       "flight_number": "5069",
       "link": "/search/AER2212IST1?t=A417979546001797963000000140AERIST_014e559ad969927213671b6925176cae_6370&search_date=22122026&expected_price_uuid=01a29c43-995a-8030-e345-ce268aa1e783&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=tUVbu1F4ZqG9LQA6mF2XGg&expected_price_source=share&expected_price_currency=rub&expected_price=6369",
@@ -1190,7 +1172,8 @@
     3880494,
     4011633,
     2685892,
-    1215368
+    1215368,
+    5530783
   ],
   "vk_date": "2026-12-22",
   "vk_done": 2,
