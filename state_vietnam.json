@@ -359,27 +359,13 @@
     {
       "id": "MOW-HAN-2027-01-18-26884",
       "time": 1797928839.4321473
+    },
+    {
+      "id": "NQZ-PQC-2027-01-17-32542",
+      "time": 1797930640.8341985
     }
   ],
   "queue": [
-    {
-      "flight_number": "8111",
-      "link": "/search/NQZ1701PQC1?t=KC18002211001800304200001265NQZBKKPQC_cc3b02a2b35d98968c5c53edb20c748b_32752&search_date=21122026&expected_price_uuid=01a29862-4ba2-8030-e66c-6cfcf562699e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=T4E_x4S89xl4c-5oLfhGZA&expected_price_source=share&expected_price_currency=rub&expected_price=32542",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2027-01-17T21:25:00+06:00",
-      "airline": "KC",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 32542,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 1265,
-      "duration_to": 545,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 5.253333333333334
-    },
     {
       "flight_number": "836",
       "link": "/search/SVX0501NHA1?t=SU17991915001799231400000545SVXCXR_756b5e2b22dc82f8ec63c7b8b88a7699_39348&search_date=22122026&expected_price_uuid=01a29c5d-7dd1-8031-6c49-a2f2db57fb9a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=o83-9je0fMMU4UsZrVm9LQ&expected_price_source=share&expected_price_currency=rub&expected_price=39339",
@@ -727,7 +713,8 @@
     3039580,
     6839482,
     4860929,
-    7162463
+    7162463,
+    1014713
   ],
   "queue_total": 13
 }
