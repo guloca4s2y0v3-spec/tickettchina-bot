@@ -295,28 +295,13 @@
     {
       "id": "TAS-MOW-2026-12-24-3196",
       "time": 1797935134.726672
+    },
+    {
+      "id": "TAS-ALA-2027-01-15-5360",
+      "time": 1797936932.5131998
     }
   ],
   "queue": [
-    {
-      "flight_number": "205",
-      "link": "/search/TAS1801ALA1?t=C618003060001800311400000090TASALA_732327e5a77d60bba290be6a8c01d6aa_5387&search_date=22122026&expected_price_uuid=01a29c34-cf77-8030-264b-626b99f9bd8d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lv2FodqnNi9McXp7izQJIQ&expected_price_source=share&expected_price_currency=rub&expected_price=5387",
-      "origin_airport": "TAS",
-      "destination_airport": "ALA",
-      "departure_at": "2027-01-18T21:00:00+05:00",
-      "airline": "C6",
-      "destination": "ALA",
-      "origin": "TAS",
-      "price": 5387,
-      "gate": "Centrum Air",
-      "return_transfers": 0,
-      "duration": 90,
-      "duration_to": 90,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "9857",
       "link": "/search/NMA2312UFA1?t=HY17980536001798065900000205NMAUFA_83986570da5310180374b2b8949a6220_10992&search_date=22122026&expected_price_uuid=01a29c27-93be-8030-25c9-aa9c399a7529&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=re1xdg8D8Nq-QHBk9hmdLA&expected_price_source=share&expected_price_currency=rub&expected_price=10992",
@@ -432,6 +417,7 @@
     198712,
     4764766,
     2123697,
-    3496460
+    3496460,
+    4895888
   ]
 }
