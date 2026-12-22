@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KHV-BJS-2026-12-18-9274",
-      "time": 1797331541.8797073
-    },
-    {
       "id": "LED-BJS-2026-12-16-21517",
       "time": 1797333342.7448158
     },
@@ -323,28 +319,14 @@
     {
       "id": "ALA-URC-2027-01-09-8107",
       "time": 1797934549.0477471
+    },
+    {
+      "id": "MOW-URC-2027-01-07-18354",
+      "time": 1797936352.205835
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "1002",
-      "link": "/search/MOW0701URC1?t=DV17993214001799387400000800VKOCITURC_08c1e36190eccc2cd6bed0c1f13fccd9_18406&search_date=21122026&expected_price_uuid=01a29934-1e9b-8031-63be-2a1110109da1&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=8bJUduzOYwQBYFX4r2Ty4g&expected_price_source=share&expected_price_currency=rub&expected_price=18354",
-      "origin_airport": "VKO",
-      "destination_airport": "URC",
-      "departure_at": "2027-01-07T11:30:00+03:00",
-      "airline": "DV",
-      "destination": "URC",
-      "origin": "MOW",
-      "price": 18354,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 800,
-      "duration_to": 365,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21
-    },
     {
       "flight_number": "6242",
       "link": "/search/BJS2712VVO1?t=S717983614001798377600000150PKXVVO_da144688d0c3128685e54e4cde43bf1e_6313&search_date=22122026&expected_price_uuid=01a29bea-4d6a-8030-aa06-19a3e99e68fe&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ze37l3eitK46eXF7wYthhA&expected_price_source=share&expected_price_currency=rub&expected_price=6313",
@@ -892,7 +874,8 @@
     7388593,
     10506842,
     5213746,
-    5298452
+    5298452,
+    1839582
   ],
   "queue_total": 13,
   "vk_date": "2026-12-22",
