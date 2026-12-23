@@ -359,27 +359,13 @@
     {
       "id": "ALA-PQC-2027-01-12-23507",
       "time": 1798011659.0976875
+    },
+    {
+      "id": "CIT-PQC-2026-12-24-18579",
+      "time": 1798013441.1651638
     }
   ],
   "queue": [
-    {
-      "flight_number": "5330",
-      "link": "/search/CIT2412PQC1?t=DV17980911001798123500000420CITPQC_a6b0458c92692ac874661998f8e5975e_18561&search_date=23122026&expected_price_uuid=01a2a124-0723-8031-20c0-9b0ee9e44710&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Z55yXVkL3x6hW1jd4kZTGA&expected_price_source=share&expected_price_currency=rub&expected_price=18561",
-      "origin_airport": "CIT",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-24T05:45:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "CIT",
-      "price": 18561,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 420,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 1.3544444444444446
-    },
     {
       "flight_number": "5751",
       "link": "/search/OVB1401HAN1?t=S717999580001800040200001370OVBTFUHAN_88c0e8534a8d59a227da1d5b66f660df_26590&search_date=23122026&expected_price_uuid=01a2a16e-8b92-8030-697a-7a87706e7d31&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pCN0GvNDwO3IBfunNY3YOw&expected_price_source=share&expected_price_currency=rub&expected_price=26591",
@@ -774,7 +760,8 @@
     6562995,
     4748099,
     4687558,
-    4606421
+    4606421,
+    5604035
   ],
   "queue_total": 13
 }
