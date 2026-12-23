@@ -419,27 +419,13 @@
     {
       "id": "EVN-IST-2027-01-18-6101",
       "time": 1798012896.247745
+    },
+    {
+      "id": "MRV-AYT-2027-01-17-8830",
+      "time": 1798014668.6216605
     }
   ],
   "queue": [
-    {
-      "flight_number": "6109",
-      "link": "/search/MRV1701AYT1?t=A418001974001800260400001050MRVAERAYT_cf2b2d554790c04006cbe71e3de9bcad_8830&search_date=23122026&expected_price_uuid=01a2a0a9-e480-8031-6189-a7811ba58217&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xIGsehZo-y61n3mpr8owuA&expected_price_source=share&expected_price_currency=rub&expected_price=8830",
-      "origin_airport": "MRV",
-      "destination_airport": "AYT",
-      "departure_at": "2027-01-17T14:50:00+03:00",
-      "airline": "A4",
-      "destination": "AYT",
-      "origin": "MRV",
-      "price": 8830,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 1050,
-      "duration_to": 205,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.839942528735632
-    },
     {
       "flight_number": "5051",
       "link": "/search/AER1801AYT1?t=A418002520001800260400000140AERAYT_269f825245a2100adfe8db42dde2e8df_6370&search_date=23122026&expected_price_uuid=01a2a173-fff9-8031-695c-1b129fdd4375&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GjqSPunZ98lvCL7r2AkAow&expected_price_source=share&expected_price_currency=rub&expected_price=6370",
@@ -1201,7 +1187,8 @@
     4909521,
     4897945,
     4498325,
-    4127757
+    4127757,
+    7359513
   ],
   "vk_date": "2026-12-23",
   "vk_done": 2,
