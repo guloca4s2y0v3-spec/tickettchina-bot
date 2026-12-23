@@ -327,27 +327,13 @@
     {
       "id": "BSZ-TAS-2027-01-04-6419",
       "time": 1798014333.4534566
+    },
+    {
+      "id": "LED-SKD-2027-01-21-8929",
+      "time": 1798016137.4418926
     }
   ],
   "queue": [
-    {
-      "flight_number": "1016",
-      "link": "/search/LED2101SKD1?t=DP18005571001800759900003260LEDDMEVKOSKD_21a51694ad675b076cc44ad333adb322_8929&search_date=23122026&expected_price_uuid=01a2a14f-56d5-8030-24a7-32e1ad05cfd1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6TKMI_qAfHFDGLDHBsdB5w&expected_price_source=share&expected_price_currency=rub&expected_price=8929",
-      "origin_airport": "LED",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-21T18:45:00+03:00",
-      "airline": "S7",
-      "destination": "SKD",
-      "origin": "LED",
-      "price": 8929,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 3260,
-      "duration_to": 340,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 16.435517241379312
-    },
     {
       "flight_number": "2963",
       "link": "/search/SVX2101NMA1?t=U618005652001800575700000175SVXNMA_4a758645e5d1c1a2342bb559931bd9f1_12719&search_date=22122026&expected_price_uuid=01a29f25-27cd-8030-e3a5-eb3821849387&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bDq7QUGRST0UnS-U551rhw&expected_price_source=share&expected_price_currency=rub&expected_price=12719",
@@ -564,6 +550,7 @@
     198627,
     4764888,
     196875,
-    196898
+    196898,
+    196931
   ]
 }
