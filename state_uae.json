@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-TAS-2026-12-20-12137",
-      "time": 1797420946.4267037
-    },
-    {
       "id": "SHJ-TAS-2027-01-06-16317",
       "time": 1797422761.0025964
     },
@@ -351,29 +347,13 @@
     {
       "id": "DXB-MRV-2026-12-30-10180",
       "time": 1798025736.6105564
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "270",
-      "link": "/search/SHJ3112TAS1?t=G917987526001798770600000240SHJTAS_94437135cbdce5bb2e074494e1bdd6dd_10870&search_date=23122026&expected_price_uuid=01a2a0d4-06f0-8030-632d-4088e0dcac43&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=8ZmMaGQMb5xKgWq0ScKk4A&expected_price_source=share&expected_price_currency=rub&expected_price=10871",
-      "origin_airport": "SHJ",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-31T21:30:00+04:00",
-      "airline": "G9",
-      "destination": "TAS",
-      "origin": "SHJ",
-      "price": 10871,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 240,
-      "duration_to": 240,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "SHJ-TAS-2026-12-31-9536",
+      "time": 1798027539.4568107
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-23",
   "queue_total": 13
 }
