@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-HKT-2027-01-12-20143",
-      "time": 1797409252.610352
-    },
-    {
-      "id": "OVB-HKT-2026-12-18-18929",
-      "time": 1797411043.3746517
-    },
-    {
       "id": "SVX-HKT-2027-01-11-34027",
       "time": 1797412843.5174258
     },
@@ -367,27 +359,13 @@
     {
       "id": "ALA-HKT-2027-01-17-20629",
       "time": 1798014048.887576
+    },
+    {
+      "id": "MOW-HKT-2027-01-17-24368",
+      "time": 1798015851.1365974
     }
   ],
   "queue": [
-    {
-      "flight_number": "910",
-      "link": "/search/MOW1801HKT1?t=CA18003033001800393600001265SVOPEKHKT_39b09d991101203173dc13c151429b40_24231&search_date=23122026&expected_price_uuid=01a2a18b-72e0-8030-e14a-a68a0f432403&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=arzIJJjcnVdrGaalynf3UQ&expected_price_source=share&expected_price_currency=rub&expected_price=24232",
-      "origin_airport": "SVO",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-18T20:15:00+03:00",
-      "airline": "CA",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 24232,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1265,
-      "duration_to": 830,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 27.345862068965516
-    },
     {
       "flight_number": "208",
       "link": "/search/NQZ1001HKT1?t=C617995638001799669700001645NQZTASHKT_91361044ef8a91c432fa82e4086ade30_31450&search_date=23122026&expected_price_uuid=01a2a122-c565-8031-2ca3-e9fe6a0d0325&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eCUmxTH7E9kqJxh492cTXQ&expected_price_source=share&expected_price_currency=rub&expected_price=31450",
