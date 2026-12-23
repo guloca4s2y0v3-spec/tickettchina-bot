@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-HKT-2026-12-19-17955",
-      "time": 1797402618.850962
-    },
-    {
-      "id": "OVB-KBV-2026-12-19-25954",
-      "time": 1797403852.2955034
-    },
-    {
       "id": "ALA-BKK-2027-01-12-19372",
       "time": 1797405644.4212015
     },
@@ -367,27 +359,13 @@
     {
       "id": "VVO-BKK-2027-01-19-18325",
       "time": 1798007045.387009
+    },
+    {
+      "id": "MOW-BKK-2027-01-19-23118",
+      "time": 1798008668.8193245
     }
   ],
   "queue": [
-    {
-      "flight_number": "7942",
-      "link": "/search/MOW1201BKK1?t=GS17997720001799861400001250SVOCKGBKK_6c7541f8ad2321f06c30a62102f10adf_24045&search_date=23122026&expected_price_uuid=01a2a18a-8f8e-8031-29a3-d19a5cefb477&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=DkZt5d-5i-vSmJyQpJrl5w&expected_price_source=share&expected_price_currency=rub&expected_price=24046",
-      "origin_airport": "SVO",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-12T16:40:00+03:00",
-      "airline": "GS",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 24046,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 1250,
-      "duration_to": 680,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.11528735632184
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA2101BKK1?t=XJ18004908001800524700000445ALADMK_17dd05844d1383b20e2c272fe3695b86_19857&search_date=22122026&expected_price_uuid=01a29f45-ac67-8031-6a69-2a86aa37d832&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Iu6xshMQ_trHwMhDubkdbg&expected_price_source=share&expected_price_currency=rub&expected_price=19857",
