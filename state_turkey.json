@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-TAS-2027-01-06-13741",
-      "time": 1797426080.4530568
-    },
-    {
       "id": "KRR-IST-2026-12-19-4807",
       "time": 1797487342.0755832
     },
@@ -419,29 +415,13 @@
     {
       "id": "IST-BAK-2027-01-19-6906",
       "time": 1798029076.0544207
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "996",
-      "link": "/search/IST2912TAS1?t=DP17985732001798671000001510ISTVKODMETAS_e4ada888c29216aad1b0134e153d3295_11759&search_date=23122026&expected_price_uuid=01a2a167-df25-8030-a299-51d8c55b5f6d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Ka05f1FuKU1fHHhfJqkbUw&expected_price_source=share&expected_price_currency=rub&expected_price=11759",
-      "origin_airport": "IST",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-29T19:40:00+03:00",
-      "airline": "DP",
-      "destination": "TAS",
-      "origin": "IST",
-      "price": 11759,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1510,
-      "duration_to": 515,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "IST-TAS-2027-01-08-12860",
+      "time": 1798030892.732613
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-23",
   "used_photos": [
     3855080,
@@ -1044,7 +1024,8 @@
     1569497,
     3280276,
     140986,
-    3881184
+    3881184,
+    4761903
   ],
   "vk_date": "2026-12-23",
   "vk_done": 5,
