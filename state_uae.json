@@ -347,28 +347,13 @@
     {
       "id": "AUH-MOW-2026-12-31-6541",
       "time": 1798023945.9624674
+    },
+    {
+      "id": "DXB-MRV-2026-12-30-10180",
+      "time": 1798025736.6105564
     }
   ],
   "queue": [
-    {
-      "flight_number": "1762",
-      "link": "/search/DXB3012MRV1?t=DP17986155001798717800001765DWCMCXMRV_47feebcf2b6f41d62ce283eb2e5e1530_10463&search_date=23122026&expected_price_uuid=01a2a16e-484a-8030-2c56-7e31a9959477&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aOGWgErha5zXPpmczpTtsA&expected_price_source=share&expected_price_currency=rub&expected_price=10463",
-      "origin_airport": "DWC",
-      "destination_airport": "MRV",
-      "departure_at": "2026-12-30T07:25:00+04:00",
-      "airline": "DP",
-      "destination": "MRV",
-      "origin": "DXB",
-      "price": 10463,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1765,
-      "duration_to": 355,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "270",
       "link": "/search/SHJ3112TAS1?t=G917987526001798770600000240SHJTAS_94437135cbdce5bb2e074494e1bdd6dd_10870&search_date=23122026&expected_price_uuid=01a2a0d4-06f0-8030-632d-4088e0dcac43&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=8ZmMaGQMb5xKgWq0ScKk4A&expected_price_source=share&expected_price_currency=rub&expected_price=10871",
