@@ -311,27 +311,13 @@
     {
       "id": "ALA-TAS-2027-01-18-5639",
       "time": 1798007294.5846748
+    },
+    {
+      "id": "OVB-TAS-2027-01-11-6932",
+      "time": 1798008950.4500973
     }
   ],
   "queue": [
-    {
-      "flight_number": "446",
-      "link": "/search/OVB1801TAS1?t=C618002391001800243600000195OVBTAS_0694bd02ec0c8c1610c85d149ee28bfa_6932&search_date=23122026&expected_price_uuid=01a2a134-865d-8030-603e-fc848137f8f6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G1Tdb_lkd0uNjwTm011kEA&expected_price_source=share&expected_price_currency=rub&expected_price=6932",
-      "origin_airport": "OVB",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-18T02:25:00+07:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "OVB",
-      "price": 6932,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 195,
-      "duration_to": 195,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 20.463650793650793
-    },
     {
       "flight_number": "809",
       "link": "/search/MOW2201SKD1?t=UT18006066001800628200000240VKOSKD_b4e8ef494c3d69aa52b22752d4174992_6051&search_date=23122026&expected_price_uuid=01a2a148-52b1-8030-e7f6-6506f20d33de&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eGHPoyYy3NrENBdn47kRJA&expected_price_source=share&expected_price_currency=rub&expected_price=6051",
@@ -616,6 +602,7 @@
     4895888,
     3503413,
     4395632,
-    196926
+    196926,
+    198627
   ]
 }
