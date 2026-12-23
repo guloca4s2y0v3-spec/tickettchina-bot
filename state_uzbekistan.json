@@ -319,27 +319,13 @@
     {
       "id": "MOW-SKD-2027-01-18-6120",
       "time": 1798010732.4402914
+    },
+    {
+      "id": "KZN-SKD-2027-01-21-7551",
+      "time": 1798012557.4761229
     }
   ],
   "queue": [
-    {
-      "flight_number": "5844",
-      "link": "/search/KZN2101SKD1?t=DP18005709001800759900003030KZNSVOVKOSKD_2ebdc3cf03bbaa90f78b82bbf6cdc1d9_7551&search_date=23122026&expected_price_uuid=01a2a0c1-b2d1-8031-20fc-fc2523e06529&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=QYNvOYkL_4OIWjjL5S7sCg&expected_price_source=share&expected_price_currency=rub&expected_price=7551",
-      "origin_airport": "KZN",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-21T22:35:00+03:00",
-      "airline": "DP",
-      "destination": "SKD",
-      "origin": "KZN",
-      "price": 7551,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 3030,
-      "duration_to": 355,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.723415435139573
-    },
     {
       "flight_number": "220",
       "link": "/search/BSZ0401TAS1?t=C617990829001799084400000085BSZTAS_40f8e975beeb679477bee9ea1201ad1b_6469&search_date=23122026&expected_price_uuid=01a2a18b-1682-8040-2209-df8b089c7ccb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zinGRqk652DGKBSKEU9bsQ&expected_price_source=share&expected_price_currency=rub&expected_price=6469",
@@ -590,6 +576,7 @@
     4395632,
     196926,
     198627,
-    4764888
+    4764888,
+    196875
   ]
 }
