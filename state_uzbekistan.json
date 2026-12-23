@@ -331,27 +331,13 @@
     {
       "id": "LED-SKD-2027-01-21-8929",
       "time": 1798016137.4418926
+    },
+    {
+      "id": "SVX-NMA-2027-01-21-12719",
+      "time": 1798017937.4588609
     }
   ],
   "queue": [
-    {
-      "flight_number": "2963",
-      "link": "/search/SVX2101NMA1?t=U618005652001800575700000175SVXNMA_4a758645e5d1c1a2342bb559931bd9f1_12719&search_date=22122026&expected_price_uuid=01a29f25-27cd-8030-e3a5-eb3821849387&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bDq7QUGRST0UnS-U551rhw&expected_price_source=share&expected_price_currency=rub&expected_price=12719",
-      "origin_airport": "SVX",
-      "destination_airport": "NMA",
-      "departure_at": "2027-01-21T21:00:00+05:00",
-      "airline": "U6",
-      "destination": "NMA",
-      "origin": "SVX",
-      "price": 12719,
-      "gate": "Ural Airlines",
-      "return_transfers": 0,
-      "duration": 175,
-      "duration_to": 175,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 14.374493705528188
-    },
     {
       "flight_number": "202",
       "link": "/search/LED1501UGC1?t=A418000237001800163200002205LEDVKOUGC_937be4e5fe46afb27a49d31dc81eea68_13492&search_date=23122026&expected_price_uuid=01a2a18a-2095-8031-6c4b-50ef5875721e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vPixNG9iQICGH1_STNJe5Q&expected_price_source=share&expected_price_currency=rub&expected_price=13492",
@@ -551,6 +537,7 @@
     4764888,
     196875,
     196898,
-    196931
+    196931,
+    198729
   ]
 }
