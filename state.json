@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SHA-MOW-2026-12-21-18667",
-      "time": 1797423344.6580179
-    },
-    {
       "id": "NQZ-URC-2026-12-21-7590",
       "time": 1797488242.778405
     },
@@ -319,30 +315,14 @@
     {
       "id": "BJS-MOW-2026-12-24-13732",
       "time": 1798026353.9416018
+    },
+    {
+      "id": "SHA-MOW-2026-12-24-19571",
+      "time": 1798028153.2542813
     }
   ],
   "last_run": "2026-10-27",
-  "queue": [
-    {
-      "flight_number": "5732",
-      "link": "/search/SHA2412MOW1?t=S717980872001798119300000835PVGOVBVKO_ba3f5998ecf7413cf7d1afa038a7fe85_19571&search_date=23122026&expected_price_uuid=01a2a16c-b96d-8030-60f3-839e1f95e653&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=FcrbpUaOxryM6XhAu8FbnQ&expected_price_source=share&expected_price_currency=rub&expected_price=19572",
-      "origin_airport": "PVG",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-24T04:40:00+08:00",
-      "airline": "S7",
-      "destination": "MOW",
-      "origin": "SHA",
-      "price": 19572,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 835,
-      "duration_to": 680,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21,
-      "reverse": true
-    }
-  ],
+  "queue": [],
   "queue_date": "2026-12-23",
   "used_photos": [
     409047,
@@ -848,7 +828,8 @@
     1995039,
     6086083,
     7483125,
-    1579565
+    1579565,
+    1730082
   ],
   "queue_total": 13,
   "vk_date": "2026-12-23",
