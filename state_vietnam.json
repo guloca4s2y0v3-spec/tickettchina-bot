@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-HAN-2026-12-18-15573",
-      "time": 1797401979.8958452
-    },
-    {
-      "id": "MOW-SGN-2027-01-12-24755",
-      "time": 1797403235.5895987
-    },
-    {
       "id": "IKT-HAN-2027-01-15-17651",
       "time": 1797405047.1750863
     },
@@ -363,27 +355,13 @@
     {
       "id": "VVO-HAN-2027-01-14-17628",
       "time": 1798006441.5779135
+    },
+    {
+      "id": "MOW-SGN-2027-01-13-24074",
+      "time": 1798008041.0828443
     }
   ],
   "queue": [
-    {
-      "flight_number": "754",
-      "link": "/search/MOW1301SGN1?t=CA17998611001799975400001665SVOPEKSGN_4dcfa9a5ed8c5929c7c8f48e170d6aec_24073&search_date=23122026&expected_price_uuid=01a2a183-a337-8030-24d3-8d70801d1e38&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=YvxX2A89D0NEHG1Z8lcJ7Q&expected_price_source=share&expected_price_currency=rub&expected_price=24074",
-      "origin_airport": "SVO",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-13T17:25:00+03:00",
-      "airline": "CA",
-      "destination": "SGN",
-      "origin": "MOW",
-      "price": 24074,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1665,
-      "duration_to": 780,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6241",
       "link": "/search/VVO1801SGN1?t=VJ18002541001800500700004290VVOPKXSGN_64ddda96effefcadc329c7ca048201c5_18494&search_date=23122026&expected_price_uuid=01a2a143-0be3-8031-6a1a-ba70464f27d7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-_Fn2Nj0IFkLweo0mSwxOw&expected_price_source=share&expected_price_currency=rub&expected_price=18494",
@@ -829,7 +807,8 @@
     177842,
     2095985,
     5187808,
-    6562995
+    6562995,
+    4748099
   ],
   "queue_total": 13
 }
