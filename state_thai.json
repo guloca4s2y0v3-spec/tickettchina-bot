@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-HKT-2027-01-11-34027",
-      "time": 1797412843.5174258
-    },
-    {
       "id": "LED-HKT-2027-01-14-35278",
       "time": 1797414642.612655
     },
@@ -363,27 +359,13 @@
     {
       "id": "MOW-HKT-2027-01-17-24368",
       "time": 1798015851.1365974
+    },
+    {
+      "id": "NQZ-HKT-2027-01-10-31448",
+      "time": 1798017652.4817238
     }
   ],
   "queue": [
-    {
-      "flight_number": "208",
-      "link": "/search/NQZ1001HKT1?t=C617995638001799669700001645NQZTASHKT_91361044ef8a91c432fa82e4086ade30_31450&search_date=23122026&expected_price_uuid=01a2a122-c565-8031-2ca3-e9fe6a0d0325&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eCUmxTH7E9kqJxh492cTXQ&expected_price_source=share&expected_price_currency=rub&expected_price=31450",
-      "origin_airport": "NQZ",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-10T06:50:00+06:00",
-      "airline": "C6",
-      "destination": "HKT",
-      "origin": "NQZ",
-      "price": 31450,
-      "gate": "Centrum Air",
-      "return_transfers": 0,
-      "duration": 1645,
-      "duration_to": 505,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 5.444444444444445
-    },
     {
       "flight_number": "3816",
       "link": "/search/LED2001HKT1?t=3U18004836001800575100001285LEDTFUHKT_fccc9a2b4d4efce6376fb4c4c7b79f5f_31696&search_date=23122026&expected_price_uuid=01a2a180-a87b-8031-24b9-96a01ebbb2ec&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1_0%7CR0%7CTBC1&itinerary_key=0mvpn-NI9oGQIkppBw-G-g&expected_price_source=share&expected_price_currency=rub&expected_price=31697",
