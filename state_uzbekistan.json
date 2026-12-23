@@ -335,27 +335,13 @@
     {
       "id": "SVX-NMA-2027-01-21-12719",
       "time": 1798017937.4588609
+    },
+    {
+      "id": "LED-UGC-2027-01-14-13815",
+      "time": 1798019731.4853828
     }
   ],
   "queue": [
-    {
-      "flight_number": "202",
-      "link": "/search/LED1501UGC1?t=A418000237001800163200002205LEDVKOUGC_937be4e5fe46afb27a49d31dc81eea68_13492&search_date=23122026&expected_price_uuid=01a2a18a-2095-8031-6c4b-50ef5875721e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vPixNG9iQICGH1_STNJe5Q&expected_price_source=share&expected_price_currency=rub&expected_price=13492",
-      "origin_airport": "LED",
-      "destination_airport": "UGC",
-      "departure_at": "2027-01-15T14:35:00+03:00",
-      "airline": "DP",
-      "destination": "UGC",
-      "origin": "LED",
-      "price": 13493,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 2205,
-      "duration_to": 320,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 18.783448275862067
-    },
     {
       "flight_number": "998",
       "link": "/search/SKD2512MOW1?t=DP17981802001798188600000260SKDVKO_a7b5adf8647cb4464c64930efc8eeb86_2865&search_date=23122026&expected_price_uuid=01a2a195-6560-8030-e2ac-50cec4a611d2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mOit3n9KqOTxMWV4XFtg2g&expected_price_source=share&expected_price_currency=rub&expected_price=2865",
@@ -538,6 +524,7 @@
     196875,
     196898,
     196931,
-    198729
+    198729,
+    4579369
   ]
 }
