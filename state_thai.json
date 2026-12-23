@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BKK-LED-2026-12-22-18708",
-      "time": 1797423653.5030866
-    },
-    {
       "id": "ALA-HKT-2026-12-19-17936",
       "time": 1797488664.5289478
     },
@@ -363,29 +359,13 @@
     {
       "id": "BKK-MOW-2026-12-25-18266",
       "time": 1798026649.2919872
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "526",
-      "link": "/search/BKK2512LED1?t=C617981859001798294200002045BKKTASLED_176528325df23d5a3ee8fa79da209901_18715&search_date=23122026&expected_price_uuid=01a2a18f-5dc2-8030-ac5c-5003df87a9f2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QboN-mb8eSzt2d-OM66hLg&expected_price_source=share&expected_price_currency=rub&expected_price=18716",
-      "origin_airport": "BKK",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-25T08:05:00+07:00",
-      "airline": "C6",
-      "destination": "LED",
-      "origin": "BKK",
-      "price": 18716,
-      "gate": "Centrum Air",
-      "return_transfers": 0,
-      "duration": 2045,
-      "duration_to": 710,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "BKK-LED-2026-12-25-18715",
+      "time": 1798028455.5774052
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-23",
   "queue_total": 13
 }
