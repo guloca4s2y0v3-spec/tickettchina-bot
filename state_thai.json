@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-BKK-2027-01-15-33770",
-      "time": 1797501044.6335742
-    },
-    {
       "id": "LED-HKT-2027-01-14-34979",
       "time": 1797502842.5923278
     },
@@ -363,27 +359,13 @@
     {
       "id": "SVX-HKT-2027-01-09-31936",
       "time": 1798104052.3755145
+    },
+    {
+      "id": "LED-HKT-2027-01-20-33210",
+      "time": 1798105849.2203925
     }
   ],
   "queue": [
-    {
-      "flight_number": "3816",
-      "link": "/search/LED2001HKT1?t=3U18004836001800575100001285LEDTFUHKT_fccc9a2b4d4efce6376fb4c4c7b79f5f_32608&search_date=24122026&expected_price_uuid=01a2a6a1-2d71-8030-27d4-bcff9388d83f&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=0mvpn-NI9oGQIkppBw-G-g&expected_price_source=share&expected_price_currency=rub&expected_price=32596",
-      "origin_airport": "LED",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-20T22:20:00+03:00",
-      "airline": "3U",
-      "destination": "HKT",
-      "origin": "LED",
-      "price": 32596,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 1285,
-      "duration_to": 735,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 19.00453810131971
-    },
     {
       "flight_number": "1833",
       "link": "/search/MSQ0501HKT1?t=SU17991834001799324700002115MSQSVOHKT_69538b5b41fcd7bf736a04c4510c037d_45108&search_date=24122026&expected_price_uuid=01a2a5eb-7591-8030-691d-cb860bb418f3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=u90yt_rX_NcjoZZy5kT3rg&expected_price_source=share&expected_price_currency=rub&expected_price=45112",
