@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-NMA-2027-01-09-12782",
-      "time": 1797501327.8514698
-    },
-    {
       "id": "SKD-MOW-2026-12-21-2835",
       "time": 1797503128.2469766
     },
@@ -351,27 +347,13 @@
     {
       "id": "SVX-FEG-2027-01-22-12249",
       "time": 1798104334.0240893
+    },
+    {
+      "id": "LED-UGC-2027-01-12-14176",
+      "time": 1798106150.1250787
     }
   ],
   "queue": [
-    {
-      "flight_number": "202",
-      "link": "/search/LED2201UGC1?t=A418006285001800768000002205LEDVKOUGC_c4edc1ebd39d58210bec295db4eb321d_13492&search_date=24122026&expected_price_uuid=01a2a6b7-0cea-8030-2338-46976e2e7f2b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vPixNG9iQICGH1_STNJe5Q&expected_price_source=share&expected_price_currency=rub&expected_price=13487",
-      "origin_airport": "LED",
-      "destination_airport": "UGC",
-      "departure_at": "2027-01-22T14:35:00+03:00",
-      "airline": "DP",
-      "destination": "UGC",
-      "origin": "LED",
-      "price": 13487,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 2205,
-      "duration_to": 320,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 18.760716133589696
-    },
     {
       "flight_number": "714",
       "link": "/search/SKD2612MOW1?t=DP17982573001798265700000260SKDVKO_838009e266b877d7174ac0ca4e91022e_2850&search_date=24122026&expected_price_uuid=01a2a6bb-97f7-8030-65ef-3e42daf777c1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9SSenQy05MZww_DtFmxd_Q&expected_price_source=share&expected_price_currency=rub&expected_price=2849",
@@ -567,6 +549,7 @@
     4689082,
     4584954,
     198685,
-    198601
+    198601,
+    198580
   ]
 }
