@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-KBV-2026-12-19-26048",
-      "time": 1797490244.0747738
-    },
-    {
       "id": "NQZ-HKT-2026-12-19-18453",
       "time": 1797492045.0470583
     },
@@ -363,27 +359,13 @@
     {
       "id": "ALA-BKK-2027-01-12-19204",
       "time": 1798093467.1726413
+    },
+    {
+      "id": "MOW-BKK-2027-01-19-23964",
+      "time": 1798095053.578483
     }
   ],
   "queue": [
-    {
-      "flight_number": "7942",
-      "link": "/search/MOW1901BKK1?t=GS18003768001800441900000845SVOCKGBKK_ecbfa71e711496fae8c89b1b47f47805_23972&search_date=24122026&expected_price_uuid=01a2a6b0-8c47-8030-ed6a-6960377a5fdc&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=YdhVlrVKu-qrogNNbYQJCA&expected_price_source=share&expected_price_currency=rub&expected_price=23963",
-      "origin_airport": "SVO",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-19T16:40:00+03:00",
-      "airline": "GS",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 23963,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 845,
-      "duration_to": 705,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.819310344827587
-    },
     {
       "flight_number": "6245",
       "link": "/search/VVO1901BKK1?t=VZ18003180001800421500001905VVOPVGBKK_25f8253abaccc04ee5dbcd3e37ffb207_19506&search_date=24122026&expected_price_uuid=01a2a693-cf2b-8030-a009-efb6cad6dbb4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CkeDfwnj49wkLdW9jCzt7A&expected_price_source=share&expected_price_currency=rub&expected_price=19499",
