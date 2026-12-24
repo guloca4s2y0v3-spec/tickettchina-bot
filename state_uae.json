@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-DXB-2026-12-17-8824",
-      "time": 1797494732.5465307
-    },
-    {
       "id": "MRV-DXB-2026-12-21-12114",
       "time": 1797496533.649948
     },
@@ -347,27 +343,13 @@
     {
       "id": "SVX-DXB-2027-01-16-11362",
       "time": 1798097735.1909509
+    },
+    {
+      "id": "MRV-DXB-2027-01-12-9250",
+      "time": 1798099537.2420647
     }
   ],
   "queue": [
-    {
-      "flight_number": "6109",
-      "link": "/search/MRV1201DXB1?t=A417997636001799813400000770MRVAERDWC_63b6128877527c26dce1e567056dc9b9_9260&search_date=24122026&expected_price_uuid=01a2a668-c752-8030-692f-e590dc2dd813&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=eMlBjR6moqoK11Tmm9n18A&expected_price_source=share&expected_price_currency=rub&expected_price=9260",
-      "origin_airport": "MRV",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-12T14:20:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "MRV",
-      "price": 9260,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 770,
-      "duration_to": 330,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.230310770540656
-    },
     {
       "flight_number": "7640",
       "link": "/search/EVN0801DXB1?t=FS17994048001799495700001515EVNSCODXB_e2e5f04269a3e62762b015186375c4f6_13297&search_date=24122026&expected_price_uuid=01a2a6a7-ec0a-8030-64a0-3648cf31b4fd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=M-ZReDYIzLyLmKABs2dJag&expected_price_source=share&expected_price_currency=rub&expected_price=13292",
