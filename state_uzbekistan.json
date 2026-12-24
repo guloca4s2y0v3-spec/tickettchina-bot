@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NMA-SVX-2027-01-01-9978",
-      "time": 1797510327.9462795
-    },
-    {
       "id": "MOW-SKD-2027-01-16-5161",
       "time": 1797575306.3565264
     },
@@ -351,29 +347,13 @@
     {
       "id": "NMA-MOW-2026-12-28-5226",
       "time": 1798113332.307472
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "2612",
-      "link": "/search/NMA3112SVX1?t=U617987283001798773600000755NMADMESVOSVX_38e327f7a235cb9587b3cafe4e5e8a96_10108&search_date=24122026&expected_price_uuid=01a2a6a3-1704-8030-a779-f0d456951615&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=P0sOXGuSMkJf9sMOD5LR9Q&expected_price_source=share&expected_price_currency=rub&expected_price=10104",
-      "origin_airport": "NMA",
-      "destination_airport": "SVX",
-      "departure_at": "2026-12-31T14:45:00+05:00",
-      "airline": "U6",
-      "destination": "SVX",
-      "origin": "NMA",
-      "price": 10104,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 755,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "NMA-SVX-2026-12-31-9531",
+      "time": 1798115132.7126064
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-24",
   "queue_total": 13,
   "used_photos": [
@@ -478,6 +458,7 @@
     2210325,
     6571897,
     4590399,
-    2847423
+    2847423,
+    5825019
   ]
 }
