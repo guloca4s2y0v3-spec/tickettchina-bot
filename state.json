@@ -315,30 +315,14 @@
     {
       "id": "BJS-MOW-2026-12-26-6482",
       "time": 1798114555.4855945
+    },
+    {
+      "id": "SHA-MOW-2026-12-31-18560",
+      "time": 1798116349.8929641
     }
   ],
   "last_run": "2026-10-27",
-  "queue": [
-    {
-      "flight_number": "209",
-      "link": "/search/SHA3112MOW1?t=SU17987175001798735500000600PVGSVO_045e038cf741bcdcfeef3c9c74a8b770_18559&search_date=24122026&expected_price_uuid=01a2a681-20ea-8030-23bc-613bca6a62c7&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=jbKBypQ-iKZy2cJJaDK79w&expected_price_source=share&expected_price_currency=rub&expected_price=18559",
-      "origin_airport": "PVG",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-31T11:45:00+08:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "SHA",
-      "price": 18559,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 600,
-      "duration_to": 600,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21,
-      "reverse": true
-    }
-  ],
+  "queue": [],
   "queue_date": "2026-12-24",
   "used_photos": [
     409047,
@@ -857,7 +841,8 @@
     1365288,
     5295160,
     8235461,
-    9859259
+    9859259,
+    7511632
   ],
   "queue_total": 13,
   "vk_date": "2026-12-24",
