@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-AUH-2026-12-20-13416",
-      "time": 1797498333.731606
-    },
-    {
       "id": "EVN-DXB-2026-12-18-16994",
       "time": 1797500133.5318751
     },
@@ -347,27 +343,13 @@
     {
       "id": "EVN-DXB-2027-01-08-13300",
       "time": 1798101340.2946625
+    },
+    {
+      "id": "OVB-AUH-2026-12-25-15196",
+      "time": 1798103146.8660896
     }
   ],
   "queue": [
-    {
-      "flight_number": "543",
-      "link": "/search/OVB2412AUH1?t=DP17981181001798218300001850OVBVKOAUH_2aa495fc9bcaccc78126975a0dd54d32_13868&search_date=23122026&expected_price_uuid=01a2a2d8-ba8c-8040-680e-b825695597af&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YB3EVFWbVXKvwHyo-BClfA&expected_price_source=share&expected_price_currency=rub&expected_price=13960",
-      "origin_airport": "OVB",
-      "destination_airport": "AUH",
-      "departure_at": "2026-12-24T13:15:00+07:00",
-      "airline": "6R",
-      "destination": "AUH",
-      "origin": "OVB",
-      "price": 13960,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1850,
-      "duration_to": 660,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "7622",
       "link": "/search/BAK0801DXB1?t=FS17994219001799495700001230GYDSCODXB_d942f9eb04b0b7dfbd1b9004fd0b627c_14466&search_date=23122026&expected_price_uuid=01a2a45d-fe27-8030-e671-57495940265c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ovVWBGVkv2rwTrgsc3rniw&expected_price_source=share&expected_price_currency=rub&expected_price=14466",
