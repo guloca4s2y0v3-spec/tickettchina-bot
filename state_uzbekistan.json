@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-MOW-2026-12-21-3205",
-      "time": 1797504930.2131786
-    },
-    {
       "id": "TAS-LED-2026-12-20-4806",
       "time": 1797506728.4270186
     },
@@ -351,28 +347,13 @@
     {
       "id": "SKD-MOW-2026-12-26-2810",
       "time": 1798107933.7236862
+    },
+    {
+      "id": "TAS-MOW-2026-12-27-3228",
+      "time": 1798109732.4071321
     }
   ],
   "queue": [
-    {
-      "flight_number": "742",
-      "link": "/search/TAS3012MOW1?t=DP17985990001798607700000265TASVKO_a620d59c4001577f2c70cf68012afa0b_3225&search_date=24122026&expected_price_uuid=01a2a6b9-fe22-8031-6bd9-da418efa7871&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Bb7y2wrv56P2jwk1l-lbHg&expected_price_source=share&expected_price_currency=rub&expected_price=3224",
-      "origin_airport": "TAS",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-30T02:50:00+05:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "TAS",
-      "price": 3224,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 265,
-      "duration_to": 265,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "742",
       "link": "/search/TAS2712LED1?t=DP17983398001798360500000465TASVKOLED_c2d92a00ecceb093a2e74bd0ee1ec435_4668&search_date=24122026&expected_price_uuid=01a2a694-8360-8030-6bf0-1f626c9bc6bf&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nAT4Mh5_0j_7hKR4sVxHEA&expected_price_source=share&expected_price_currency=rub&expected_price=4666",
@@ -532,6 +513,7 @@
     198685,
     198601,
     198580,
-    2210325
+    2210325,
+    6571897
   ]
 }
