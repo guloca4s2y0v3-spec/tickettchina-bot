@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "BSZ-TAS-2026-12-27-5790",
-      "time": 1797495936.620435
-    },
-    {
-      "id": "OVB-AZN-2027-01-12-8253",
-      "time": 1797497725.54294
-    },
-    {
       "id": "LED-SKD-2027-01-15-8914",
       "time": 1797499527.656568
     },
@@ -355,27 +347,13 @@
     {
       "id": "MOW-SKD-2027-01-20-6084",
       "time": 1798100733.8238032
+    },
+    {
+      "id": "KZN-TAS-2027-01-12-9071",
+      "time": 1798102534.4234385
     }
   ],
   "queue": [
-    {
-      "flight_number": "6842",
-      "link": "/search/KZN1801TAS1?t=DP18003075001800409800001585KZNSVOVKOTAS_07767b113120291d2276985d45157f50_9099&search_date=24122026&expected_price_uuid=01a2a68e-6c30-8030-adb6-c09f60f5afe9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Gh6jr6CbCcLdklPBdZF7tw&expected_price_source=share&expected_price_currency=rub&expected_price=9096",
-      "origin_airport": "KZN",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-18T21:25:00+03:00",
-      "airline": "DP",
-      "destination": "TAS",
-      "origin": "KZN",
-      "price": 9096,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1585,
-      "duration_to": 360,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 18.80617283950617
-    },
     {
       "flight_number": "404",
       "link": "/search/SVX2101FEG1?t=DP18005142001800637200002050SVXVKOFEG_3aa434cd4767bb642584643c2c201dcc_12238&search_date=24122026&expected_price_uuid=01a2a616-aa4b-8040-2e59-fbed20390cd7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2lOG6qs91Io2GdTaz86FbQ&expected_price_source=share&expected_price_currency=rub&expected_price=12239",
@@ -605,6 +583,7 @@
     2636505,
     196501,
     4689082,
-    4584954
+    4584954,
+    198685
   ]
 }
