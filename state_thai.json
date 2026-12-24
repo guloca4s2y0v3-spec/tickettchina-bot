@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NQZ-HKT-2026-12-19-18453",
-      "time": 1797492045.0470583
-    },
-    {
       "id": "MOW-HKT-2026-12-18-27822",
       "time": 1797493840.82055
     },
@@ -363,27 +359,13 @@
     {
       "id": "MOW-BKK-2027-01-19-23964",
       "time": 1798095053.578483
+    },
+    {
+      "id": "VVO-BKK-2027-01-19-19506",
+      "time": 1798096849.5229917
     }
   ],
   "queue": [
-    {
-      "flight_number": "6245",
-      "link": "/search/VVO1901BKK1?t=VZ18003180001800421500001905VVOPVGBKK_25f8253abaccc04ee5dbcd3e37ffb207_19506&search_date=24122026&expected_price_uuid=01a2a693-cf2b-8030-a009-efb6cad6dbb4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CkeDfwnj49wkLdW9jCzt7A&expected_price_source=share&expected_price_currency=rub&expected_price=19499",
-      "origin_airport": "VVO",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-19T00:20:00+10:00",
-      "airline": "S7",
-      "destination": "BKK",
-      "origin": "VVO",
-      "price": 19499,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1905,
-      "duration_to": 515,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.627330779054917
-    },
     {
       "flight_number": "446",
       "link": "/search/OVB2101BKK1?t=C618005568001800600000000720OVBTASBKK_b685392ba9f55535e78fd20ee6b9c730_24291&search_date=24122026&expected_price_uuid=01a2a678-6a8f-8040-2a68-7c423fa1e1ff&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UC7emx8p2RlyOcW9eZg5sQ&expected_price_source=share&expected_price_currency=rub&expected_price=24291",
