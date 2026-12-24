@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "HKT-MOW-2026-12-25-16508",
-      "time": 1797504646.7595823
-    },
-    {
       "id": "HKT-LED-2026-12-25-16655",
       "time": 1797506443.867953
     },
@@ -363,28 +359,13 @@
     {
       "id": "MSQ-HKT-2027-01-05-45799",
       "time": 1798107652.0860703
+    },
+    {
+      "id": "HKT-MOW-2026-12-29-15717",
+      "time": 1798109449.3635428
     }
   ],
   "queue": [
-    {
-      "flight_number": "5238",
-      "link": "/search/HKT2612MOW1?t=DV17982831001798325700000950HKTNQZZIA_c5f342955c45943800ea10d6dfdd20c3_15106&search_date=24122026&expected_price_uuid=01a2a6b1-d0d9-8030-a0b6-850e11433b13&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=j0RRGlNfjVaEl_Yyb142lw&expected_price_source=share&expected_price_currency=rub&expected_price=15100",
-      "origin_airport": "HKT",
-      "destination_airport": "ZIA",
-      "departure_at": "2026-12-26T11:05:00+07:00",
-      "airline": "DV",
-      "destination": "MOW",
-      "origin": "HKT",
-      "price": 15100,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 950,
-      "duration_to": 855,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "530",
       "link": "/search/HKT2912LED1?t=C617985339001798583700001070HKTTASLED_9277bf54dd56cf0ddbfc558769fe6d4a_15698&search_date=24122026&expected_price_uuid=01a2a6ac-2a17-8031-6cb9-8cf379693b0e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gSGG7hBEtcy9md-fQUPzMA&expected_price_source=share&expected_price_currency=rub&expected_price=15692",
