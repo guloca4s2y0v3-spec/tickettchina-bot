@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-SGN-2027-01-12-18372",
-      "time": 1797491443.0764916
-    },
-    {
-      "id": "MOW-SGN-2027-01-12-24550",
-      "time": 1797493232.9476175
-    },
-    {
       "id": "BSZ-PQC-2026-12-19-19737",
       "time": 1797495042.390863
     },
@@ -363,27 +355,13 @@
     {
       "id": "VVO-SGN-2027-01-15-18366",
       "time": 1798096238.3233478
+    },
+    {
+      "id": "MOW-SGN-2027-01-12-24344",
+      "time": 1798098038.2779143
     }
   ],
   "queue": [
-    {
-      "flight_number": "8004",
-      "link": "/search/MOW1201SGN1?t=CZ17997957001799890800001345SVOWUHSGN_192fba082dbd7ae95fff84000d948ac9_24332&search_date=24122026&expected_price_uuid=01a2a6aa-3c8a-8031-22ef-0fbfaf29f4f4&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=-xKF05pxm1vtucfOQ_tXMw&expected_price_source=share&expected_price_currency=rub&expected_price=24323",
-      "origin_airport": "SVO",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-12T23:15:00+03:00",
-      "airline": "CZ",
-      "destination": "SGN",
-      "origin": "MOW",
-      "price": 24323,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1345,
-      "duration_to": 735,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6315",
       "link": "/search/IKT2101HAN1?t=VJ18004914001800756300004475IKTPKXHAN_d329e96591f18e9af8beef27d2f5f72c_19092&search_date=24122026&expected_price_uuid=01a2a606-6038-8030-6579-54aff088a19e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kxHnRQ-1VjrP9X2BhP0RfA&expected_price_source=share&expected_price_currency=rub&expected_price=19094",
@@ -808,7 +786,8 @@
     1927098,
     4385418,
     3023520,
-    2463460
+    2463460,
+    2657318
   ],
   "queue_total": 13
 }
