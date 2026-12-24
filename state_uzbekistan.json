@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-SKD-2027-01-15-8914",
-      "time": 1797499527.656568
-    },
-    {
       "id": "SVX-NMA-2027-01-09-12782",
       "time": 1797501327.8514698
     },
@@ -351,27 +347,13 @@
     {
       "id": "KZN-TAS-2027-01-12-9071",
       "time": 1798102534.4234385
+    },
+    {
+      "id": "SVX-FEG-2027-01-22-12249",
+      "time": 1798104334.0240893
     }
   ],
   "queue": [
-    {
-      "flight_number": "404",
-      "link": "/search/SVX2101FEG1?t=DP18005142001800637200002050SVXVKOFEG_3aa434cd4767bb642584643c2c201dcc_12238&search_date=24122026&expected_price_uuid=01a2a616-aa4b-8040-2e59-fbed20390cd7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2lOG6qs91Io2GdTaz86FbQ&expected_price_source=share&expected_price_currency=rub&expected_price=12239",
-      "origin_airport": "SVX",
-      "destination_airport": "FEG",
-      "departure_at": "2027-01-21T06:50:00+05:00",
-      "airline": "DP",
-      "destination": "FEG",
-      "origin": "SVX",
-      "price": 12239,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 2050,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "202",
       "link": "/search/LED2201UGC1?t=A418006285001800768000002205LEDVKOUGC_c4edc1ebd39d58210bec295db4eb321d_13492&search_date=24122026&expected_price_uuid=01a2a6b7-0cea-8030-2338-46976e2e7f2b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vPixNG9iQICGH1_STNJe5Q&expected_price_source=share&expected_price_currency=rub&expected_price=13487",
@@ -584,6 +566,7 @@
     196501,
     4689082,
     4584954,
-    198685
+    198685,
+    198601
   ]
 }
