@@ -343,28 +343,14 @@
     {
       "id": "KJA-HRB-2027-01-05-11433",
       "time": 1798188353.51802
+    },
+    {
+      "id": "IKT-BJS-2027-01-12-7112",
+      "time": 1798190148.5394104
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6315",
-      "link": "/search/IKT1201BJS1?t=S717997138001799724600000180IKTPKX_a23aca82279e2ea4cf4f747d6a569ed0_7112&search_date=25122026&expected_price_uuid=01a2abb8-3264-8030-adc7-75fa1e09dea2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=FETN2c6y7voQ84tF5OYd-A&expected_price_source=share&expected_price_currency=rub&expected_price=7112",
-      "origin_airport": "IKT",
-      "destination_airport": "PKX",
-      "departure_at": "2027-01-12T00:30:00+08:00",
-      "airline": "S7",
-      "destination": "BJS",
-      "origin": "IKT",
-      "price": 7112,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 180,
-      "duration_to": 180,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "2507",
       "link": "/search/MOW1301BJS1?t=S717998476001799902800000620DMEOVBPKX_947980e3a12c02f63674bd4140445fbc_16203&search_date=25122026&expected_price_uuid=01a2abb8-52c5-8030-23cd-b66b253231ba&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jnYyBuftJxhVoSSQvHTRkg&expected_price_source=share&expected_price_currency=rub&expected_price=16203",
@@ -1006,5 +992,5 @@
   ],
   "queue_total": 13,
   "vk_date": "2026-12-25",
-  "vk_done": 3
+  "vk_done": 4
 }
