@@ -359,29 +359,14 @@
     {
       "id": "LED-BJS-2027-01-13-18143",
       "time": 1798195592.7187839
+    },
+    {
+      "id": "BJS-VVO-2027-01-03-6130",
+      "time": 1798197353.1448722
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "877",
-      "link": "/search/BJS0301VVO1?t=KN17989830001798999500000155PKXVVO_4cbdfec77ce76381c1a8e4dcdd5a5396_6130&search_date=25122026&expected_price_uuid=01a2abaf-969f-8030-6dce-758d5a8d5f34&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=bs4NCTsiklK6mk5BSc1Iew&expected_price_source=share&expected_price_currency=rub&expected_price=6130",
-      "origin_airport": "PKX",
-      "destination_airport": "VVO",
-      "departure_at": "2027-01-03T13:30:00+08:00",
-      "airline": "KN",
-      "destination": "VVO",
-      "origin": "BJS",
-      "price": 6130,
-      "gate": "BiletDV",
-      "return_transfers": 0,
-      "duration": 155,
-      "duration_to": 155,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21,
-      "reverse": true
-    },
     {
       "flight_number": "205",
       "link": "/search/BJS2612MOW1?t=SU17982858001798298400000510PKXSVO_f138420d5b010b6a51d7a9c4008b31db_6460&search_date=25122026&expected_price_uuid=01a2abd7-a492-8030-6834-93ee146b55e7&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=gP5firMQngh6-F1_E4o5nA&expected_price_source=share&expected_price_currency=rub&expected_price=6460",
@@ -949,7 +934,8 @@
     8999255,
     2222801,
     815304,
-    2222801
+    2222801,
+    143152
   ],
   "queue_total": 13,
   "vk_date": "2026-12-25",
