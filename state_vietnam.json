@@ -359,28 +359,13 @@
     {
       "id": "SVX-PQC-2026-12-30-43635",
       "time": 1798193440.053701
+    },
+    {
+      "id": "PQC-ALA-2026-12-28-6486",
+      "time": 1798195238.956773
     }
   ],
   "queue": [
-    {
-      "flight_number": "5321",
-      "link": "/search/PQC2812ALA1?t=DV17984574001798477800000460PQCALA_76e3e3873a896a14689a2fe6a2e448dc_6487&search_date=24122026&expected_price_uuid=01a2a94d-97e2-8030-27e9-9d78dca627b3&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=L9zK3gm-mvTgI2Ngq2A-gw&expected_price_source=share&expected_price_currency=rub&expected_price=6488",
-      "origin_airport": "PQC",
-      "destination_airport": "ALA",
-      "departure_at": "2026-12-28T11:30:00+07:00",
-      "airline": "DV",
-      "destination": "ALA",
-      "origin": "PQC",
-      "price": 6488,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 460,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "566",
       "link": "/search/PQC3012MOW1?t=HY17986245001798694100001400PQCTASVKO_e15ba89ccf2deed9a7ed393a1c939202_12999&search_date=25122026&expected_price_uuid=01a2abcc-8fdf-8030-a2a4-27914a181dee&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y4Q_kySr4zhiPcaOsgrAIA&expected_price_source=share&expected_price_currency=rub&expected_price=12999",
@@ -715,7 +700,8 @@
     6626393,
     2360915,
     3062014,
-    1014711
+    1014711,
+    3457161
   ],
   "queue_total": 13
 }
