@@ -351,27 +351,13 @@
     {
       "id": "BSZ-SHJ-2027-01-13-7122",
       "time": 1798178841.0545282
+    },
+    {
+      "id": "MOW-DXB-2027-01-09-8334",
+      "time": 1798180534.7052789
     }
   ],
   "queue": [
-    {
-      "flight_number": "793",
-      "link": "/search/MOW1901DXB1?t=DP18003498001800376500000385VKODWC_67faa3ecbf45da3332a272ec9843a924_8334&search_date=25122026&expected_price_uuid=01a2abcb-4dd6-8031-6f39-5cbdf88f3348&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=r1UwdbvSm14l9IMJD0iTcg&expected_price_source=share&expected_price_currency=rub&expected_price=8334",
-      "origin_airport": "VKO",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-19T09:10:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "MOW",
-      "price": 8334,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 385,
-      "duration_to": 385,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 20.451247339293317
-    },
     {
       "flight_number": "705",
       "link": "/search/BSZ1301SHJ1?t=PC17998311001799900100001270BSZSAWSHJ_47f7e3a122e6584543cd79a803ed7862_7122&search_date=24122026&expected_price_uuid=01a2a8bd-4bcd-8030-e9bf-12041e84b189&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=swlfkQUYl2aAfiJKUGJcXg&expected_price_source=share&expected_price_currency=rub&expected_price=7122",
