@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-BAK-2027-01-09-5714",
-      "time": 1797595272.306753
-    },
-    {
       "id": "AYT-LED-2026-12-21-6973",
       "time": 1797597067.6548588
     },
@@ -419,28 +415,13 @@
     {
       "id": "AYT-MOW-2026-12-26-4870",
       "time": 1798198267.4495685
+    },
+    {
+      "id": "AYT-LED-2026-12-26-6684",
+      "time": 1798200079.5725083
     }
   ],
   "queue": [
-    {
-      "flight_number": "840",
-      "link": "/search/AYT2612LED1?t=DP17983050001798369500001075AYTVKOLED_cda7e26f88d2ca693ec66e18ac8149fb_6684&search_date=25122026&expected_price_uuid=01a2abc6-a49a-8030-2874-4d656d2ee640&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5H9CkCEYouBvj6MzKIxgbA&expected_price_source=share&expected_price_currency=rub&expected_price=6684",
-      "origin_airport": "AYT",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-26T17:10:00+03:00",
-      "airline": "DP",
-      "destination": "LED",
-      "origin": "AYT",
-      "price": 6684,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1075,
-      "duration_to": 385,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "2438",
       "link": "/search/IST1901BAK1?t=W618004002001800485400001360ISTBUDGYD_3f94c470211e7798f19d91ff171fe15f_7442&search_date=25122026&expected_price_uuid=01a2ab23-ced4-8030-e27f-b8d26522be5b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qLFlSlpqpD_GPpKtXz5Lqw&expected_price_source=share&expected_price_currency=rub&expected_price=7442",
@@ -1110,9 +1091,10 @@
     4802372,
     3570625,
     1557494,
-    4630827
+    4630827,
+    5077420
   ],
   "vk_date": "2026-12-25",
-  "vk_done": 4,
+  "vk_done": 5,
   "queue_total": 15
 }
