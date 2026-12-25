@@ -359,27 +359,13 @@
     {
       "id": "VVO-HAN-2027-01-23-17182",
       "time": 1798179268.2044003
+    },
+    {
+      "id": "MOW-HAN-2027-01-18-27006",
+      "time": 1798180838.598544
     }
   ],
   "queue": [
-    {
-      "flight_number": "2463",
-      "link": "/search/MOW1801HAN1?t=VJ18003156001800457500002125ZIAALAHAN_1951df92b290ad1d5a9b0fe6c4fb92d8_22582&search_date=25122026&expected_price_uuid=01a2abd0-2803-8031-2d2f-3b0162f06ec3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CSXqtroSmw3DaTKy1Y9Csw&expected_price_source=share&expected_price_currency=rub&expected_price=22582",
-      "origin_airport": "ZIA",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-18T23:40:00+03:00",
-      "airline": "U6",
-      "destination": "HAN",
-      "origin": "MOW",
-      "price": 22582,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 2125,
-      "duration_to": 635,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6241",
       "link": "/search/VVO2401SGN1?t=VJ18007734001801019100004275VVOPKXSGN_a776901af3de53a89f090417f74634c5_18207&search_date=25122026&expected_price_uuid=01a2aaca-f3ce-8030-ab3f-eabb6fed8e55&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XKnTG7v3Qbrhd26QMQWUmA&expected_price_source=share&expected_price_currency=rub&expected_price=18207",
@@ -851,7 +837,8 @@
     200407,
     4506629,
     1818695,
-    5226184
+    5226184,
+    6671505
   ],
   "queue_total": 13
 }
