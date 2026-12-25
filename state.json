@@ -355,28 +355,14 @@
     {
       "id": "KHV-HRB-2027-01-08-7427",
       "time": 1798193750.729484
+    },
+    {
+      "id": "LED-BJS-2027-01-13-18143",
+      "time": 1798195592.7187839
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "624",
-      "link": "/search/LED1301BJS1?t=U617998560001799985300001855LEDSVXPKX_71d749e00b3478b876f11838025e1405_18143&search_date=25122026&expected_price_uuid=01a2abc5-5aa0-8030-2a3c-dc898d6d3c7e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bMeTiqGxuO9YO53Sybl__Q&expected_price_source=share&expected_price_currency=rub&expected_price=18143",
-      "origin_airport": "LED",
-      "destination_airport": "PKX",
-      "departure_at": "2027-01-13T16:00:00+03:00",
-      "airline": "U6",
-      "destination": "BJS",
-      "origin": "LED",
-      "price": 18143,
-      "gate": "Ural Airlines",
-      "return_transfers": 0,
-      "duration": 1855,
-      "duration_to": 535,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21
-    },
     {
       "flight_number": "877",
       "link": "/search/BJS0301VVO1?t=KN17989830001798999500000155PKXVVO_4cbdfec77ce76381c1a8e4dcdd5a5396_6130&search_date=25122026&expected_price_uuid=01a2abaf-969f-8030-6dce-758d5a8d5f34&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=bs4NCTsiklK6mk5BSc1Iew&expected_price_source=share&expected_price_currency=rub&expected_price=6130",
@@ -962,7 +948,8 @@
     482689,
     8999255,
     2222801,
-    815304
+    815304,
+    2222801
   ],
   "queue_total": 13,
   "vk_date": "2026-12-25",
