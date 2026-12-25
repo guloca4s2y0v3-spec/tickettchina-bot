@@ -323,28 +323,14 @@
     {
       "id": "VVO-BJS-2027-01-11-6061",
       "time": 1798179501.019628
+    },
+    {
+      "id": "ALA-URC-2027-01-09-8134",
+      "time": 1798181148.9538999
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "706",
-      "link": "/search/ALA0901URC1?t=DV17995344001799636100001515ALACITURC_dda7178ee550f38498fc813eadccc760_8134&search_date=25122026&expected_price_uuid=01a2aba4-7fdb-8030-ab2d-0bf710835a86&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=gnUdXWggC_hDGtf5rCuuFQ&expected_price_source=share&expected_price_currency=rub&expected_price=8134",
-      "origin_airport": "ALA",
-      "destination_airport": "URC",
-      "departure_at": "2027-01-09T22:40:00+06:00",
-      "airline": "DV",
-      "destination": "URC",
-      "origin": "ALA",
-      "price": 8134,
-      "gate": "Turna.com",
-      "return_transfers": 0,
-      "duration": 1515,
-      "duration_to": 225,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "6645",
       "link": "/search/VVO0501HRB1?t=SU17991252001799123700000095VVOHRB_1dbe2037cd5bdc455a94f8a01d0f192c_6621&search_date=25122026&expected_price_uuid=01a2abbd-e3b4-8030-62bc-24273f606b6e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ROwb3k4CPFVGeQbITMLFZg&expected_price_source=share&expected_price_currency=rub&expected_price=6621",
@@ -1067,7 +1053,8 @@
     8235461,
     9859259,
     7511632,
-    5959087
+    5959087,
+    205717
   ],
   "queue_total": 13,
   "vk_date": "2026-12-25",
