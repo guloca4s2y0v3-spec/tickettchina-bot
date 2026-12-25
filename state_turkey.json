@@ -419,27 +419,13 @@
     {
       "id": "LED-IST-2027-01-14-7924",
       "time": 1798191068.9043307
+    },
+    {
+      "id": "MOW-IST-2027-01-11-6362",
+      "time": 1798192879.321943
     }
   ],
   "queue": [
-    {
-      "flight_number": "086",
-      "link": "/search/MOW2101IST1?t=2S18004926001800506100000225SVOIST_7986ec68996e10115e38774b016f9f5d_6319&search_date=25122026&expected_price_uuid=01a2abb1-8845-8030-a525-0fe54916dcd1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OfH2UywnV9SCcAG8ApgyLw&expected_price_source=share&expected_price_currency=rub&expected_price=6319",
-      "origin_airport": "SVO",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-21T00:50:00+03:00",
-      "airline": "2S",
-      "destination": "IST",
-      "origin": "MOW",
-      "price": 6319,
-      "gate": "Southwind",
-      "return_transfers": 0,
-      "duration": 225,
-      "duration_to": 225,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 23.001379310344827
-    },
     {
       "flight_number": "805",
       "link": "/search/TAS1801IST1?t=PC18002967001800347400000965TASBHKSAW_298f2e1bc841dd9db48ec30b16c5c9f8_12395&search_date=25122026&expected_price_uuid=01a2ab43-9717-8031-256d-a1eac6b6a9cc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6DDr69b6qx0aYROkQFGfCQ&expected_price_source=share&expected_price_currency=rub&expected_price=12395",
@@ -1180,7 +1166,8 @@
     2872678,
     10171053,
     990930,
-    1980253
+    1980253,
+    4802372
   ],
   "vk_date": "2026-12-25",
   "vk_done": 3,
