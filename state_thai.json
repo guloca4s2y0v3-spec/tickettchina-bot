@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-BKK-2026-12-21-22814",
-      "time": 1797582052.6510952
-    },
-    {
       "id": "MOW-HKT-2027-01-11-31872",
       "time": 1797583849.3248608
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-BKK-2027-01-21-24057",
       "time": 1798185049.6133912
+    },
+    {
+      "id": "KHV-BKK-2027-01-24-20416",
+      "time": 1798186862.2849526
     }
   ],
   "queue": [
-    {
-      "flight_number": "6501",
-      "link": "/search/KHV2401BKK1?t=CA18007536001800916500002895KHVPKXBKK_c75f8b1f6202dba4d4dd1540561527a5_20416&search_date=25122026&expected_price_uuid=01a2ab4d-3539-8031-2f3c-1d201e4ba8eb&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=KA_ynDDvuFcBpI5yC9wd9Q&expected_price_source=share&expected_price_currency=rub&expected_price=20416",
-      "origin_airport": "KHV",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-24T01:20:00+10:00",
-      "airline": "S7",
-      "destination": "BKK",
-      "origin": "KHV",
-      "price": 20416,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 2895,
-      "duration_to": 520,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 1.6275862068965516
-    },
     {
       "flight_number": "910",
       "link": "/search/MOW1201HKT1?t=CA17997858001799857800000960SVOPEKHKT_fb89e36443cae1e6b1a3157598373074_25774&search_date=25122026&expected_price_uuid=01a2abda-5f2f-8030-eae3-699840e8e740&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=_d5wc3qO23lfHU5QGfUHHg&expected_price_source=share&expected_price_currency=rub&expected_price=25774",
