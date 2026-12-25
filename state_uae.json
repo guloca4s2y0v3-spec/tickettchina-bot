@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-DXB-2026-12-23-8453",
-      "time": 1797577540.5672626
-    },
-    {
-      "id": "LED-DXB-2026-12-21-10280",
-      "time": 1797579333.5955074
-    },
-    {
       "id": "KZN-AUH-2026-12-19-9659",
       "time": 1797581137.4437575
     },
@@ -355,27 +347,13 @@
     {
       "id": "AER-DXB-2027-01-19-8487",
       "time": 1798182339.4271982
+    },
+    {
+      "id": "TBS-SHJ-2027-01-19-8180",
+      "time": 1798184138.145094
     }
   ],
   "queue": [
-    {
-      "flight_number": "317",
-      "link": "/search/TBS2101SHJ1?t=PC18005514001800591300000665TBSSAWSHJ_b98633440db6564ea5ac94e7e967242b_8172&search_date=24122026&expected_price_uuid=01a2aa2f-c0aa-8031-64cb-d33250db66f6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IVQt6FRtWOyWLph13sG5Cw&expected_price_source=share&expected_price_currency=rub&expected_price=8172",
-      "origin_airport": "TBS",
-      "destination_airport": "SHJ",
-      "departure_at": "2027-01-21T17:10:00+04:00",
-      "airline": "PC",
-      "destination": "SHJ",
-      "origin": "TBS",
-      "price": 8172,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 665,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 2.163793103448276
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED1801DXB1?t=DP18003054001800369300001005LEDSVOVKODWC_bcb62e4216ed50069fc5685cb2fb82b3_10649&search_date=25122026&expected_price_uuid=01a2abc9-9b16-8030-2405-7876bd2e9763&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=63gg1WMzjdu08wDLi6OHUw&expected_price_source=share&expected_price_currency=rub&expected_price=10649",
