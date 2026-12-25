@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-SKD-2027-01-16-8237",
-      "time": 1797584158.281159
-    },
-    {
       "id": "MOW-FEG-2027-01-16-9062",
       "time": 1797585932.0327268
     },
@@ -355,27 +351,13 @@
     {
       "id": "LED-SKD-2027-01-19-7261",
       "time": 1798188930.999221
+    },
+    {
+      "id": "MOW-FEG-2027-01-23-7883",
+      "time": 1798190731.9583397
     }
   ],
   "queue": [
-    {
-      "flight_number": "729",
-      "link": "/search/MOW2301FEG1?t=DP18006903001800713100000260VKOFEG_65e861c8240ff36c1469fac3a0eacccd_7843&search_date=25122026&expected_price_uuid=01a2abd5-1a54-8031-2a48-623c415292f4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=N_0ql-wtRuw_S6hos8Zk4Q&expected_price_source=share&expected_price_currency=rub&expected_price=7843",
-      "origin_airport": "VKO",
-      "destination_airport": "FEG",
-      "departure_at": "2027-01-23T07:45:00+03:00",
-      "airline": "DP",
-      "destination": "FEG",
-      "origin": "MOW",
-      "price": 7843,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 260,
-      "duration_to": 260,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 17.90911877394636
-    },
     {
       "flight_number": "404",
       "link": "/search/SVX2101FEG1?t=DP18005142001800637200002050SVXVKOFEG_3aa434cd4767bb642584643c2c201dcc_12061&search_date=25122026&expected_price_uuid=01a2ab3f-57a5-8030-2d96-91f6f2a03212&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2lOG6qs91Io2GdTaz86FbQ&expected_price_source=share&expected_price_currency=rub&expected_price=12061",
@@ -601,6 +583,7 @@
     4609644,
     1561782,
     198602,
-    4579325
+    4579325,
+    198578
   ]
 }
