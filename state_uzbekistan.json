@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-FEG-2027-01-16-9062",
-      "time": 1797585932.0327268
-    },
-    {
-      "id": "SVX-UGC-2027-01-04-14890",
-      "time": 1797587732.3903427
-    },
-    {
       "id": "SKD-MOW-2026-12-21-2840",
       "time": 1797589530.0957513
     },
@@ -355,27 +347,13 @@
     {
       "id": "MOW-FEG-2027-01-23-7883",
       "time": 1798190731.9583397
+    },
+    {
+      "id": "SVX-FEG-2027-01-21-12050",
+      "time": 1798192534.7045856
     }
   ],
   "queue": [
-    {
-      "flight_number": "404",
-      "link": "/search/SVX2101FEG1?t=DP18005142001800637200002050SVXVKOFEG_3aa434cd4767bb642584643c2c201dcc_12061&search_date=25122026&expected_price_uuid=01a2ab3f-57a5-8030-2d96-91f6f2a03212&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2lOG6qs91Io2GdTaz86FbQ&expected_price_source=share&expected_price_currency=rub&expected_price=12061",
-      "origin_airport": "SVX",
-      "destination_airport": "FEG",
-      "departure_at": "2027-01-21T06:50:00+05:00",
-      "airline": "DP",
-      "destination": "FEG",
-      "origin": "SVX",
-      "price": 12061,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 2050,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "998",
       "link": "/search/SKD2712MOW1?t=DP17983530001798361400000260SKDVKO_26177813870b93dcde63cd6f2ef8ae35_2835&search_date=25122026&expected_price_uuid=01a2abdc-fdba-8030-6ad5-e9dd86b1fce4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mOit3n9KqOTxMWV4XFtg2g&expected_price_source=share&expected_price_currency=rub&expected_price=2835",
@@ -584,6 +562,7 @@
     1561782,
     198602,
     4579325,
-    198578
+    198578,
+    4661832
   ]
 }
