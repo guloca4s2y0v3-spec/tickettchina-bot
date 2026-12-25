@@ -363,29 +363,13 @@
     {
       "id": "BKK-MOW-2026-12-31-16609",
       "time": 1798199453.2659476
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "526",
-      "link": "/search/BKK2912LED1?t=C617985315001798583700001110BKKTASLED_f901337ab0833a93d5d58dd8f7bd986c_19326&search_date=25122026&expected_price_uuid=01a2abc8-d9b0-8030-2ad0-57ec7d71521a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l29fX7rQDSUi6fiHIrE-Hg&expected_price_source=share&expected_price_currency=rub&expected_price=19326",
-      "origin_airport": "BKK",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-29T08:05:00+07:00",
-      "airline": "C6",
-      "destination": "LED",
-      "origin": "BKK",
-      "price": 19326,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1110,
-      "duration_to": 725,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
+      "id": "BKK-LED-2026-12-29-19336",
+      "time": 1798201252.3575592
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-25",
   "queue_total": 13
 }
