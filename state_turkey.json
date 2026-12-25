@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "EVN-IST-2027-01-13-6245",
-      "time": 1797580872.302976
-    },
-    {
       "id": "LED-AYT-2027-01-15-9532",
       "time": 1797582665.022403
     },
@@ -419,27 +415,13 @@
     {
       "id": "AER-IST-2026-12-25-6916",
       "time": 1798183869.3015015
+    },
+    {
+      "id": "EVN-IST-2027-01-17-5530",
+      "time": 1798185680.682631
     }
   ],
   "queue": [
-    {
-      "flight_number": "7863",
-      "link": "/search/EVN1701IST1?t=W618001674001800378600003580EVNBUDIST_ecf147b719f9e48f3222dd2872a274ad_5530&search_date=24122026&expected_price_uuid=01a2a9f4-2130-8030-6dc0-a99d0ac5b1d0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CrUAGaPMecCFfi-ygsRxAw&expected_price_source=share&expected_price_currency=rub&expected_price=5530",
-      "origin_airport": "EVN",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-17T06:30:00+04:00",
-      "airline": "W6",
-      "destination": "IST",
-      "origin": "EVN",
-      "price": 5530,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 3580,
-      "duration_to": 355,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.2377777777777785
-    },
     {
       "flight_number": "6826",
       "link": "/search/LED1301AYT1?t=DP17998731001799928600000925LEDSVOVKOAYT_1ed5f800f55f886847cbdd8d7588563b_7222&search_date=25122026&expected_price_uuid=01a2abaf-dfb2-8030-e332-a767a1a913c0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=e0WHG7N3prcZZyF_A5nEtA&expected_price_source=share&expected_price_currency=rub&expected_price=7222",
@@ -1248,7 +1230,8 @@
     10371418,
     4128482,
     4386317,
-    2394585
+    2394585,
+    2872678
   ],
   "vk_date": "2026-12-25",
   "vk_done": 2,
