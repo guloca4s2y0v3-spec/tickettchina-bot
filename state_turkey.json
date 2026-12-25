@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-IST-2026-12-19-10966",
-      "time": 1797589869.655774
-    },
-    {
-      "id": "IST-MOW-2026-12-25-3601",
-      "time": 1797591677.4560988
-    },
-    {
       "id": "AYT-MOW-2026-12-31-5037",
       "time": 1797593465.2416914
     },
@@ -423,28 +415,13 @@
     {
       "id": "TAS-IST-2027-01-18-12395",
       "time": 1798194663.856374
+    },
+    {
+      "id": "IST-MOW-2026-12-28-3010",
+      "time": 1798196481.6336904
     }
   ],
   "queue": [
-    {
-      "flight_number": "996",
-      "link": "/search/IST2512MOW1?t=DP17982276001798244700000285ISTVKO_2c0e14801a2572f72d785bfca9f76055_3010&search_date=25122026&expected_price_uuid=01a2abc7-bb90-8031-6039-d48a36d1bd54&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gfsX28j17eNLRelP9N5a7w&expected_price_source=share&expected_price_currency=rub&expected_price=3010",
-      "origin_airport": "IST",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-25T19:40:00+03:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "IST",
-      "price": 3010,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 285,
-      "duration_to": 285,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "1576",
       "link": "/search/AYT3112MOW1?t=PC17987562001798772700000275AYTVKO_a97663651e800c694a2745b735d93ee9_4862&search_date=25122026&expected_price_uuid=01a2abbb-967c-8030-e725-870043d44a78&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=qRneGlB5nxbHzi-SKqCgug&expected_price_source=share&expected_price_currency=rub&expected_price=4862",
@@ -1150,7 +1127,8 @@
     990930,
     1980253,
     4802372,
-    3570625
+    3570625,
+    1557494
   ],
   "vk_date": "2026-12-25",
   "vk_done": 4,
