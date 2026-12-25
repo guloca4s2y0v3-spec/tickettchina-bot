@@ -359,27 +359,13 @@
     {
       "id": "OVB-HAN-2027-01-14-26590",
       "time": 1798188056.543349
+    },
+    {
+      "id": "NQZ-PQC-2027-01-08-29665",
+      "time": 1798189837.0678995
     }
   ],
   "queue": [
-    {
-      "flight_number": "064",
-      "link": "/search/NQZ0801PQC1?t=VJ17994432001799479200000480NQZPQC_e09afb13d91753c4a50e03d8258fc6a4_29725&search_date=25122026&expected_price_uuid=01a2ab9a-71a7-8030-2e9e-0c27928fd6a4&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=UL9zETaA1XnDkI60YIx07Q&expected_price_source=share&expected_price_currency=rub&expected_price=29725",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2027-01-08T21:20:00+06:00",
-      "airline": "VJ",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 29725,
-      "gate": "AviaOperator",
-      "return_transfers": 0,
-      "duration": 480,
-      "duration_to": 480,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.214712643678162
-    },
     {
       "flight_number": "830",
       "link": "/search/OVB1601NHA1?t=SU18001437001800171300000460OVBCXR_8bce2ce1347b679757b82e123c3f4137_31070&search_date=25122026&expected_price_uuid=01a2abbe-a778-8030-ecc7-cb4f5aa9544b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iDjNo3g2fNqoPZJBzt0V7w&expected_price_source=share&expected_price_currency=rub&expected_price=31070",
@@ -766,7 +752,8 @@
     5172531,
     3344500,
     4710392,
-    6626393
+    6626393,
+    2360915
   ],
   "queue_total": 13
 }
