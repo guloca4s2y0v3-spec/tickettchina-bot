@@ -359,27 +359,13 @@
     {
       "id": "ALA-PQC-2027-01-16-24054",
       "time": 1798184440.2132728
+    },
+    {
+      "id": "IKT-HAN-2027-01-23-18958",
+      "time": 1798186237.0716324
     }
   ],
   "queue": [
-    {
-      "flight_number": "6311",
-      "link": "/search/IKT2301HAN1?t=VJ18006681001800756300001530IKTPKXHAN_dcce0b9999cff508077e592f6fc40ba5_19136&search_date=24122026&expected_price_uuid=01a2a684-5f5f-8030-2f6f-726bd1fd42f7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zLrv-xLCIyt-eTS6uRr0eA&expected_price_source=share&expected_price_currency=rub&expected_price=18958",
-      "origin_airport": "IKT",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-23T01:35:00+08:00",
-      "airline": "S7",
-      "destination": "HAN",
-      "origin": "IKT",
-      "price": 18958,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1530,
-      "duration_to": 410,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5751",
       "link": "/search/OVB1401HAN1?t=S717999580001800040200001370OVBTFUHAN_88c0e8534a8d59a227da1d5b66f660df_26590&search_date=25122026&expected_price_uuid=01a2abc6-b690-8030-2117-0952ac524a74&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pCN0GvNDwO3IBfunNY3YOw&expected_price_source=share&expected_price_currency=rub&expected_price=26590",
@@ -800,7 +786,8 @@
     5226184,
     6671505,
     5172531,
-    3344500
+    3344500,
+    4710392
   ],
   "queue_total": 13
 }
