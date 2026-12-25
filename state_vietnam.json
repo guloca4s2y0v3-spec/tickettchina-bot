@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-PQC-2026-12-22-16881",
-      "time": 1797576060.262648
-    },
-    {
-      "id": "VVO-SGN-2027-01-17-18472",
-      "time": 1797577833.815667
-    },
-    {
       "id": "OVB-HAN-2027-01-14-26610",
       "time": 1797579639.3612702
     },
@@ -363,27 +355,13 @@
     {
       "id": "MOW-HAN-2027-01-18-27006",
       "time": 1798180838.598544
+    },
+    {
+      "id": "VVO-SGN-2027-01-24-18207",
+      "time": 1798182638.5080228
     }
   ],
   "queue": [
-    {
-      "flight_number": "6241",
-      "link": "/search/VVO2401SGN1?t=VJ18007734001801019100004275VVOPKXSGN_a776901af3de53a89f090417f74634c5_18207&search_date=25122026&expected_price_uuid=01a2aaca-f3ce-8030-ab3f-eabb6fed8e55&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XKnTG7v3Qbrhd26QMQWUmA&expected_price_source=share&expected_price_currency=rub&expected_price=18207",
-      "origin_airport": "VVO",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-24T06:50:00+10:00",
-      "airline": "S7",
-      "destination": "SGN",
-      "origin": "VVO",
-      "price": 18207,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 4275,
-      "duration_to": 485,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA1601PQC1?t=XJ18000588001800101100000585ALADMKPQC_ee4029d5127407d1591543588d23d2d3_24054&search_date=25122026&expected_price_uuid=01a2ab12-7b56-8030-6175-67714fd736db&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ERlWg2WewHgxRLHvUwYaAw&expected_price_source=share&expected_price_currency=rub&expected_price=24054",
@@ -838,7 +816,8 @@
     4506629,
     1818695,
     5226184,
-    6671505
+    6671505,
+    5172531
   ],
   "queue_total": 13
 }
