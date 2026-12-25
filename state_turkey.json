@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-IST-2027-01-12-9757",
-      "time": 1797586264.359364
-    },
-    {
       "id": "TBS-AYT-2026-12-24-6289",
       "time": 1797588080.154857
     },
@@ -419,27 +415,13 @@
     {
       "id": "KZN-IST-2027-01-11-5654",
       "time": 1798189282.6973855
+    },
+    {
+      "id": "LED-IST-2027-01-14-7924",
+      "time": 1798191068.9043307
     }
   ],
   "queue": [
-    {
-      "flight_number": "537",
-      "link": "/search/LED1201IST1?t=DP17997702001799853300001385LEDKZNIST_c64eb8262a537bc0fd926dce3af6d520_8859&search_date=25122026&expected_price_uuid=01a2abc5-ebc3-8031-2504-b527c82f7b9f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=asedd7EtFJonQ0-QjPCbaQ&expected_price_source=share&expected_price_currency=rub&expected_price=8859",
-      "origin_airport": "LED",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-12T16:10:00+03:00",
-      "airline": "5N",
-      "destination": "IST",
-      "origin": "LED",
-      "price": 8859,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1385,
-      "duration_to": 440,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 20.568615216201422
-    },
     {
       "flight_number": "086",
       "link": "/search/MOW2101IST1?t=2S18004926001800506100000225SVOIST_7986ec68996e10115e38774b016f9f5d_6319&search_date=25122026&expected_price_uuid=01a2abb1-8845-8030-a525-0fe54916dcd1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OfH2UywnV9SCcAG8ApgyLw&expected_price_source=share&expected_price_currency=rub&expected_price=6319",
@@ -1197,7 +1179,8 @@
     2394585,
     2872678,
     10171053,
-    990930
+    990930,
+    1980253
   ],
   "vk_date": "2026-12-25",
   "vk_done": 3,
