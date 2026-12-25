@@ -363,27 +363,13 @@
     {
       "id": "VVO-BKK-2027-01-14-19259",
       "time": 1798179927.650242
+    },
+    {
+      "id": "MOW-BKK-2027-01-13-22711",
+      "time": 1798181455.1937637
     }
   ],
   "queue": [
-    {
-      "flight_number": "8372",
-      "link": "/search/MOW1601BKK1?t=CZ18001332001800209700001035SVOSZXBKK_fbb7e336b4250edf74e5156e9aff92af_22711&search_date=25122026&expected_price_uuid=01a2abd9-78ad-8030-e606-3fee31f1ccc6&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR1%7CTBC1&itinerary_key=A1OofLRzKXNHdv4EoiTJhQ&expected_price_source=share&expected_price_currency=rub&expected_price=22711",
-      "origin_airport": "SVO",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-16T21:00:00+03:00",
-      "airline": "CZ",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 22711,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 1035,
-      "duration_to": 795,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.806436781609197
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA1201BKK1?t=XJ17997132001799744700000405ALADMK_9be0e314fcfb2b6e8fddd0770abc4eac_19646&search_date=25122026&expected_price_uuid=01a2ab8d-41b9-8031-6bf2-3b9c92cd2a84&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-wrJLJk0Vpw6i7QVq93KUw&expected_price_source=share&expected_price_currency=rub&expected_price=19646",
