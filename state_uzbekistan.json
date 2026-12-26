@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-TAS-2027-01-16-5763",
-      "time": 1797670532.5688965
-    },
-    {
       "id": "LED-SKD-2027-01-16-9195",
       "time": 1797672333.737448
     },
@@ -359,27 +355,13 @@
     {
       "id": "MOW-FEG-2027-01-23-7842",
       "time": 1798275330.4172077
+    },
+    {
+      "id": "LED-SKD-2027-01-20-7895",
+      "time": 1798277131.9087765
     }
   ],
   "queue": [
-    {
-      "flight_number": "204",
-      "link": "/search/LED2001SKD1?t=DP18004638001800673500003375LEDVKOSKD_8231a36a850551ce97345a83811b163d_7895&search_date=26122026&expected_price_uuid=01a2b0e7-241a-8031-606c-e2867ccfbff5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YKkvfQBx-tT1pSBqGhNrWA&expected_price_source=share&expected_price_currency=rub&expected_price=7895",
-      "origin_airport": "LED",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-20T16:50:00+03:00",
-      "airline": "DP",
-      "destination": "SKD",
-      "origin": "LED",
-      "price": 7895,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 3375,
-      "duration_to": 345,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 16.44554704129417
-    },
     {
       "flight_number": "404",
       "link": "/search/SVX2101FEG1?t=DP18005142001800637200002050SVXVKOFEG_3aa434cd4767bb642584643c2c201dcc_12026&search_date=25122026&expected_price_uuid=01a2acbe-f507-8031-65c0-d07962691efb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2lOG6qs91Io2GdTaz86FbQ&expected_price_source=share&expected_price_currency=rub&expected_price=12026",
@@ -618,6 +600,7 @@
     835577,
     198732,
     1404130,
-    2689781
+    2689781,
+    196923
   ]
 }
