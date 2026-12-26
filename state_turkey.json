@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-TAS-2027-01-03-13131",
-      "time": 1797685274.9528131
-    },
-    {
       "id": "KZN-IST-2026-12-21-5735",
       "time": 1797746675.6823802
     },
@@ -419,29 +415,13 @@
     {
       "id": "AYT-LED-2026-12-27-6502",
       "time": 1798288268.2898967
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "3002",
-      "link": "/search/IST0601TAS1?t=VF17992296001799298600001030SAWESBTAS_2e8ae4725ee239491bb473076fbca63f_12831&search_date=26122026&expected_price_uuid=01a2b0ef-bef9-8031-246b-00ade46b8c1f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jq_jq6jVC7g0wtamiuNgHQ&expected_price_source=share&expected_price_currency=rub&expected_price=12831",
-      "origin_airport": "SAW",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-06T10:00:00+03:00",
-      "airline": "VF",
-      "destination": "TAS",
-      "origin": "IST",
-      "price": 12831,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 1030,
-      "duration_to": 320,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
+      "id": "IST-TAS-2027-01-20-12831",
+      "time": 1798290078.4278708
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-26",
   "used_photos": [
     3855080,
@@ -1089,7 +1069,8 @@
     2391177,
     1796032,
     1997162,
-    5391085
+    5391085,
+    3129330
   ],
   "vk_date": "2026-12-26",
   "vk_done": 5,
