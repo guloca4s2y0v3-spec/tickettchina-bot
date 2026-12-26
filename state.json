@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-BJS-2027-01-09-6691",
-      "time": 1797666344.1324096
-    },
-    {
       "id": "KHV-SHA-2027-01-07-13634",
       "time": 1797668146.9078991
     },
@@ -367,28 +363,14 @@
     {
       "id": "KHV-BJS-2027-01-15-6554",
       "time": 1798269348.5530813
+    },
+    {
+      "id": "TAS-SHA-2027-01-09-15121",
+      "time": 1798271151.032964
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "780",
-      "link": "/search/TAS1401SHA1?t=CA17998884001800022200002050TASCKGPVG_52dff2f8739ec3bd78e905f7532a0bcd_15014&search_date=26122026&expected_price_uuid=01a2afed-c1fd-8031-272a-25e9eca678cb&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=YM1wut-opUA6pGUT6uZZGg&expected_price_source=share&expected_price_currency=rub&expected_price=15014",
-      "origin_airport": "TAS",
-      "destination_airport": "PVG",
-      "departure_at": "2027-01-14T01:00:00+05:00",
-      "airline": "CA",
-      "destination": "SHA",
-      "origin": "TAS",
-      "price": 15014,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 2050,
-      "duration_to": 770,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "6645",
       "link": "/search/VVO0801HRB1?t=SU17993844001799382900000095VVOHRB_c19e7b02cb39ec3d390e96c455395a20_6586&search_date=26122026&expected_price_uuid=01a2b0da-f1e5-8031-61fa-322a2b1fee1f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ROwb3k4CPFVGeQbITMLFZg&expected_price_source=share&expected_price_currency=rub&expected_price=6586",
@@ -1089,7 +1071,8 @@
     1632598,
     497936,
     6692712,
-    1959229
+    1959229,
+    8244663
   ],
   "queue_total": 13,
   "vk_date": "2026-12-26",
