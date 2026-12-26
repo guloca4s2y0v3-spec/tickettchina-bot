@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NHA-MOW-2026-12-20-9555",
-      "time": 1797676837.8249314
-    },
-    {
       "id": "PQC-ALA-2026-12-23-9363",
       "time": 1797678640.843029
     },
@@ -359,28 +355,13 @@
     {
       "id": "SVX-PQC-2026-12-28-40358",
       "time": 1798279849.7706227
+    },
+    {
+      "id": "PQC-ALA-2026-12-28-4591",
+      "time": 1798281639.400644
     }
   ],
   "queue": [
-    {
-      "flight_number": "5321",
-      "link": "/search/PQC2812ALA1?t=DV17984574001798477800000460PQCALA_76e3e3873a896a14689a2fe6a2e448dc_4591&search_date=26122026&expected_price_uuid=01a2b0e8-afab-8030-6dd3-b7986d58c420&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=L9zK3gm-mvTgI2Ngq2A-gw&expected_price_source=share&expected_price_currency=rub&expected_price=4591",
-      "origin_airport": "PQC",
-      "destination_airport": "ALA",
-      "departure_at": "2026-12-28T11:30:00+07:00",
-      "airline": "DV",
-      "destination": "ALA",
-      "origin": "PQC",
-      "price": 4591,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 460,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "833",
       "link": "/search/NHA2712VVO1?t=SU17983623001798396500000390CXRVVO_5fa9c8ffe097f91bba706c3463fd572c_9378&search_date=26122026&expected_price_uuid=01a2b0f6-378e-8030-6bbd-9ef0e9a37dbb&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=ENCCHSVOUUzRz-lW6M6F2Q&expected_price_source=share&expected_price_currency=rub&expected_price=9378",
@@ -728,7 +709,8 @@
     4738909,
     2996300,
     5147036,
-    6468929
+    6468929,
+    2726987
   ],
   "queue_total": 13
 }
