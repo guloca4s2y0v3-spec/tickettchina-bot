@@ -419,27 +419,13 @@
     {
       "id": "EVN-IST-2027-01-17-5518",
       "time": 1798272077.5074503
+    },
+    {
+      "id": "MRV-IST-2027-01-19-7880",
+      "time": 1798273867.0175872
     }
   ],
   "queue": [
-    {
-      "flight_number": "6011",
-      "link": "/search/MRV1901IST1?t=DP18003888001800455400001110MRVMCXIST_67a65f785056c3c3e3e57086ce206a0c_7897&search_date=26122026&expected_price_uuid=01a2b08a-334e-8030-2019-44b32de2e0f5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EVUxHi7q60h64rOvZgqQmw&expected_price_source=share&expected_price_currency=rub&expected_price=7897",
-      "origin_airport": "MRV",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-19T20:00:00+03:00",
-      "airline": "A4",
-      "destination": "IST",
-      "origin": "MRV",
-      "price": 7897,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 1110,
-      "duration_to": 270,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 14.06528735632184
-    },
     {
       "flight_number": "086",
       "link": "/search/MOW1401IST1?t=2S17998878001799901300000225SVOIST_6812960285695b7ac299789ef45f5806_6332&search_date=26122026&expected_price_uuid=01a2b0ed-f70c-8030-ac6d-059fd6eece88&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OfH2UywnV9SCcAG8ApgyLw&expected_price_source=share&expected_price_currency=rub&expected_price=6332",
@@ -1246,7 +1232,8 @@
     3880493,
     4353992,
     2250967,
-    2867758
+    2867758,
+    3433165
   ],
   "vk_date": "2026-12-26",
   "vk_done": 2,
