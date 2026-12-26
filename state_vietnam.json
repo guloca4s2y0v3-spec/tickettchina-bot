@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "PQC-ALA-2026-12-23-9363",
-      "time": 1797678640.843029
-    },
-    {
       "id": "PQC-MOW-2026-12-25-17075",
       "time": 1797680438.1288106
     },
@@ -359,28 +355,13 @@
     {
       "id": "PQC-ALA-2026-12-28-4591",
       "time": 1798281639.400644
+    },
+    {
+      "id": "NHA-VVO-2026-12-27-8909",
+      "time": 1798283450.9812753
     }
   ],
   "queue": [
-    {
-      "flight_number": "833",
-      "link": "/search/NHA2712VVO1?t=SU17983623001798396500000390CXRVVO_5fa9c8ffe097f91bba706c3463fd572c_9378&search_date=26122026&expected_price_uuid=01a2b0f6-378e-8030-6bbd-9ef0e9a37dbb&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=ENCCHSVOUUzRz-lW6M6F2Q&expected_price_source=share&expected_price_currency=rub&expected_price=9378",
-      "origin_airport": "CXR",
-      "destination_airport": "VVO",
-      "departure_at": "2026-12-27T09:05:00+07:00",
-      "airline": "SU",
-      "destination": "VVO",
-      "origin": "NHA",
-      "price": 9378,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 390,
-      "duration_to": 390,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "3838",
       "link": "/search/PQC3112MOW1?t=N417987262001798752300000675PQCSVO_25775cb86fb42d9d58b8fbb476819d8d_12708&search_date=26122026&expected_price_uuid=01a2b0fa-996d-8031-623e-72a824535b57&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=74FI9t6Jhs7Qi81bXaABFw&expected_price_source=share&expected_price_currency=rub&expected_price=12708",
@@ -710,7 +691,8 @@
     2996300,
     5147036,
     6468929,
-    2726987
+    2726987,
+    3388636
   ],
   "queue_total": 13
 }
