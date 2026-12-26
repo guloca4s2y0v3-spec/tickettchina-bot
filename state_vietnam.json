@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "PQC-MOW-2026-12-25-17075",
-      "time": 1797680438.1288106
-    },
-    {
       "id": "NHA-OVB-2026-12-29-19823",
       "time": 1797682237.3394964
     },
@@ -359,28 +355,13 @@
     {
       "id": "NHA-VVO-2026-12-27-8909",
       "time": 1798283450.9812753
+    },
+    {
+      "id": "PQC-MOW-2026-12-31-11787",
+      "time": 1798285241.0262058
     }
   ],
   "queue": [
-    {
-      "flight_number": "3838",
-      "link": "/search/PQC3112MOW1?t=N417987262001798752300000675PQCSVO_25775cb86fb42d9d58b8fbb476819d8d_12708&search_date=26122026&expected_price_uuid=01a2b0fa-996d-8031-623e-72a824535b57&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=74FI9t6Jhs7Qi81bXaABFw&expected_price_source=share&expected_price_currency=rub&expected_price=12708",
-      "origin_airport": "PQC",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-31T14:10:00+07:00",
-      "airline": "N4",
-      "destination": "MOW",
-      "origin": "PQC",
-      "price": 12708,
-      "gate": "Nebo.Travel",
-      "return_transfers": 0,
-      "duration": 675,
-      "duration_to": 675,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "5208",
       "link": "/search/NHA0101SVX1?t=DV17988054001798918500002005CXRALASVX_6a20acd5450975a169dcdcf26fa953bb_17277&search_date=26122026&expected_price_uuid=01a2b0de-b25e-8040-6e32-b2abb4222f51&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=8bzW1tFWI4l0DFBydczK_g&expected_price_source=share&expected_price_currency=rub&expected_price=17277",
@@ -692,7 +673,8 @@
     5147036,
     6468929,
     2726987,
-    3388636
+    3388636,
+    4304023
   ],
   "queue_total": 13
 }
