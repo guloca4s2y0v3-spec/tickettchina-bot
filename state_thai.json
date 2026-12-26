@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-HKT-2026-12-20-32886",
-      "time": 1797672044.404188
-    },
-    {
       "id": "LED-BKK-2027-01-15-34445",
       "time": 1797673851.6597621
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-HKT-2027-01-12-24682",
       "time": 1798275048.8491888
+    },
+    {
+      "id": "MOW-HKT-2027-01-10-25350",
+      "time": 1798276850.339967
     }
   ],
   "queue": [
-    {
-      "flight_number": "910",
-      "link": "/search/MOW1301HKT1?t=CA17998713001799944200000975SVOPEKHKT_5abf33b96db8a496439dc9abee7da9b8_25774&search_date=26122026&expected_price_uuid=01a2b101-3482-8031-2565-fe78fffc3800&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=RWHKZ60VQEax6_JIDyW1gg&expected_price_source=share&expected_price_currency=rub&expected_price=25774",
-      "origin_airport": "SVO",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-13T20:15:00+03:00",
-      "airline": "CA",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 25774,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 975,
-      "duration_to": 835,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 27.322528735632183
-    },
     {
       "flight_number": "472",
       "link": "/search/SVX2501BKK1?t=C618008385001800945600001665SVXTASBKK_5c647552f86403b1af1df09a0c7c0a2c_27841&search_date=26122026&expected_price_uuid=01a2b0b8-811f-8030-ae4d-2480f5269334&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9RiIWMhlQ-gsMn4tJCzeng&expected_price_source=share&expected_price_currency=rub&expected_price=27841",
