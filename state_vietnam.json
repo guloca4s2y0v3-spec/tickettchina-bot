@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IKT-HAN-2027-01-14-18823",
-      "time": 1797667838.116562
-    },
-    {
       "id": "OVB-HAN-2027-01-12-28518",
       "time": 1797669640.932718
     },
@@ -359,27 +355,13 @@
     {
       "id": "MOW-SGN-2027-01-12-24075",
       "time": 1798270849.5272632
+    },
+    {
+      "id": "IKT-HAN-2027-01-20-19169",
+      "time": 1798272655.9508033
     }
   ],
   "queue": [
-    {
-      "flight_number": "6311",
-      "link": "/search/IKT2001HAN1?t=CA18004089001800501300001600IKTPKXPEKHAN_d77cbb601047a291cc629fab92ffd70a_19168&search_date=24122026&expected_price_uuid=01a2a8e0-3769-8030-6aee-0009058bde37&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=i8JrSfnXm5dG-9He7eWmfA&expected_price_source=share&expected_price_currency=rub&expected_price=19169",
-      "origin_airport": "IKT",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-20T01:35:00+08:00",
-      "airline": "S7",
-      "destination": "HAN",
-      "origin": "IKT",
-      "price": 19169,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1600,
-      "duration_to": 440,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5731",
       "link": "/search/OVB1201SGN1?t=S717997867001799902500001930OVBPVGSGN_6e43af83d99dc94ca4548b58ef139fe3_27542&search_date=25122026&expected_price_uuid=01a2adec-77c5-8030-e609-47cb2c78e5ff&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xHFUfckRVhanlJMaDmLGyw&expected_price_source=share&expected_price_currency=rub&expected_price=27542",
@@ -813,7 +795,8 @@
     6924909,
     2069050,
     7082182,
-    3039583
+    3039583,
+    1840344
   ],
   "queue_total": 13
 }
