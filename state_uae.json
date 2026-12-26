@@ -343,27 +343,13 @@
     {
       "id": "BSZ-SHJ-2027-01-13-7115",
       "time": 1798265242.5088322
+    },
+    {
+      "id": "AER-DXB-2027-01-16-8487",
+      "time": 1798266936.6135852
     }
   ],
   "queue": [
-    {
-      "flight_number": "5087",
-      "link": "/search/AER1601DXB1?t=A418001401001800160200000275AERDWC_12206f3de815ef24fef1e6a5da71b241_8487&search_date=26122026&expected_price_uuid=01a2b0ec-3a81-8030-21ec-28fe53af507e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=XhTRaUQAkoFmh78rBo63iw&expected_price_source=share&expected_price_currency=rub&expected_price=8487",
-      "origin_airport": "AER",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-16T22:55:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "AER",
-      "price": 8487,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 275,
-      "duration_to": 275,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 10.460595998297148
-    },
     {
       "flight_number": "317",
       "link": "/search/TBS2101SHJ1?t=PC18005514001800591300000665TBSSAWSHJ_b98633440db6564ea5ac94e7e967242b_8116&search_date=25122026&expected_price_uuid=01a2af83-398c-8031-2caa-ef0fc11712b7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IVQt6FRtWOyWLph13sG5Cw&expected_price_source=share&expected_price_currency=rub&expected_price=8133",
