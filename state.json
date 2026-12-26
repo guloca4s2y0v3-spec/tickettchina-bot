@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BQS-HRB-2026-12-21-14291",
-      "time": 1797664548.2867668
-    },
-    {
       "id": "VVO-BJS-2027-01-09-6691",
       "time": 1797666344.1324096
     },
@@ -367,28 +363,14 @@
     {
       "id": "TAS-URC-2027-01-09-12699",
       "time": 1798267553.1437101
+    },
+    {
+      "id": "KHV-BJS-2027-01-15-6554",
+      "time": 1798269348.5530813
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6501",
-      "link": "/search/KHV1501BJS1?t=S717999730001799977800000200KHVPKX_b1546951b13cfd553099997625f1e439_6554&search_date=26122026&expected_price_uuid=01a2b0f2-2c33-8031-6a89-c95c302f1ce6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=OKXod97njM-VtQyD27Vo_w&expected_price_source=share&expected_price_currency=rub&expected_price=6554",
-      "origin_airport": "KHV",
-      "destination_airport": "PKX",
-      "departure_at": "2027-01-15T00:30:00+10:00",
-      "airline": "S7",
-      "destination": "BJS",
-      "origin": "KHV",
-      "price": 6554,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 200,
-      "duration_to": 200,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "780",
       "link": "/search/TAS1401SHA1?t=CA17998884001800022200002050TASCKGPVG_52dff2f8739ec3bd78e905f7532a0bcd_15014&search_date=26122026&expected_price_uuid=01a2afed-c1fd-8031-272a-25e9eca678cb&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=YM1wut-opUA6pGUT6uZZGg&expected_price_source=share&expected_price_currency=rub&expected_price=15014",
@@ -1106,9 +1088,10 @@
     8569636,
     1632598,
     497936,
-    6692712
+    6692712,
+    1959229
   ],
   "queue_total": 13,
   "vk_date": "2026-12-26",
-  "vk_done": 1
+  "vk_done": 2
 }
