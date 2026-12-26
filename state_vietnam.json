@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-HAN-2027-01-12-28518",
-      "time": 1797669640.932718
-    },
-    {
-      "id": "OVB-NHA-2027-01-13-31622",
-      "time": 1797671437.2902586
-    },
-    {
       "id": "VVO-NHA-2026-12-25-33094",
       "time": 1797673244.5889812
     },
@@ -363,27 +355,13 @@
     {
       "id": "OVB-SGN-2027-01-12-27542",
       "time": 1798274439.5645354
+    },
+    {
+      "id": "NQZ-PQC-2027-01-08-29575",
+      "time": 1798276239.838
     }
   ],
   "queue": [
-    {
-      "flight_number": "064",
-      "link": "/search/NQZ0801PQC1?t=VJ17994432001799479200000480NQZPQC_e09afb13d91753c4a50e03d8258fc6a4_29575&search_date=26122026&expected_price_uuid=01a2b0d3-d271-8030-63cc-ada74729f2cf&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=UL9zETaA1XnDkI60YIx07Q&expected_price_source=share&expected_price_currency=rub&expected_price=29575",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2027-01-08T21:20:00+06:00",
-      "airline": "VJ",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 29575,
-      "gate": "AviaOperator",
-      "return_transfers": 0,
-      "duration": 480,
-      "duration_to": 480,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.268045977011495
-    },
     {
       "flight_number": "830",
       "link": "/search/OVB1601NHA1?t=SU18001437001800171300000460OVBCXR_8bce2ce1347b679757b82e123c3f4137_30897&search_date=26122026&expected_price_uuid=01a2b0f3-ae25-8030-28c5-036c68e7a227&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iDjNo3g2fNqoPZJBzt0V7w&expected_price_source=share&expected_price_currency=rub&expected_price=30897",
@@ -783,7 +761,8 @@
     7082182,
     3039583,
     1840344,
-    4738909
+    4738909,
+    2996300
   ],
   "queue_total": 13
 }
