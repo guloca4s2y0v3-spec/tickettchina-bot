@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-HKT-2027-01-12-24911",
-      "time": 1797663066.4206674
-    },
-    {
-      "id": "ALA-BKK-2027-01-12-19859",
-      "time": 1797664847.7381988
-    },
-    {
       "id": "MOW-HKT-2027-01-12-27265",
       "time": 1797666657.109546
     },
@@ -367,27 +359,13 @@
     {
       "id": "OVB-BKK-2027-01-21-22940",
       "time": 1798267851.368536
+    },
+    {
+      "id": "TAS-BKK-2027-01-21-19464",
+      "time": 1798269665.2948778
     }
   ],
   "queue": [
-    {
-      "flight_number": "525",
-      "link": "/search/TAS2101BKK1?t=C618005685001800600000000405TASBKK_ad293f40f9c6236e6093b25f89b5d5e3_19464&search_date=26122026&expected_price_uuid=01a2b0d3-410f-8030-e395-22cc5ac0d2d6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UFvcF_icv72ZZGPYnPZcSQ&expected_price_source=share&expected_price_currency=rub&expected_price=19464",
-      "origin_airport": "TAS",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-21T21:55:00+05:00",
-      "airline": "C6",
-      "destination": "BKK",
-      "origin": "TAS",
-      "price": 19464,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 405,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0
-    },
     {
       "flight_number": "7942",
       "link": "/search/MOW1201BKK1?t=GS17997720001799861400001250SVOCKGBKK_6c7541f8ad2321f06c30a62102f10adf_23950&search_date=26122026&expected_price_uuid=01a2b0fc-a3a8-8030-23e4-d7f245eaff76&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=DkZt5d-5i-vSmJyQpJrl5w&expected_price_source=share&expected_price_currency=rub&expected_price=23950",
