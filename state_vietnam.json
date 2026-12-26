@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-NHA-2026-12-25-33094",
-      "time": 1797673244.5889812
-    },
-    {
-      "id": "SVX-PQC-2026-12-21-39470",
-      "time": 1797675039.67356
-    },
-    {
       "id": "NHA-MOW-2026-12-20-9555",
       "time": 1797676837.8249314
     },
@@ -363,27 +355,13 @@
     {
       "id": "OVB-NHA-2027-01-16-30897",
       "time": 1798278036.859616
+    },
+    {
+      "id": "SVX-PQC-2026-12-28-40358",
+      "time": 1798279849.7706227
     }
   ],
   "queue": [
-    {
-      "flight_number": "6856",
-      "link": "/search/SVX2812PQC1?t=VJ17984808001798520100000535SVXPQC_bd4edd6b8f76e8c2d45102c1fabcec5a_34307&search_date=26122026&expected_price_uuid=01a2b0f1-c032-8030-af23-eccad35ddba1&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=2PcK0X49GHSoZgR-iHZqZw&expected_price_source=share&expected_price_currency=rub&expected_price=34307",
-      "origin_airport": "SVX",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-28T18:00:00+05:00",
-      "airline": "VJ",
-      "destination": "PQC",
-      "origin": "SVX",
-      "price": 34307,
-      "gate": "Hit ticket",
-      "return_transfers": 0,
-      "duration": 535,
-      "duration_to": 535,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0
-    },
     {
       "flight_number": "5321",
       "link": "/search/PQC2812ALA1?t=DV17984574001798477800000460PQCALA_76e3e3873a896a14689a2fe6a2e448dc_4591&search_date=26122026&expected_price_uuid=01a2b0e8-afab-8030-6dd3-b7986d58c420&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=L9zK3gm-mvTgI2Ngq2A-gw&expected_price_source=share&expected_price_currency=rub&expected_price=4591",
@@ -749,7 +727,8 @@
     1840344,
     4738909,
     2996300,
-    5147036
+    5147036,
+    6468929
   ],
   "queue_total": 13
 }
