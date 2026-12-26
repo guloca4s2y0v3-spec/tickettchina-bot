@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NHA-OVB-2026-12-29-19823",
-      "time": 1797682237.3394964
-    },
-    {
       "id": "VVO-HAN-2027-01-14-17624",
       "time": 1797747289.4674468
     },
@@ -359,29 +355,13 @@
     {
       "id": "PQC-MOW-2026-12-31-11787",
       "time": 1798285241.0262058
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "5208",
-      "link": "/search/NHA0101SVX1?t=DV17988054001798918500002005CXRALASVX_6a20acd5450975a169dcdcf26fa953bb_17277&search_date=26122026&expected_price_uuid=01a2b0de-b25e-8040-6e32-b2abb4222f51&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=8bzW1tFWI4l0DFBydczK_g&expected_price_source=share&expected_price_currency=rub&expected_price=17277",
-      "origin_airport": "CXR",
-      "destination_airport": "SVX",
-      "departure_at": "2027-01-01T12:10:00+07:00",
-      "airline": "DV",
-      "destination": "SVX",
-      "origin": "NHA",
-      "price": 17277,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 2005,
-      "duration_to": 625,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
+      "id": "NHA-SVX-2027-01-01-17286",
+      "time": 1798287039.7326076
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-26",
   "used_photos": [
     164753,
@@ -674,7 +654,8 @@
     6468929,
     2726987,
     3388636,
-    4304023
+    4304023,
+    3903271
   ],
   "queue_total": 13
 }
