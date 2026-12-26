@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NMA-MOW-2026-12-26-5198",
-      "time": 1797683132.143606
-    },
-    {
       "id": "NMA-SVX-2026-12-20-9163",
       "time": 1797684936.9276419
     },
@@ -355,29 +351,13 @@
     {
       "id": "NMA-MOW-2026-12-31-5138",
       "time": 1798286133.9249115
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "2612",
-      "link": "/search/NMA3112SVX1?t=U617987283001798765500000620NMADMESVX_c537593578100f70b0a9e76425dfd828_9689&search_date=26122026&expected_price_uuid=01a2b0cd-2280-8040-2f9a-27ed1a8a5665&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ucRQt51GmyUTRJw3E7t41Q&expected_price_source=share&expected_price_currency=rub&expected_price=9689",
-      "origin_airport": "NMA",
-      "destination_airport": "SVX",
-      "departure_at": "2026-12-31T14:45:00+05:00",
-      "airline": "U6",
-      "destination": "SVX",
-      "origin": "NMA",
-      "price": 9689,
-      "gate": "Уральские авиалинии",
-      "return_transfers": 0,
-      "duration": 620,
-      "duration_to": 425,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "NMA-SVX-2026-12-31-10078",
+      "time": 1798287935.7371511
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-26",
   "queue_total": 13,
   "used_photos": [
@@ -508,6 +488,7 @@
     177844,
     1556561,
     5192623,
-    4889296
+    4889296,
+    3423339
   ]
 }
