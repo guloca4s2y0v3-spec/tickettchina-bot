@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-LED-2026-12-21-4731",
-      "time": 1797681332.8630397
-    },
-    {
       "id": "NMA-MOW-2026-12-26-5198",
       "time": 1797683132.143606
     },
@@ -355,28 +351,13 @@
     {
       "id": "TAS-LED-2026-12-29-4619",
       "time": 1798284332.3184059
+    },
+    {
+      "id": "NMA-MOW-2026-12-31-5138",
+      "time": 1798286133.9249115
     }
   ],
   "queue": [
-    {
-      "flight_number": "2612",
-      "link": "/search/NMA2812MOW1?t=U617984691001798478400000275NMADME_59071abce12fb27b1e34f72ee91c2936_5136&search_date=26122026&expected_price_uuid=01a2b107-4100-8030-6256-268a07a6ed69&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=j0dGH2HSzWVNsl-JSdSFJw&expected_price_source=share&expected_price_currency=rub&expected_price=5136",
-      "origin_airport": "NMA",
-      "destination_airport": "DME",
-      "departure_at": "2026-12-28T14:45:00+05:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "NMA",
-      "price": 5136,
-      "gate": "Airate",
-      "return_transfers": 0,
-      "duration": 275,
-      "duration_to": 275,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "2612",
       "link": "/search/NMA3112SVX1?t=U617987283001798765500000620NMADMESVX_c537593578100f70b0a9e76425dfd828_9689&search_date=26122026&expected_price_uuid=01a2b0cd-2280-8040-2f9a-27ed1a8a5665&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ucRQt51GmyUTRJw3E7t41Q&expected_price_source=share&expected_price_currency=rub&expected_price=9689",
@@ -526,6 +507,7 @@
     198699,
     177844,
     1556561,
-    5192623
+    5192623,
+    4889296
   ]
 }
