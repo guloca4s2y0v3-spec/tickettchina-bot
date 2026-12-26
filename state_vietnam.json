@@ -359,27 +359,13 @@
     {
       "id": "IKT-HAN-2027-01-20-19169",
       "time": 1798272655.9508033
+    },
+    {
+      "id": "OVB-SGN-2027-01-12-27542",
+      "time": 1798274439.5645354
     }
   ],
   "queue": [
-    {
-      "flight_number": "5731",
-      "link": "/search/OVB1201SGN1?t=S717997867001799902500001930OVBPVGSGN_6e43af83d99dc94ca4548b58ef139fe3_27542&search_date=25122026&expected_price_uuid=01a2adec-77c5-8030-e609-47cb2c78e5ff&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xHFUfckRVhanlJMaDmLGyw&expected_price_source=share&expected_price_currency=rub&expected_price=27542",
-      "origin_airport": "OVB",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-12T20:45:00+07:00",
-      "airline": "S7",
-      "destination": "SGN",
-      "origin": "OVB",
-      "price": 27542,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1930,
-      "duration_to": 615,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "064",
       "link": "/search/NQZ0801PQC1?t=VJ17994432001799479200000480NQZPQC_e09afb13d91753c4a50e03d8258fc6a4_29575&search_date=26122026&expected_price_uuid=01a2b0d3-d271-8030-63cc-ada74729f2cf&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=UL9zETaA1XnDkI60YIx07Q&expected_price_source=share&expected_price_currency=rub&expected_price=29575",
@@ -796,7 +782,8 @@
     2069050,
     7082182,
     3039583,
-    1840344
+    1840344,
+    4738909
   ],
   "queue_total": 13
 }
