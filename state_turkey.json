@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TBS-IST-2027-01-17-6354",
-      "time": 1797674479.4993083
-    },
-    {
       "id": "TAS-IST-2026-12-22-12065",
       "time": 1797676262.5472794
     },
@@ -419,27 +415,13 @@
     {
       "id": "MRV-AYT-2027-01-24-9601",
       "time": 1798277479.2201784
+    },
+    {
+      "id": "AER-IST-2027-01-08-6370",
+      "time": 1798279280.5850163
     }
   ],
   "queue": [
-    {
-      "flight_number": "5069",
-      "link": "/search/AER0801IST1?t=A417994258001799433900000135AERIST_222a5cb938789f725e2cd1276022f05a_6370&search_date=26122026&expected_price_uuid=01a2b0e0-ff7c-8031-6cb9-e2221f244431&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Zbp6beeGIP11mwTO3C8ZEg&expected_price_source=share&expected_price_currency=rub&expected_price=6370",
-      "origin_airport": "AER",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-08T16:30:00+03:00",
-      "airline": "A4",
-      "destination": "IST",
-      "origin": "AER",
-      "price": 6370,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 135,
-      "duration_to": 135,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 14.35135802469136
-    },
     {
       "flight_number": "586",
       "link": "/search/TAS2201IST1?t=VF18005985001800667500001270TASESBSAW_a0d75be9e8dbd79c653d7139a2bb4b58_12604&search_date=26122026&expected_price_uuid=01a2affd-301b-8030-6c72-c3938e0ac94f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D-w6jJQKtux1PhM7KyOEGQ&expected_price_source=share&expected_price_currency=rub&expected_price=12604",
@@ -1195,7 +1177,8 @@
     2867758,
     3433165,
     2416747,
-    4991821
+    4991821,
+    4923065
   ],
   "vk_date": "2026-12-26",
   "vk_done": 3,
