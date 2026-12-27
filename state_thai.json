@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-HKT-2027-01-12-24728",
-      "time": 1797749451.3027954
-    },
-    {
-      "id": "ALA-BKK-2027-01-14-20085",
-      "time": 1797751247.7889721
-    },
-    {
       "id": "MOW-HKT-2027-01-10-27087",
       "time": 1797753046.8967738
     },
@@ -367,27 +359,13 @@
     {
       "id": "MOW-BKK-2027-01-22-22890",
       "time": 1798354250.033673
+    },
+    {
+      "id": "VVO-BKK-2027-01-17-19442",
+      "time": 1798356051.0129032
     }
   ],
   "queue": [
-    {
-      "flight_number": "6245",
-      "link": "/search/VVO1701BKK1?t=9C18002286001800325200001790VVOPVGBKK_1f06a3032fd592801bb4291fdf97812b_19442&search_date=27122026&expected_price_uuid=01a2b5d6-785d-8031-2ebb-f4adb012c068&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4m3LCleaLgvOwNCDeAddjg&expected_price_source=share&expected_price_currency=rub&expected_price=19442",
-      "origin_airport": "VVO",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-17T23:30:00+10:00",
-      "airline": "S7",
-      "destination": "BKK",
-      "origin": "VVO",
-      "price": 19442,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1790,
-      "duration_to": 515,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.5634811165845655
-    },
     {
       "flight_number": "446",
       "link": "/search/OVB2101BKK1?t=C618005568001800600000000720OVBTASBKK_b685392ba9f55535e78fd20ee6b9c730_22949&search_date=27122026&expected_price_uuid=01a2b629-2f33-8030-e634-cec20ac6d91a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UC7emx8p2RlyOcW9eZg5sQ&expected_price_source=share&expected_price_currency=rub&expected_price=22949",
