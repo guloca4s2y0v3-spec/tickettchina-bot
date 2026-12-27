@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AER-IST-2026-12-28-6349",
-      "time": 1797757275.453152
-    },
-    {
       "id": "LED-AYT-2027-01-15-9458",
       "time": 1797759071.5565484
     },
@@ -419,45 +415,13 @@
     {
       "id": "MOW-AYT-2027-01-16-6425",
       "time": 1798360266.4163756
+    },
+    {
+      "id": "AER-AYT-2027-01-25-6646",
+      "time": 1798362084.15505
     }
   ],
   "queue": [
-    {
-      "flight_number": "6109",
-      "link": "/search/MRV2401AYT1?t=A418008022001800865200001050MRVAERAYT_20b6d20b74ae64bbd422803cd94d4eb2_9601&search_date=27122026&expected_price_uuid=01a2b550-c3c0-8031-2bf9-196eb5924ccd&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xIGsehZo-y61n3mpr8owuA&expected_price_source=share&expected_price_currency=rub&expected_price=9597",
-      "origin_airport": "MRV",
-      "destination_airport": "AYT",
-      "departure_at": "2027-01-24T14:50:00+03:00",
-      "airline": "A4",
-      "destination": "AYT",
-      "origin": "MRV",
-      "price": 9597,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 1050,
-      "duration_to": 205,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 11.467394636015324
-    },
-    {
-      "flight_number": "5051",
-      "link": "/search/AER2501AYT1?t=A418008568001800865200000140AERAYT_199b0692f6c3bb387bd59df849f3c88d_6646&search_date=27122026&expected_price_uuid=01a2b5db-7239-8031-213f-ba9bbfc39106&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GjqSPunZ98lvCL7r2AkAow&expected_price_source=share&expected_price_currency=rub&expected_price=6646",
-      "origin_airport": "AER",
-      "destination_airport": "AYT",
-      "departure_at": "2027-01-25T06:00:00+03:00",
-      "airline": "A4",
-      "destination": "AYT",
-      "origin": "AER",
-      "price": 6646,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 140,
-      "duration_to": 140,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 9.944285714285714
-    },
     {
       "flight_number": "584",
       "link": "/search/TAS1401IST1?t=VF17999082001799936400000590TASESBSAW_434cfdd307318a22d66a9b961598b154_12698&search_date=27122026&expected_price_uuid=01a2b5ad-8f23-8030-e976-b3cde1e302c1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dESO-5WaTJFAF83rhPq8fQ&expected_price_source=share&expected_price_currency=rub&expected_price=12698",
@@ -1226,7 +1190,8 @@
     4772435,
     6835474,
     3386527,
-    2519481
+    2519481,
+    7509317
   ],
   "vk_date": "2026-12-27",
   "vk_done": 3,
