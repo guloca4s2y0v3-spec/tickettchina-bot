@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-MOW-2026-12-31-4858",
-      "time": 1797762948.48657
-    },
-    {
-      "id": "SHJ-BAK-2027-01-12-15471",
-      "time": 1797764738.4049442
-    },
-    {
       "id": "AUH-TAS-2026-12-31-15761",
       "time": 1797766553.995452
     },
@@ -339,28 +331,13 @@
     {
       "id": "DXB-KRR-2026-12-31-11710",
       "time": 1798367741.6223
+    },
+    {
+      "id": "DXB-MRV-2026-12-31-13130",
+      "time": 1798369540.673464
     }
   ],
   "queue": [
-    {
-      "flight_number": "1762",
-      "link": "/search/DXB3012MRV1?t=DP17986155001798717800001765DWCMCXMRV_47feebcf2b6f41d62ce283eb2e5e1530_12314&search_date=27122026&expected_price_uuid=01a2b5c5-d89a-8040-6be2-1928d7c4a463&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aOGWgErha5zXPpmczpTtsA&expected_price_source=share&expected_price_currency=rub&expected_price=12314",
-      "origin_airport": "DWC",
-      "destination_airport": "MRV",
-      "departure_at": "2026-12-30T07:25:00+04:00",
-      "airline": "DP",
-      "destination": "MRV",
-      "origin": "DXB",
-      "price": 12314,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1765,
-      "duration_to": 355,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "830",
       "link": "/search/AUH2812TAS1?t=EY17984904001798506600000210AUHTAS_468bfdab7730059b22f6b257c83699a4_12947&search_date=26122026&expected_price_uuid=01a2b2b5-0f1a-8030-ea87-2cb112453d84&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0Naj7sTp8Egm1CXJEH9ioA&expected_price_source=share&expected_price_currency=rub&expected_price=12947",
