@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-SKD-2027-01-16-6128",
-      "time": 1797755130.285102
-    },
-    {
       "id": "LED-SKD-2027-01-16-9204",
       "time": 1797756935.789827
     },
@@ -351,27 +347,13 @@
     {
       "id": "OVB-TAS-2027-01-11-6847",
       "time": 1798358135.3961349
+    },
+    {
+      "id": "NQZ-TAS-2027-01-23-6429",
+      "time": 1798359931.9267166
     }
   ],
   "queue": [
-    {
-      "flight_number": "7927",
-      "link": "/search/NQZ2301TAS1?t=FS18007002001800709200000150NQZTAS_0942381c4acb00be64aa7159170b0c5a_6432&search_date=27122026&expected_price_uuid=01a2b4e8-0674-8040-6786-244070d75189&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vqKtMqpGe6nW6BhMB1aPYg&expected_price_source=share&expected_price_currency=rub&expected_price=6429",
-      "origin_airport": "NQZ",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-23T10:30:00+06:00",
-      "airline": "FS",
-      "destination": "TAS",
-      "origin": "NQZ",
-      "price": 6429,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 150,
-      "duration_to": 150,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.085555555555556
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED1801SKD1?t=DP18002880001800414300001985LEDSVOVKOSKD_0025d2b5b525c24af0883010b817e09e_7878&search_date=27122026&expected_price_uuid=01a2b61a-8feb-8031-6be2-78bd040467ad&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pn9KJrYxnB4Qa-4G86WYmg&expected_price_source=share&expected_price_currency=rub&expected_price=7878",
@@ -657,6 +639,7 @@
     196924,
     196527,
     4911018,
-    4270161
+    4270161,
+    10129036
   ]
 }
