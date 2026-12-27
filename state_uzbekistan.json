@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-SKD-2027-01-16-9204",
-      "time": 1797756935.789827
-    },
-    {
       "id": "LED-UGC-2027-01-15-13447",
       "time": 1797758752.0514796
     },
@@ -355,27 +351,13 @@
     {
       "id": "LED-SKD-2027-01-18-7861",
       "time": 1798361731.7520638
+    },
+    {
+      "id": "SVX-NMA-2027-01-09-12866",
+      "time": 1798363534.1212306
     }
   ],
   "queue": [
-    {
-      "flight_number": "2963",
-      "link": "/search/SVX1901NMA1?t=U618003924001800402900000175SVXNMA_70154c305d40cb8114ca9d8669c21391_12866&search_date=27122026&expected_price_uuid=01a2b544-5f1b-8030-2a59-5f2937fc3d0c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bDq7QUGRST0UnS-U551rhw&expected_price_source=share&expected_price_currency=rub&expected_price=12860",
-      "origin_airport": "SVX",
-      "destination_airport": "NMA",
-      "departure_at": "2027-01-19T21:00:00+05:00",
-      "airline": "U6",
-      "destination": "NMA",
-      "origin": "SVX",
-      "price": 12860,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 175,
-      "duration_to": 175,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 14.440865281644891
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED1801UGC1?t=C618002880001800337200000700LEDSVODMEUGC_03af4ea1aa5340b43c30715389965b13_14128&search_date=27122026&expected_price_uuid=01a2b614-713d-8030-e947-88786dc5d52e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EB5dTBVRF19FZbQp2VsrwQ&expected_price_source=share&expected_price_currency=rub&expected_price=14128",
@@ -627,6 +609,7 @@
     4911018,
     4270161,
     10129036,
-    196904
+    196904,
+    4585040
   ]
 }
