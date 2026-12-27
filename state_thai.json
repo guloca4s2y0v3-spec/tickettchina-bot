@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "HKT-MOW-2026-12-22-16536",
-      "time": 1797763848.8514576
-    },
-    {
       "id": "HKT-LED-2026-12-25-17158",
       "time": 1797765650.2861893
     },
@@ -363,28 +359,13 @@
     {
       "id": "LED-BKK-2027-01-23-34926",
       "time": 1798366850.6241167
+    },
+    {
+      "id": "HKT-MOW-2026-12-30-13458",
+      "time": 1798368651.354583
     }
   ],
   "queue": [
-    {
-      "flight_number": "5204",
-      "link": "/search/HKT3012MOW1?t=DV17986335001798748400002155HKTNQZSVO_9ed435d496f5cddccbcb1b222fcf4213_12612&search_date=27122026&expected_price_uuid=01a2b625-a932-8031-6c05-4edc8b04aea5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D2MhGMiqa5bwWT1tbbxcQw&expected_price_source=share&expected_price_currency=rub&expected_price=12612",
-      "origin_airport": "HKT",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-30T12:25:00+07:00",
-      "airline": "DV",
-      "destination": "MOW",
-      "origin": "HKT",
-      "price": 12612,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 2155,
-      "duration_to": 840,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "526",
       "link": "/search/BKK2912MOW1?t=C617985315001798581900001080BKKTASSVO_82417859dae5de5b9dc0848c6686f255_18851&search_date=27122026&expected_price_uuid=01a2b62a-550a-8030-6483-eb88ad6f9a65&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WqQwCMT57lORr8Rz369gSQ&expected_price_source=share&expected_price_currency=rub&expected_price=18851",
