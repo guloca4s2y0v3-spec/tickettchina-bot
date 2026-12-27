@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NMA-UFA-2026-12-30-10932",
-      "time": 1797769530.8143678
-    },
-    {
       "id": "NQZ-TAS-2027-01-16-4472",
       "time": 1797834784.5014603
     },
@@ -351,29 +347,13 @@
     {
       "id": "NMA-MOW-2026-12-29-5776",
       "time": 1798372537.9717302
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "2964",
-      "link": "/search/NMA3012SVX1?t=U617985936001798604700000185NMASVX_c8f323a0e8708f09e66473ac320e8250_11144&search_date=27122026&expected_price_uuid=01a2b609-d8e3-8030-e1d7-28e594e41a25&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g0RdoYEDM9j0QWmSHT21Zw&expected_price_source=share&expected_price_currency=rub&expected_price=11144",
-      "origin_airport": "NMA",
-      "destination_airport": "SVX",
-      "departure_at": "2026-12-30T01:20:00+05:00",
-      "airline": "U6",
-      "destination": "SVX",
-      "origin": "NMA",
-      "price": 11144,
-      "gate": "Airate",
-      "return_transfers": 0,
-      "duration": 185,
-      "duration_to": 185,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "NMA-SVX-2026-12-30-11144",
+      "time": 1798374333.1361225
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-27",
   "queue_total": 13,
   "used_photos": [
@@ -517,6 +497,7 @@
     2210338,
     6571894,
     112444,
-    1568042
+    1568042,
+    6772849
   ]
 }
