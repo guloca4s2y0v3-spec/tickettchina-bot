@@ -419,45 +419,13 @@
     {
       "id": "MRV-IST-2027-01-19-7819",
       "time": 1798356668.3570752
+    },
+    {
+      "id": "LED-AYT-2027-01-09-8100",
+      "time": 1798358482.8682563
     }
   ],
   "queue": [
-    {
-      "flight_number": "5069",
-      "link": "/search/AER2301IST1?t=A418007110001800718200000120AERIST_defe35b038acb9d40f21f887d58337f3_6370&search_date=27122026&expected_price_uuid=01a2b54b-08b6-8030-2060-dc89d39f5996&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=PiTwpU26MH8weBHk46x94Q&expected_price_source=share&expected_price_currency=rub&expected_price=6367",
-      "origin_airport": "AER",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-23T13:30:00+03:00",
-      "airline": "A4",
-      "destination": "IST",
-      "origin": "AER",
-      "price": 6367,
-      "gate": "Azimuth",
-      "return_transfers": 0,
-      "duration": 120,
-      "duration_to": 120,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 14.363968253968254
-    },
-    {
-      "flight_number": "6824",
-      "link": "/search/LED1801AYT1?t=DP18002880001800360600001210LEDSVOVKOAYT_3c54a10ccd51930f5b8d1103648c6383_8540&search_date=27122026&expected_price_uuid=01a2b612-09e0-8030-60b1-871ec49e38cf&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NvetGs0P1W_mSTRrgIeDEg&expected_price_source=share&expected_price_currency=rub&expected_price=8540",
-      "origin_airport": "LED",
-      "destination_airport": "AYT",
-      "departure_at": "2027-01-18T16:00:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "LED",
-      "price": 8540,
-      "gate": "Туту",
-      "return_transfers": 0,
-      "duration": 1210,
-      "duration_to": 400,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "839",
       "link": "/search/MOW1701AYT1?t=DP18001692001800187800000310VKOAYT_908110db887cd332fa3efd1f0f95aa83_6523&search_date=27122026&expected_price_uuid=01a2b60a-653f-8030-2550-81f9e5e750bf&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=HB8jsrug2Ap1fjvdGFaxkQ&expected_price_source=share&expected_price_currency=rub&expected_price=6523",
@@ -1278,7 +1246,8 @@
     7418702,
     4878134,
     4772435,
-    6835474
+    6835474,
+    3386527
   ],
   "vk_date": "2026-12-27",
   "vk_done": 2,
