@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-AYT-2027-01-15-9458",
-      "time": 1797759071.5565484
-    },
-    {
       "id": "TBS-IST-2027-01-14-6411",
       "time": 1797760876.9575973
     },
@@ -419,27 +415,13 @@
     {
       "id": "AER-AYT-2027-01-25-6646",
       "time": 1798362084.15505
+    },
+    {
+      "id": "TAS-IST-2026-12-30-12216",
+      "time": 1798363868.5551121
     }
   ],
   "queue": [
-    {
-      "flight_number": "584",
-      "link": "/search/TAS1401IST1?t=VF17999082001799936400000590TASESBSAW_434cfdd307318a22d66a9b961598b154_12698&search_date=27122026&expected_price_uuid=01a2b5ad-8f23-8030-e976-b3cde1e302c1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dESO-5WaTJFAF83rhPq8fQ&expected_price_source=share&expected_price_currency=rub&expected_price=12698",
-      "origin_airport": "TAS",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-14T06:30:00+05:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "TAS",
-      "price": 12698,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 590,
-      "duration_to": 370,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22.86912688975709
-    },
     {
       "flight_number": "770",
       "link": "/search/IST3112KRR1?t=DP17987433001798750800000125ISTKRR_b0eeb0cd154bd585c481f54bc6dcb8c4_4746&search_date=27122026&expected_price_uuid=01a2b5d3-ffbd-8030-60a7-1a140dc02a8e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pR5vpa8aVd72fP9DtkdCsw&expected_price_source=share&expected_price_currency=rub&expected_price=4746",
@@ -1191,9 +1173,10 @@
     6835474,
     3386527,
     2519481,
-    7509317
+    7509317,
+    4946404
   ],
   "vk_date": "2026-12-27",
-  "vk_done": 3,
+  "vk_done": 4,
   "queue_total": 15
 }
