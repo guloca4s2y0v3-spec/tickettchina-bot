@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TBS-IST-2027-01-14-6411",
-      "time": 1797760876.9575973
-    },
-    {
       "id": "TAS-IST-2026-12-25-12321",
       "time": 1797762668.4909997
     },
@@ -419,28 +415,13 @@
     {
       "id": "TAS-IST-2026-12-30-12216",
       "time": 1798363868.5551121
+    },
+    {
+      "id": "IST-KRR-2026-12-31-4746",
+      "time": 1798365696.9410315
     }
   ],
   "queue": [
-    {
-      "flight_number": "770",
-      "link": "/search/IST3112KRR1?t=DP17987433001798750800000125ISTKRR_b0eeb0cd154bd585c481f54bc6dcb8c4_4746&search_date=27122026&expected_price_uuid=01a2b5d3-ffbd-8030-60a7-1a140dc02a8e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pR5vpa8aVd72fP9DtkdCsw&expected_price_source=share&expected_price_currency=rub&expected_price=4746",
-      "origin_airport": "IST",
-      "destination_airport": "KRR",
-      "departure_at": "2026-12-31T18:55:00+03:00",
-      "airline": "DP",
-      "destination": "KRR",
-      "origin": "IST",
-      "price": 4746,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 125,
-      "duration_to": 125,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "840",
       "link": "/search/AYT2712MOW1?t=DP17983899001798405320000257AYTVKO_d33166d64fd9b7d09737e804684a57c9_4840&search_date=27122026&expected_price_uuid=01a2b616-7ab8-8030-ee2e-d620ea52175c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=VuIutq8aZ-XmDBbtTobs5A&expected_price_source=share&expected_price_currency=rub&expected_price=4840",
@@ -1174,7 +1155,8 @@
     3386527,
     2519481,
     7509317,
-    4946404
+    4946404,
+    7051047
   ],
   "vk_date": "2026-12-27",
   "vk_done": 4,
