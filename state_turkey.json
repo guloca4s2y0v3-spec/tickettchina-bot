@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-IST-2026-12-21-5735",
-      "time": 1797746675.6823802
-    },
-    {
-      "id": "MOW-AYT-2027-01-07-6588",
-      "time": 1797748263.5876412
-    },
-    {
       "id": "TBS-AYT-2026-12-24-5910",
       "time": 1797750077.2599766
     },
@@ -423,27 +415,13 @@
     {
       "id": "KZN-IST-2027-01-13-5615",
       "time": 1798351375.6504323
+    },
+    {
+      "id": "BAK-IST-2027-01-22-6872",
+      "time": 1798353068.8495407
     }
   ],
   "queue": [
-    {
-      "flight_number": "2366",
-      "link": "/search/BAK2201IST1?t=W618006618001800782100002065GYDBUDIST_d01682d3ec8a26cc91ce78c22f48da0a_6872&search_date=25122026&expected_price_uuid=01a2af10-1506-8031-25ae-697daca94d48&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=HudzF54iV6oxxQgzh7AVdQ&expected_price_source=share&expected_price_currency=rub&expected_price=6872",
-      "origin_airport": "GYD",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-22T23:50:00+04:00",
-      "airline": "W6",
-      "destination": "IST",
-      "origin": "BAK",
-      "price": 6872,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 2065,
-      "duration_to": 390,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.226765188834154
-    },
     {
       "flight_number": "7863",
       "link": "/search/EVN1701IST1?t=W618001674001800378600003580EVNBUDIST_ecf147b719f9e48f3222dd2872a274ad_5732&search_date=26122026&expected_price_uuid=01a2b414-60c6-8030-a694-4e7642e4c19d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CrUAGaPMecCFfi-ygsRxAw&expected_price_source=share&expected_price_currency=rub&expected_price=5732",
@@ -1333,7 +1311,8 @@
     1997162,
     5391085,
     3129330,
-    7418702
+    7418702,
+    4878134
   ],
   "vk_date": "2026-12-27",
   "vk_done": 1,
