@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-SGN-2027-01-14-24679",
-      "time": 1797752438.4161723
-    },
-    {
       "id": "VVO-SGN-2027-01-14-18904",
       "time": 1797754238.9295223
     },
@@ -359,27 +355,13 @@
     {
       "id": "IKT-HAN-2027-01-26-18590",
       "time": 1798355441.2283459
+    },
+    {
+      "id": "OVB-HAN-2027-01-14-26012",
+      "time": 1798357241.2862992
     }
   ],
   "queue": [
-    {
-      "flight_number": "5751",
-      "link": "/search/OVB1401HAN1?t=S717999580001800138000003000OVBTFUHAN_2d9e9e187ea85f9c7f8ed0861478fd40_26012&search_date=26122026&expected_price_uuid=01a2b449-9521-8031-272a-6e3ba582e9f5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sfV-c7BqL5adL7B4jIbtpg&expected_price_source=share&expected_price_currency=rub&expected_price=26012",
-      "origin_airport": "OVB",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-14T20:20:00+07:00",
-      "airline": "S7",
-      "destination": "HAN",
-      "origin": "OVB",
-      "price": 26012,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 3000,
-      "duration_to": 430,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6501",
       "link": "/search/KHV1501SGN1?t=VJ17999730001800155100003215KHVPKXSGN_65845d85865db62a065cc5c60f66f988_18590&search_date=27122026&expected_price_uuid=01a2b573-a882-8031-2b03-386e5f3d40f3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZtFIj5JhWZiwG0IlXHAtAA&expected_price_source=share&expected_price_currency=rub&expected_price=18590",
@@ -843,7 +825,8 @@
     3903271,
     6753797,
     9788001,
-    2836418
+    2836418,
+    3358841
   ],
   "queue_total": 13
 }
