@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-SGN-2027-01-14-18904",
-      "time": 1797754238.9295223
-    },
-    {
       "id": "OVB-HAN-2027-01-13-28575",
       "time": 1797756036.671739
     },
@@ -359,27 +355,13 @@
     {
       "id": "OVB-HAN-2027-01-14-26012",
       "time": 1798357241.2862992
+    },
+    {
+      "id": "KHV-SGN-2027-01-15-18437",
+      "time": 1798359041.297393
     }
   ],
   "queue": [
-    {
-      "flight_number": "6501",
-      "link": "/search/KHV1501SGN1?t=VJ17999730001800155100003215KHVPKXSGN_65845d85865db62a065cc5c60f66f988_18590&search_date=27122026&expected_price_uuid=01a2b573-a882-8031-2b03-386e5f3d40f3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZtFIj5JhWZiwG0IlXHAtAA&expected_price_source=share&expected_price_currency=rub&expected_price=18590",
-      "origin_airport": "KHV",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-15T00:30:00+10:00",
-      "airline": "S7",
-      "destination": "SGN",
-      "origin": "KHV",
-      "price": 18590,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 3215,
-      "duration_to": 505,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "842",
       "link": "/search/MOW1201HAN1?t=EY17997573001799820600000815SVOAUHHAN_d8c736d06afc9176daa52af7ffc8c6b4_27097&search_date=27122026&expected_price_uuid=01a2b5b3-587a-8031-602b-1be46c0d8c21&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UdzE4tT55wxDoYSkyOmOpw&expected_price_source=share&expected_price_currency=rub&expected_price=27097",
@@ -826,7 +808,8 @@
     6753797,
     9788001,
     2836418,
-    3358841
+    3358841,
+    2369594
   ],
   "queue_total": 13
 }
