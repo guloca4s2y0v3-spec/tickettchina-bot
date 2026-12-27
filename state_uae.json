@@ -335,28 +335,13 @@
     {
       "id": "SHJ-TAS-2026-12-31-7029",
       "time": 1798365937.840232
+    },
+    {
+      "id": "DXB-KRR-2026-12-31-11710",
+      "time": 1798367741.6223
     }
   ],
   "queue": [
-    {
-      "flight_number": "794",
-      "link": "/search/DXB3112KRR1?t=DP17987379001798807800001225DWCVKOKRR_cef4e87c0ac274ba6979593cdf2ef73f_11710&search_date=27122026&expected_price_uuid=01a2b5f0-8da0-8031-61e4-0e8cf05bcba4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1V4CY45dZGdkA7OxBrnc0w&expected_price_source=share&expected_price_currency=rub&expected_price=11710",
-      "origin_airport": "DWC",
-      "destination_airport": "KRR",
-      "departure_at": "2026-12-31T17:25:00+04:00",
-      "airline": "DP",
-      "destination": "KRR",
-      "origin": "DXB",
-      "price": 11710,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1225,
-      "duration_to": 625,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "1762",
       "link": "/search/DXB3012MRV1?t=DP17986155001798717800001765DWCMCXMRV_47feebcf2b6f41d62ce283eb2e5e1530_12314&search_date=27122026&expected_price_uuid=01a2b5c5-d89a-8040-6be2-1928d7c4a463&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aOGWgErha5zXPpmczpTtsA&expected_price_source=share&expected_price_currency=rub&expected_price=12314",
