@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-AUH-2026-12-21-7836",
-      "time": 1797753941.2571452
-    },
-    {
-      "id": "MRV-DXB-2026-12-20-11200",
-      "time": 1797755736.1242266
-    },
-    {
       "id": "OVB-AUH-2026-12-21-14766",
       "time": 1797757537.7381172
     },
@@ -339,27 +331,13 @@
     {
       "id": "LED-AUH-2027-01-12-14101",
       "time": 1798358734.7364342
+    },
+    {
+      "id": "BAK-DXB-2027-01-08-14503",
+      "time": 1798360537.6805542
     }
   ],
   "queue": [
-    {
-      "flight_number": "7549",
-      "link": "/search/BAK0801DXB1?t=FS17994219001799495700001230GYDSCODXB_d942f9eb04b0b7dfbd1b9004fd0b627c_14503&search_date=26122026&expected_price_uuid=01a2b3c3-89e8-8030-abe9-5997784d5355&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ovVWBGVkv2rwTrgsc3rniw&expected_price_source=share&expected_price_currency=rub&expected_price=14503",
-      "origin_airport": "GYD",
-      "destination_airport": "DXB",
-      "departure_at": "2027-01-08T15:25:00+04:00",
-      "airline": "FS",
-      "destination": "DXB",
-      "origin": "BAK",
-      "price": 14503,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 1230,
-      "duration_to": 395,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.729805692391901
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB1601DXB1?t=DP18000858001800193500001975OVBSVOVKODWC_96bb9c5cc4840a712e143c183b1c9b4e_15472&search_date=27122026&expected_price_uuid=01a2b605-8065-8031-287a-84ae83658269&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=yhxoia82pG_9WmpADnO0GQ&expected_price_source=share&expected_price_currency=rub&expected_price=15472",
