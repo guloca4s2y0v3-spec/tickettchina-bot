@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BQS-HRB-2026-12-21-14300",
-      "time": 1797756349.049575
-    },
-    {
       "id": "NQZ-URC-2027-01-07-7783",
       "time": 1797758152.051932
     },
@@ -363,28 +359,14 @@
     {
       "id": "NQZ-URC-2027-01-13-7680",
       "time": 1798359347.954051
+    },
+    {
+      "id": "KJA-BJS-2027-01-09-13213",
+      "time": 1798361151.3614118
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6621",
-      "link": "/search/KJA0901BJS1?t=SU17995257001799543100000230KJAPKX_8e17a046eed0c242204fd716fdd80f3a_13213&search_date=27122026&expected_price_uuid=01a2b5f5-f62d-8030-e418-1515bea224df&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=z4z2tIEYm6i2grpkVsljpA&expected_price_source=share&expected_price_currency=rub&expected_price=13213",
-      "origin_airport": "KJA",
-      "destination_airport": "PKX",
-      "departure_at": "2027-01-09T20:15:00+07:00",
-      "airline": "FV",
-      "destination": "BJS",
-      "origin": "KJA",
-      "price": 13213,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 230,
-      "duration_to": 230,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
     {
       "flight_number": "6259",
       "link": "/search/VVO1401SHA1?t=S717998854001799892300000235VVOPVG_12c5085babf197ae9765d410a230e80f_7785&search_date=27122026&expected_price_uuid=01a2b61b-ab72-8030-e753-f75a70a4e44f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=8j_7wJ2fcfchE5TF6vJFRg&expected_price_source=share&expected_price_currency=rub&expected_price=7785",
@@ -1064,7 +1046,8 @@
     5622894,
     2234601,
     2297208,
-    10377274
+    10377274,
+    1571717
   ],
   "queue_total": 13,
   "vk_date": "2026-12-27",
