@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-AUH-2026-12-21-14766",
-      "time": 1797757537.7381172
-    },
-    {
-      "id": "BAK-DXB-2026-12-21-17041",
-      "time": 1797759335.7422185
-    },
-    {
       "id": "EVN-SHJ-2027-01-18-17014",
       "time": 1797761136.1177151
     },
@@ -339,27 +331,13 @@
     {
       "id": "OVB-DXB-2027-01-16-15472",
       "time": 1798362334.6509516
+    },
+    {
+      "id": "SVX-AUH-2027-01-24-16154",
+      "time": 1798364138.7122552
     }
   ],
   "queue": [
-    {
-      "flight_number": "406",
-      "link": "/search/SVX2401AUH1?t=DP18007698001800810300000735SVXVKOAUH_a40b05ab292f93179dfd133939167a93_16154&search_date=26122026&expected_price_uuid=01a2b2fd-ff81-8031-6ec4-3a6767380be7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rJ4bvzmhXcez9Dj8u9fiPQ&expected_price_source=share&expected_price_currency=rub&expected_price=16154",
-      "origin_airport": "SVX",
-      "destination_airport": "AUH",
-      "departure_at": "2027-01-24T05:50:00+05:00",
-      "airline": "DP",
-      "destination": "AUH",
-      "origin": "SVX",
-      "price": 16154,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 735,
-      "duration_to": 560,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "270",
       "link": "/search/SHJ3112TAS1?t=G917987526001798770600000240SHJTAS_94437135cbdce5bb2e074494e1bdd6dd_8957&search_date=27122026&expected_price_uuid=01a2b600-b626-8030-65a2-e5682eea9483&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=8ZmMaGQMb5xKgWq0ScKk4A&expected_price_source=share&expected_price_currency=rub&expected_price=8957",
