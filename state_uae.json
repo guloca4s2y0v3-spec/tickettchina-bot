@@ -335,27 +335,13 @@
     {
       "id": "BAK-DXB-2027-01-08-14503",
       "time": 1798360537.6805542
+    },
+    {
+      "id": "OVB-DXB-2027-01-16-15472",
+      "time": 1798362334.6509516
     }
   ],
   "queue": [
-    {
-      "flight_number": "6526",
-      "link": "/search/OVB1601DXB1?t=DP18000858001800193500001975OVBSVOVKODWC_96bb9c5cc4840a712e143c183b1c9b4e_15472&search_date=27122026&expected_price_uuid=01a2b605-8065-8031-287a-84ae83658269&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=yhxoia82pG_9WmpADnO0GQ&expected_price_source=share&expected_price_currency=rub&expected_price=15472",
-      "origin_airport": "OVB",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-16T07:50:00+07:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "OVB",
-      "price": 15472,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1975,
-      "duration_to": 665,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.302287903667214
-    },
     {
       "flight_number": "406",
       "link": "/search/SVX2401AUH1?t=DP18007698001800810300000735SVXVKOAUH_a40b05ab292f93179dfd133939167a93_16154&search_date=26122026&expected_price_uuid=01a2b2fd-ff81-8031-6ec4-3a6767380be7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rJ4bvzmhXcez9Dj8u9fiPQ&expected_price_source=share&expected_price_currency=rub&expected_price=16154",
