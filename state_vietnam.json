@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-NHA-2026-12-30-43765",
-      "time": 1797759638.9024515
-    },
-    {
       "id": "SVX-HAN-2027-01-01-46535",
       "time": 1797761441.5738928
     },
@@ -359,45 +355,13 @@
     {
       "id": "NQZ-PQC-2027-01-24-31607",
       "time": 1798362641.8859403
+    },
+    {
+      "id": "SVX-PQC-2026-12-28-41435",
+      "time": 1798364440.6964724
     }
   ],
   "queue": [
-    {
-      "flight_number": "830",
-      "link": "/search/OVB2001NHA1?t=SU18004893001800516900000460OVBCXR_46cfeb3e54d19fc36d66f49f93f64b03_35737&search_date=27122026&expected_price_uuid=01a2b5d9-de58-8030-2a43-d87bbc89283e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iDjNo3g2fNqoPZJBzt0V7w&expected_price_source=share&expected_price_currency=rub&expected_price=35737",
-      "origin_airport": "OVB",
-      "destination_airport": "CXR",
-      "departure_at": "2027-01-20T23:55:00+07:00",
-      "airline": "SU",
-      "destination": "NHA",
-      "origin": "OVB",
-      "price": 35737,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 460,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 11.068108921729612
-    },
-    {
-      "flight_number": "6856",
-      "link": "/search/SVX2812PQC1?t=VJ17984808001798520100000535SVXPQC_bd4edd6b8f76e8c2d45102c1fabcec5a_42089&search_date=27122026&expected_price_uuid=01a2b601-9c84-8031-6edc-00248058df1c&static_fare_key=TY%7CP1%7CH0%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=2PcK0X49GHSoZgR-iHZqZw&expected_price_source=share&expected_price_currency=rub&expected_price=42089",
-      "origin_airport": "SVX",
-      "destination_airport": "PQC",
-      "departure_at": "2026-12-28T18:00:00+05:00",
-      "airline": "VJ",
-      "destination": "PQC",
-      "origin": "SVX",
-      "price": 42089,
-      "gate": "Т-Банк",
-      "return_transfers": 0,
-      "duration": 535,
-      "duration_to": 535,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 0
-    },
     {
       "flight_number": "5317",
       "link": "/search/PQC2912ALA1?t=VSV17985438001798563600000450PQCALA_1b884889e2199fbdc061e4a78bd50064_6108&search_date=27122026&expected_price_uuid=01a2b60f-a320-8031-6a16-028884033a07&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=2dUjJ6njSJxeqWI22fvTlg&expected_price_source=share&expected_price_currency=rub&expected_price=6108",
@@ -775,7 +739,8 @@
     3358841,
     2369594,
     6567271,
-    7905425
+    7905425,
+    9800900
   ],
   "queue_total": 13
 }
