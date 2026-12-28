@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NHA-MOW-2026-12-24-11259",
-      "time": 1797849646.4536402
-    },
-    {
       "id": "NHA-OVB-2026-12-29-17468",
       "time": 1797851437.4880452
     },
@@ -355,28 +351,13 @@
     {
       "id": "SVX-NHA-2027-01-22-42369",
       "time": 1798452645.5417295
+    },
+    {
+      "id": "PQC-ALA-2026-12-31-6105",
+      "time": 1798454451.8743582
     }
   ],
   "queue": [
-    {
-      "flight_number": "5321",
-      "link": "/search/PQC3112ALA1?t=VSV17987226001798743000000460PQCALA_e3be7ddf5e4ce72b2ca9f46edb2a924d_6105&search_date=28122026&expected_price_uuid=01a2bb45-4852-8030-e2d2-c38656cbb3cf&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=FflzdfopBqzYED6-MoARhw&expected_price_source=share&expected_price_currency=rub&expected_price=6108",
-      "origin_airport": "PQC",
-      "destination_airport": "ALA",
-      "departure_at": "2026-12-31T13:10:00+07:00",
-      "airline": "DV",
-      "destination": "ALA",
-      "origin": "PQC",
-      "price": 6108,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 460,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "566",
       "link": "/search/PQC3112TAS1?t=HY17987091001798728300000440PQCTAS_0e8047d5deb45e7658a1bf51660ae9ef_9531&search_date=28122026&expected_price_uuid=01a2bb1f-d019-8030-ae5c-2e57e1356e50&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=aVF21cNkQcFFQys2aYfgFA&expected_price_source=share&expected_price_currency=rub&expected_price=9531",
@@ -749,7 +730,8 @@
     4943816,
     8687536,
     1449622,
-    6762306
+    6762306,
+    4895894
   ],
   "queue_total": 13
 }
