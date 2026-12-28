@@ -335,27 +335,13 @@
     {
       "id": "MRV-DXB-2027-01-09-9590",
       "time": 1798439748.3463733
+    },
+    {
+      "id": "TBS-SHJ-2027-01-19-15653",
+      "time": 1798441536.7981122
     }
   ],
   "queue": [
-    {
-      "flight_number": "317",
-      "link": "/search/TBS2101SHJ1?t=PC18005514001800591300000665TBSSAWSHJ_b98633440db6564ea5ac94e7e967242b_8116&search_date=27122026&expected_price_uuid=01a2b956-8428-8030-a8cd-afdaa07e9082&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IVQt6FRtWOyWLph13sG5Cw&expected_price_source=share&expected_price_currency=rub&expected_price=8116",
-      "origin_airport": "TBS",
-      "destination_airport": "SHJ",
-      "departure_at": "2027-01-21T17:10:00+04:00",
-      "airline": "PC",
-      "destination": "SHJ",
-      "origin": "TBS",
-      "price": 8116,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 665,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 1.993015873015873
-    },
     {
       "flight_number": "6826",
       "link": "/search/LED1301DXB1?t=DP17998767001799937300000950LEDSVOVKODWC_2f458a7fc4ecbcee12e5f1ce49bceb5b_10592&search_date=28122026&expected_price_uuid=01a2bb3f-ac45-8031-2619-b27a1352d3b5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jdo0sxsUsW1pVb7Xvy_mnQ&expected_price_source=share&expected_price_currency=rub&expected_price=10598",
