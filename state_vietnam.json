@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-HAN-2027-01-01-46410",
-      "time": 1797847839.4887977
-    },
-    {
       "id": "NHA-MOW-2026-12-24-11259",
       "time": 1797849646.4536402
     },
@@ -355,27 +351,13 @@
     {
       "id": "OVB-NHA-2027-01-20-35666",
       "time": 1798450841.3478212
+    },
+    {
+      "id": "SVX-NHA-2027-01-22-42369",
+      "time": 1798452645.5417295
     }
   ],
   "queue": [
-    {
-      "flight_number": "836",
-      "link": "/search/SVX2201NHA1?t=SU18006603001800700200000545SVXCXR_4a0d609f1a83378901ef4896409c4fd2_42372&search_date=28122026&expected_price_uuid=01a2baf1-7de2-8030-e3a0-3d334ffbc4a6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=o83-9je0fMMU4UsZrVm9LQ&expected_price_source=share&expected_price_currency=rub&expected_price=42372",
-      "origin_airport": "SVX",
-      "destination_airport": "CXR",
-      "departure_at": "2027-01-22T23:25:00+05:00",
-      "airline": "SU",
-      "destination": "NHA",
-      "origin": "SVX",
-      "price": 42372,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 545,
-      "duration_to": 545,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.164772851669403
-    },
     {
       "flight_number": "5321",
       "link": "/search/PQC3112ALA1?t=VSV17987226001798743000000460PQCALA_e3be7ddf5e4ce72b2ca9f46edb2a924d_6105&search_date=28122026&expected_price_uuid=01a2bb45-4852-8030-e2d2-c38656cbb3cf&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=FflzdfopBqzYED6-MoARhw&expected_price_source=share&expected_price_currency=rub&expected_price=6108",
@@ -766,7 +748,8 @@
     2555329,
     4943816,
     8687536,
-    1449622
+    1449622,
+    6762306
   ],
   "queue_total": 13
 }
