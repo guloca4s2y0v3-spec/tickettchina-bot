@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "UFA-DXB-2026-12-22-9058",
-      "time": 1797840348.796904
-    },
-    {
       "id": "SVX-DXB-2026-12-21-9677",
       "time": 1797842144.275396
     },
@@ -339,27 +335,13 @@
     {
       "id": "MOW-DXB-2027-01-11-8321",
       "time": 1798445143.6476176
+    },
+    {
+      "id": "SVX-DXB-2027-01-10-11173",
+      "time": 1798446937.0855796
     }
   ],
   "queue": [
-    {
-      "flight_number": "737",
-      "link": "/search/SVX1001DXB1?t=U617995629001799581200000365SVXDWC_757b72b9a4f22ead23ea7ee6013f6e32_11149&search_date=28122026&expected_price_uuid=01a2bb3c-d63e-8030-aa43-e3fa64e2d6c8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=_wVXfSbeljHX3NSGYs614A&expected_price_source=share&expected_price_currency=rub&expected_price=11155",
-      "origin_airport": "SVX",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-10T06:35:00+05:00",
-      "airline": "U6",
-      "destination": "DXB",
-      "origin": "SVX",
-      "price": 11155,
-      "gate": "Уральские авиалинии",
-      "return_transfers": 0,
-      "duration": 365,
-      "duration_to": 365,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 11.748390804597701
-    },
     {
       "flight_number": "5207",
       "link": "/search/AER1301DXB1?t=DP17998743001799959200001355AERMCXDWC_a5563cee682e34f11037a839fb517f39_13327&search_date=28122026&expected_price_uuid=01a2ba56-430b-8031-6aad-12f35e5a0961&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=A7knjUHaArtgmOOgH8f0vw&expected_price_source=share&expected_price_currency=rub&expected_price=13360",
