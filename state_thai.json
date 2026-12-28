@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "SVX-BKK-2026-12-21-24816",
-      "time": 1797843049.416987
-    },
-    {
       "id": "MOW-HKT-2026-12-21-28154",
       "time": 1797844847.6004088
     },
@@ -363,27 +359,13 @@
     {
       "id": "ALA-BKK-2027-01-19-19541",
       "time": 1798446071.9433472
+    },
+    {
+      "id": "OVB-HKT-2027-01-12-24625",
+      "time": 1798447851.4733865
     }
   ],
   "queue": [
-    {
-      "flight_number": "4049",
-      "link": "/search/OVB1201HKT1?t=ZF17997129001799742300000490OVBHKT_40690fb96fee4a14c34dad5bff010c07_24570&search_date=28122026&expected_price_uuid=01a2bb4d-792e-8030-6cb5-f1b03c14aa11&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH0%7CR0%7CTBC1&itinerary_key=OIdbmj9xO0S_tb8xgJ8p_A&expected_price_source=share&expected_price_currency=rub&expected_price=24583",
-      "origin_airport": "OVB",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-12T00:15:00+07:00",
-      "airline": "ZF",
-      "destination": "HKT",
-      "origin": "OVB",
-      "price": 24583,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 490,
-      "duration_to": 490,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 19.700024630541872
-    },
     {
       "flight_number": "8004",
       "link": "/search/MOW2601HKT1?t=CZ18010053001801100700001350SVOWUHHKT_082eca0ad68e705256a5ee9a87705ffa_25367&search_date=28122026&expected_price_uuid=01a2bb4d-1c1f-8030-626e-13e74c00c961&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=UhwkaDncp-h_X52glR0Qqg&expected_price_source=share&expected_price_currency=rub&expected_price=25381",
