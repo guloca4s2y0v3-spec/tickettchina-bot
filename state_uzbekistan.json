@@ -351,27 +351,13 @@
     {
       "id": "ALA-TAS-2027-01-23-5565",
       "time": 1798446334.3024945
+    },
+    {
+      "id": "KZN-TAS-2027-01-26-8970",
+      "time": 1798448133.4257967
     }
   ],
   "queue": [
-    {
-      "flight_number": "5844",
-      "link": "/search/KZN2601TAS1?t=DP18010029001801101000001515KZNSVOVKOTAS_d8cb46316be8521b4b8a10b7f2ff2364_8950&search_date=28122026&expected_price_uuid=01a2bb3b-efcd-8030-651d-4eef61a2e251&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=8HIPekw4g9TDGwwSE4WfLQ&expected_price_source=share&expected_price_currency=rub&expected_price=8955",
-      "origin_airport": "KZN",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-26T22:35:00+03:00",
-      "airline": "DP",
-      "destination": "TAS",
-      "origin": "KZN",
-      "price": 8955,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1515,
-      "duration_to": 360,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 18.355172413793106
-    },
     {
       "flight_number": "406",
       "link": "/search/SVX2101FEG1?t=DP18005106001800637200002110SVXVKOFEG_b7cb5b6579af98e0be2f478d99deb5b9_12122&search_date=26122026&expected_price_uuid=01a2b361-2abc-8030-69fc-736e9b451177&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1a6E99nMi5wpi6eM1WLpzQ&expected_price_source=share&expected_price_currency=rub&expected_price=12122",
@@ -652,6 +638,7 @@
     196879,
     198619,
     196872,
-    4584949
+    4584949,
+    198841
   ]
 }
