@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HAN-2027-01-11-27143",
-      "time": 1797838838.2861993
-    },
-    {
       "id": "KHV-HAN-2027-01-12-18560",
       "time": 1797840656.5618196
     },
@@ -355,27 +351,13 @@
     {
       "id": "KHV-HAN-2027-01-26-18196",
       "time": 1798441838.2577708
+    },
+    {
+      "id": "ALA-PQC-2027-01-26-24207",
+      "time": 1798443652.3072588
     }
   ],
   "queue": [
-    {
-      "flight_number": "865",
-      "link": "/search/ALA2601PQC1?t=XJ18009228001800965100000585ALADMKPQC_6bfc0b7233c73e42e6d3ff5d17c92a15_24118&search_date=27122026&expected_price_uuid=01a2b79e-9908-8031-27d2-cb1d7a50ffeb&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ERlWg2WewHgxRLHvUwYaAw&expected_price_source=share&expected_price_currency=rub&expected_price=24207",
-      "origin_airport": "ALA",
-      "destination_airport": "PQC",
-      "departure_at": "2027-01-26T00:20:00+06:00",
-      "airline": "XJ",
-      "destination": "PQC",
-      "origin": "ALA",
-      "price": 24207,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 585,
-      "duration_to": 485,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.94256157635468
-    },
     {
       "flight_number": "6241",
       "link": "/search/VVO2601SGN1?t=VJ18009453001801019100001410VVOPKXSGN_5c4d3e5daf4f37de05e57f3680a77be0_18216&search_date=28122026&expected_price_uuid=01a2bb45-52bc-8030-2957-e9431d42fba1&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iKBzMU8FYAcGlAwJwi9lww&expected_price_source=share&expected_price_currency=rub&expected_price=18226",
@@ -851,7 +833,8 @@
     6952041,
     4029232,
     6566745,
-    5189878
+    5189878,
+    7083111
   ],
   "queue_total": 13
 }
