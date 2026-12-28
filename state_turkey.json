@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AER-IST-2026-12-29-6370",
-      "time": 1797847280.2959325
-    },
-    {
       "id": "TAS-IST-2026-12-22-10820",
       "time": 1797849064.6633077
     },
@@ -411,27 +407,13 @@
     {
       "id": "MRV-IST-2027-01-26-7921",
       "time": 1798450273.391306
+    },
+    {
+      "id": "MOW-AYT-2027-01-13-5012",
+      "time": 1798452082.2253218
     }
   ],
   "queue": [
-    {
-      "flight_number": "839",
-      "link": "/search/MOW2001AYT1?t=DP18004491001800467700000310VKOAYT_5c316f7cbd5df895a9ef4881e3aa3164_6425&search_date=28122026&expected_price_uuid=01a2bb39-4c1a-8031-2153-c20def473436&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2XJoIbgzokLe6USGXaQ0pQ&expected_price_source=share&expected_price_currency=rub&expected_price=6427",
-      "origin_airport": "VKO",
-      "destination_airport": "AYT",
-      "departure_at": "2027-01-20T12:45:00+03:00",
-      "airline": "DP",
-      "destination": "AYT",
-      "origin": "MOW",
-      "price": 6427,
-      "gate": "Туту",
-      "return_transfers": 0,
-      "duration": 310,
-      "duration_to": 310,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 8.097471264367817
-    },
     {
       "flight_number": "301",
       "link": "/search/TAS3012IST1?t=C617986281001798641000000335TASIST_eef8360b88ac3ab9d7d1d79b0a148d22_13243&search_date=28122026&expected_price_uuid=01a2bb34-02fc-8030-aad7-97c32c2378fa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6QVB1bKhA6L8G8kbQeOKlQ&expected_price_source=share&expected_price_currency=rub&expected_price=13247",
@@ -1215,7 +1197,8 @@
     5304831,
     4923056,
     6835467,
-    6985029
+    6985029,
+    6206905
   ],
   "vk_date": "2026-12-28",
   "vk_done": 3,
