@@ -363,27 +363,13 @@
     {
       "id": "SVX-BKK-2027-01-25-28825",
       "time": 1798451451.9402077
+    },
+    {
+      "id": "LED-HKT-2027-01-21-32359",
+      "time": 1798453251.9285371
     }
   ],
   "queue": [
-    {
-      "flight_number": "6410",
-      "link": "/search/LED2501HKT1?t=S718008802001800999600001750LEDIKTHKT_5d913e708fc7eb5a9e22f74d5ff1f2a1_32195&search_date=28122026&expected_price_uuid=01a2bb33-c2d5-8030-a9ba-ce58b44ff190&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=hnoaNlQgj3P82XPK83Vv2w&expected_price_source=share&expected_price_currency=rub&expected_price=32213",
-      "origin_airport": "LED",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-25T12:30:00+03:00",
-      "airline": "S7",
-      "destination": "HKT",
-      "origin": "LED",
-      "price": 32213,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 1750,
-      "duration_to": 790,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 20.905011041277394
-    },
     {
       "flight_number": "5238",
       "link": "/search/HKT3112MOW1?t=DV17987277001798844400002185HKTNQZZIA_b812dd340d676640704aa9341a2d8f7c_15349&search_date=28122026&expected_price_uuid=01a2bb4e-ef13-8030-6dfa-acd307f39e00&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hPCNzP5mHuRYrWNubU-18A&expected_price_source=share&expected_price_currency=rub&expected_price=15357",
