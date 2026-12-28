@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NMA-SVX-2026-12-22-10100",
-      "time": 1797852333.5099916
-    },
-    {
       "id": "MOW-SKD-2027-01-18-5105",
       "time": 1797920899.9692683
     },
@@ -351,28 +347,13 @@
     {
       "id": "TAS-MOW-2026-12-29-3130",
       "time": 1798455335.719601
+    },
+    {
+      "id": "NMA-MOW-2026-12-31-5121",
+      "time": 1798457135.7221184
     }
   ],
   "queue": [
-    {
-      "flight_number": "2612",
-      "link": "/search/NMA3112MOW1?t=U617987283001798737600000275NMADME_c0b5dfc04cb23f896924b7981335d00e_5137&search_date=28122026&expected_price_uuid=01a2bb52-0fc8-8030-e660-437f0a3de454&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=j0dGH2HSzWVNsl-JSdSFJw&expected_price_source=share&expected_price_currency=rub&expected_price=5140",
-      "origin_airport": "NMA",
-      "destination_airport": "DME",
-      "departure_at": "2026-12-31T14:45:00+05:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "NMA",
-      "price": 5140,
-      "gate": "Уральские авиалинии",
-      "return_transfers": 0,
-      "duration": 275,
-      "duration_to": 275,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "421",
       "link": "/search/TAS2912LED1?t=C617985720001798583700000315TASLED_816c554f014b127def0b062244165e15_5605&search_date=28122026&expected_price_uuid=01a2bb50-4730-8030-248a-0e4a60db12a1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fbVvmu9cllyj65wKiJNRLA&expected_price_source=share&expected_price_currency=rub&expected_price=5608",
@@ -565,6 +546,7 @@
     196928,
     4579371,
     6571902,
-    4336564
+    4336564,
+    1561808
   ]
 }
