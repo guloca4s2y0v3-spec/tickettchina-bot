@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-MOW-2026-12-24-3241",
-      "time": 1797848735.4588704
-    },
-    {
-      "id": "TAS-LED-2026-12-25-4694",
-      "time": 1797850533.480492
-    },
-    {
       "id": "NMA-SVX-2026-12-22-10100",
       "time": 1797852333.5099916
     },
@@ -355,28 +347,13 @@
     {
       "id": "SKD-MOW-2026-12-29-2760",
       "time": 1798453531.6788063
+    },
+    {
+      "id": "TAS-MOW-2026-12-29-3130",
+      "time": 1798455335.719601
     }
   ],
   "queue": [
-    {
-      "flight_number": "2462",
-      "link": "/search/TAS2912MOW1?t=U617985075001798515600000255TASZIA_f441a903442d495b3543b7aaf70cf9d3_4447&search_date=28122026&expected_price_uuid=01a2bb55-b465-8030-e0dc-ba863176fdfe&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5HRs2Dwcy9-5TcW5B_bk3g&expected_price_source=share&expected_price_currency=rub&expected_price=4449",
-      "origin_airport": "TAS",
-      "destination_airport": "ZIA",
-      "departure_at": "2026-12-29T01:25:00+05:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "TAS",
-      "price": 4449,
-      "gate": "Уральские авиалинии",
-      "return_transfers": 0,
-      "duration": 255,
-      "duration_to": 255,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "2612",
       "link": "/search/NMA3112MOW1?t=U617987283001798737600000275NMADME_c0b5dfc04cb23f896924b7981335d00e_5137&search_date=28122026&expected_price_uuid=01a2bb52-0fc8-8030-e660-437f0a3de454&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=j0dGH2HSzWVNsl-JSdSFJw&expected_price_source=share&expected_price_currency=rub&expected_price=5140",
@@ -587,6 +564,7 @@
     198841,
     196928,
     4579371,
-    6571902
+    6571902,
+    4336564
   ]
 }
