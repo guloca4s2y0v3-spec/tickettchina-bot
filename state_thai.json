@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HKT-2026-12-21-28154",
-      "time": 1797844847.6004088
-    },
-    {
       "id": "NQZ-HKT-2026-12-22-30383",
       "time": 1797846648.9220936
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-HKT-2027-01-12-24625",
       "time": 1798447851.4733865
+    },
+    {
+      "id": "MOW-HKT-2027-01-26-24058",
+      "time": 1798449650.6592052
     }
   ],
   "queue": [
-    {
-      "flight_number": "8004",
-      "link": "/search/MOW2601HKT1?t=CZ18010053001801100700001350SVOWUHHKT_082eca0ad68e705256a5ee9a87705ffa_25367&search_date=28122026&expected_price_uuid=01a2bb4d-1c1f-8030-626e-13e74c00c961&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=UhwkaDncp-h_X52glR0Qqg&expected_price_source=share&expected_price_currency=rub&expected_price=25381",
-      "origin_airport": "SVO",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-26T23:15:00+03:00",
-      "airline": "CZ",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 25381,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 1350,
-      "duration_to": 785,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 26.622528735632184
-    },
     {
       "flight_number": "472",
       "link": "/search/SVX2501BKK1?t=C618008385001800945600001665SVXTASBKK_5c647552f86403b1af1df09a0c7c0a2c_28674&search_date=28122026&expected_price_uuid=01a2baf3-a01f-8030-26e7-e1dc2db3a530&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9RiIWMhlQ-gsMn4tJCzeng&expected_price_source=share&expected_price_currency=rub&expected_price=28674",
