@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "KRR-IST-2027-01-12-5235",
-      "time": 1797833019.5801895
-    },
-    {
-      "id": "MOW-IST-2027-01-19-6432",
-      "time": 1797834665.9387908
-    },
-    {
       "id": "KZN-IST-2027-01-13-6526",
       "time": 1797836503.13279
     },
@@ -415,27 +407,13 @@
     {
       "id": "KRR-IST-2027-01-24-5186",
       "time": 1798437752.394373
+    },
+    {
+      "id": "BAK-IST-2027-01-23-7031",
+      "time": 1798439468.3023157
     }
   ],
   "queue": [
-    {
-      "flight_number": "182",
-      "link": "/search/BAK2301IST1?t=VF18007074001800715500000195GYDSAW_c7a4b955797fb96eaedf308981ba6515_7031&search_date=26122026&expected_price_uuid=01a2b433-adfa-8031-2f10-1afbe1960610&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gpkhV2v3j1UnTtUEt74J0Q&expected_price_source=share&expected_price_currency=rub&expected_price=7031",
-      "origin_airport": "GYD",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-23T12:30:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "BAK",
-      "price": 7031,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 195,
-      "duration_to": 195,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.237110016420361
-    },
     {
       "flight_number": "973",
       "link": "/search/KZN1301IST1?t=DP17998350001799853300000305KZNIST_986673571242bc896828587bdb637491_5717&search_date=28122026&expected_price_uuid=01a2bb3a-2c62-8031-656c-92fb2a55b920&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=LBfPZHIY_SzzKtAdbayuVg&expected_price_source=share&expected_price_currency=rub&expected_price=5719",
@@ -1338,7 +1316,8 @@
     1997161,
     4127879,
     196522,
-    4889509
+    4889509,
+    3091082
   ],
   "vk_date": "2026-12-28",
   "vk_done": 1,
