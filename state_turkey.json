@@ -411,29 +411,13 @@
     {
       "id": "AYT-LED-2026-12-31-8185",
       "time": 1798461073.1497655
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "302",
-      "link": "/search/IST1701TAS1?t=C618002016001800225600000280ISTTAS_b5c897ab01a27cc3cbd088342e8bdbcb_13424&search_date=28122026&expected_price_uuid=01a2ba9d-01b5-8030-a53c-c10eff1455c8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OTYjBFG4E3y3vfqb10iRtg&expected_price_source=share&expected_price_currency=rub&expected_price=13436",
-      "origin_airport": "IST",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-17T16:00:00+03:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "IST",
-      "price": 13436,
-      "gate": "Centrum Air",
-      "return_transfers": 0,
-      "duration": 280,
-      "duration_to": 280,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "IST-TAS-2027-01-20-13337",
+      "time": 1798462882.852306
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-28",
   "used_photos": [
     3855080,
@@ -1109,7 +1093,8 @@
     4341572,
     2586051,
     4626961,
-    3438537
+    3438537,
+    3129330
   ],
   "vk_date": "2026-12-28",
   "vk_done": 5,
