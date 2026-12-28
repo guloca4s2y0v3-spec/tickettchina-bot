@@ -355,29 +355,13 @@
     {
       "id": "TAS-LED-2026-12-29-4700",
       "time": 1798458935.3023863
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "2612",
-      "link": "/search/NMA3112SVX1?t=U617987283001798813800001425NMADMESVX_fe80c403847ee191c51ab6ab40724435_9715&search_date=28122026&expected_price_uuid=01a2bb53-538f-8030-262a-d3e06e0b3ca4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YcjBXXlmlHRr1CEbS5088g&expected_price_source=share&expected_price_currency=rub&expected_price=9720",
-      "origin_airport": "NMA",
-      "destination_airport": "SVX",
-      "departure_at": "2026-12-31T14:45:00+05:00",
-      "airline": "U6",
-      "destination": "SVX",
-      "origin": "NMA",
-      "price": 9720,
-      "gate": "Уральские авиалинии",
-      "return_transfers": 0,
-      "duration": 1425,
-      "duration_to": 425,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "NMA-SVX-2026-12-31-9715",
+      "time": 1798460736.148893
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-28",
   "queue_total": 13,
   "used_photos": [
@@ -533,6 +517,7 @@
     6571902,
     4336564,
     1561808,
-    3794908
+    3794908,
+    6952041
   ]
 }
