@@ -339,29 +339,13 @@
     {
       "id": "DXB-MRV-2026-12-31-12038",
       "time": 1798544145.7252135
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "830",
-      "link": "/search/AUH3112TAS1?t=EY17987496001798765800000210AUHTAS_7fbe146279e399fc7328fe1c205c600f_12814&search_date=28122026&expected_price_uuid=01a2bc6d-6f6b-8030-6875-c96b92188292&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0Naj7sTp8Egm1CXJEH9ioA&expected_price_source=share&expected_price_currency=rub&expected_price=12705",
-      "origin_airport": "AUH",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-31T20:40:00+04:00",
-      "airline": "EY",
-      "destination": "TAS",
-      "origin": "AUH",
-      "price": 12705,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 210,
-      "duration_to": 210,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "AUH-TAS-2026-12-31-12705",
+      "time": 1798545942.6992576
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-29",
   "queue_total": 13
 }
