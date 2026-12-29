@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "PQC-MOW-2026-12-25-15176",
-      "time": 1797939636.853049
-    },
-    {
       "id": "NHA-OVB-2026-12-29-14475",
       "time": 1797941442.4629784
     },
@@ -359,28 +355,13 @@
     {
       "id": "PQC-MOW-2026-12-31-12754",
       "time": 1798542642.775577
+    },
+    {
+      "id": "NHA-MOW-2027-01-01-13801",
+      "time": 1798544443.4112182
     }
   ],
   "queue": [
-    {
-      "flight_number": "5208",
-      "link": "/search/NHA0101MOW1?t=VJ17987805001798807200000685CXRSVO_df98bb19583346fd737680c609ec17e3_13894&search_date=29122026&expected_price_uuid=01a2c06e-747e-8030-6685-38c2d05fe78e&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=LNpHlR2-eIexOv0j_wleqw&expected_price_source=share&expected_price_currency=rub&expected_price=13895",
-      "origin_airport": "CXR",
-      "destination_airport": "SVO",
-      "departure_at": "2027-01-01T05:15:00+07:00",
-      "airline": "VJ",
-      "destination": "MOW",
-      "origin": "NHA",
-      "price": 13895,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 685,
-      "duration_to": 685,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "67",
       "link": "/search/NHA0201OVB1?t=VJ17988894001798937700000805CXRNQZOVB_fd6cfd1077c79fdfe4097880a76a6a5b_19801&search_date=29122026&expected_price_uuid=01a2c041-22da-8031-6c69-bf868fb1046d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zDTCK4c66V-8yfp-H3Hdbg&expected_price_source=share&expected_price_currency=rub&expected_price=19801",
@@ -730,7 +711,8 @@
     2672413,
     4417,
     4895880,
-    863531
+    863531,
+    5148456
   ],
   "queue_total": 13
 }
