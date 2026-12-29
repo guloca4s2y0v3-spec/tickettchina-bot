@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-HKT-2027-01-12-24346",
-      "time": 1797922250.2266932
-    },
-    {
       "id": "ALA-BKK-2027-01-21-19911",
       "time": 1797924065.6869678
     },
@@ -363,27 +359,13 @@
     {
       "id": "ALA-KBV-2027-01-26-19443",
       "time": 1798525460.8129482
+    },
+    {
+      "id": "MOW-BKK-2027-01-13-22601",
+      "time": 1798527055.518303
     }
   ],
   "queue": [
-    {
-      "flight_number": "8372",
-      "link": "/search/MOW1301BKK1?t=CZ17998740001799950500001035SVOSZXBKK_d89aac7c9a73075f32f088c6060ee95c_22594&search_date=29122026&expected_price_uuid=01a2c074-bf48-8030-66a8-7f18de1dde50&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH1%7CR1%7CTBC1&itinerary_key=Kzscr1uaopEAPEkuLv3EHA&expected_price_source=share&expected_price_currency=rub&expected_price=22595",
-      "origin_airport": "SVO",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-13T21:00:00+03:00",
-      "airline": "CZ",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 22595,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 1035,
-      "duration_to": 800,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.605747126436782
-    },
     {
       "flight_number": "525",
       "link": "/search/TAS2501BKK1?t=C618009141001800945600000405TASBKK_7fb0b0a1c40b097400daf6ba5ff6f496_19585&search_date=29122026&expected_price_uuid=01a2c06d-d26a-8030-eccd-131bbbc695bf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UFvcF_icv72ZZGPYnPZcSQ&expected_price_source=share&expected_price_currency=rub&expected_price=19586",
