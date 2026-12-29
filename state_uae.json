@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-MOW-2026-12-31-4753",
-      "time": 1797935737.6238978
-    },
-    {
-      "id": "SHJ-TAS-2026-12-31-8888",
-      "time": 1797937537.1569214
-    },
-    {
       "id": "DXB-MRV-2026-12-30-10484",
       "time": 1797939345.300721
     },
@@ -343,28 +335,13 @@
     {
       "id": "AUH-MOW-2026-12-31-4610",
       "time": 1798540535.617728
+    },
+    {
+      "id": "DXB-KRR-2026-12-31-11134",
+      "time": 1798542340.7335637
     }
   ],
   "queue": [
-    {
-      "flight_number": "794",
-      "link": "/search/DXB3112KRR1?t=DP17987379001798807800001225DWCVKOKRR_cef4e87c0ac274ba6979593cdf2ef73f_11743&search_date=29122026&expected_price_uuid=01a2c01d-6aed-8030-a6f0-5f52f5a38d39&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1V4CY45dZGdkA7OxBrnc0w&expected_price_source=share&expected_price_currency=rub&expected_price=11743",
-      "origin_airport": "DWC",
-      "destination_airport": "KRR",
-      "departure_at": "2026-12-31T17:25:00+04:00",
-      "airline": "DP",
-      "destination": "KRR",
-      "origin": "DXB",
-      "price": 11743,
-      "gate": "Т-Банк",
-      "return_transfers": 0,
-      "duration": 1225,
-      "duration_to": 625,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "1762",
       "link": "/search/DXB3012MRV1?t=DP17986155001798717800001765DWCMCXMRV_47feebcf2b6f41d62ce283eb2e5e1530_12264&search_date=29122026&expected_price_uuid=01a2c03d-5914-8031-23f6-2567f1e92ae8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aOGWgErha5zXPpmczpTtsA&expected_price_source=share&expected_price_currency=rub&expected_price=12264",
