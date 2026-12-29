@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BAK-DXB-2027-01-06-17804",
-      "time": 1797933941.7752817
-    },
-    {
       "id": "DXB-MOW-2026-12-31-4753",
       "time": 1797935737.6238978
     },
@@ -343,28 +339,13 @@
     {
       "id": "BAK-DXB-2027-01-22-17215",
       "time": 1798538738.6661696
+    },
+    {
+      "id": "AUH-MOW-2026-12-31-4610",
+      "time": 1798540535.617728
     }
   ],
   "queue": [
-    {
-      "flight_number": "531",
-      "link": "/search/AUH3112MOW1?t=SU17987385001798759500000410AUHSVO_c044e45428b3235eab385883ee3e4cf2_4610&search_date=29122026&expected_price_uuid=01a2c04b-a019-8030-a37d-9062a3a382d4&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=AW6UX48vWydYFxFsGdFTKg&expected_price_source=share&expected_price_currency=rub&expected_price=4610",
-      "origin_airport": "AUH",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-31T17:35:00+04:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "AUH",
-      "price": 4610,
-      "gate": "Nebo.Travel",
-      "return_transfers": 0,
-      "duration": 410,
-      "duration_to": 410,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "794",
       "link": "/search/DXB3112KRR1?t=DP17987379001798807800001225DWCVKOKRR_cef4e87c0ac274ba6979593cdf2ef73f_11743&search_date=29122026&expected_price_uuid=01a2c01d-6aed-8030-a6f0-5f52f5a38d39&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1V4CY45dZGdkA7OxBrnc0w&expected_price_source=share&expected_price_currency=rub&expected_price=11743",
