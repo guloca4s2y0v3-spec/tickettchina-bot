@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AER-IST-2026-12-22-6364",
-      "time": 1797930075.8540027
-    },
-    {
       "id": "LED-IST-2027-01-12-8957",
       "time": 1797931866.4415534
     },
@@ -411,27 +407,13 @@
     {
       "id": "MRV-IST-2027-01-20-7925",
       "time": 1798533070.0080922
+    },
+    {
+      "id": "AER-AYT-2027-01-25-5736",
+      "time": 1798534882.0024054
     }
   ],
   "queue": [
-    {
-      "flight_number": "5051",
-      "link": "/search/AER2501AYT1?t=A418008568001800865200000140AERAYT_199b0692f6c3bb387bd59df849f3c88d_5736&search_date=29122026&expected_price_uuid=01a2c034-5f8a-8031-26fa-75344d6f4002&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=GjqSPunZ98lvCL7r2AkAow&expected_price_source=share&expected_price_currency=rub&expected_price=5733",
-      "origin_airport": "AER",
-      "destination_airport": "AYT",
-      "departure_at": "2027-01-25T06:00:00+03:00",
-      "airline": "A4",
-      "destination": "AYT",
-      "origin": "AER",
-      "price": 5733,
-      "gate": "Азимут",
-      "return_transfers": 0,
-      "duration": 140,
-      "duration_to": 140,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 9.429603174603173
-    },
     {
       "flight_number": "118",
       "link": "/search/LED2201IST1?t=2S18006288001800642900000235LEDIST_afdddbc50e5ac1a87f500ac6395fa03c_7880&search_date=29122026&expected_price_uuid=01a2c03c-5431-8031-6494-9c3ede2bd5e1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jCpl3tL4zjOfnXFjwARWEw&expected_price_source=share&expected_price_currency=rub&expected_price=7877",
@@ -1264,9 +1246,10 @@
     377356,
     2722997,
     2519483,
-    5907798
+    5907798,
+    7395376
   ],
   "vk_date": "2026-12-29",
-  "vk_done": 2,
+  "vk_done": 3,
   "queue_total": 15
 }
