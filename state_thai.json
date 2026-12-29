@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-BKK-2027-01-10-20800",
-      "time": 1797927648.6250973
-    },
-    {
       "id": "MOW-BKK-2027-01-19-25416",
       "time": 1797929450.4916728
     },
@@ -363,27 +359,13 @@
     {
       "id": "MOW-HKT-2027-01-26-24109",
       "time": 1798530651.130736
+    },
+    {
+      "id": "ALA-BKK-2027-01-19-19676",
+      "time": 1798532470.5675642
     }
   ],
   "queue": [
-    {
-      "flight_number": "865",
-      "link": "/search/ALA1901BKK1?t=XJ18003180001800349500000405ALADMK_55074013a80c3f8c874f01aa521daf97_19686&search_date=29122026&expected_price_uuid=01a2c06f-b00a-8030-e6b9-7f4e39459970&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-wrJLJk0Vpw6i7QVq93KUw&expected_price_source=share&expected_price_currency=rub&expected_price=19687",
-      "origin_airport": "ALA",
-      "destination_airport": "DMK",
-      "departure_at": "2027-01-19T00:20:00+06:00",
-      "airline": "XJ",
-      "destination": "BKK",
-      "origin": "ALA",
-      "price": 19687,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 405,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.048987411056377
-    },
     {
       "flight_number": "446",
       "link": "/search/OVB2501BKK1?t=C618008439001800945600001695OVBTASBKK_d19ab35527142a8b2b9ff5984315cd1d_24530&search_date=29122026&expected_price_uuid=01a2bff7-6a51-8030-6ba3-09ee55df66cd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7qgWtT0OH3oHEQOKMEVmAg&expected_price_source=share&expected_price_currency=rub&expected_price=24541",
