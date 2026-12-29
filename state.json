@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-HRB-2026-12-23-8196",
-      "time": 1797930978.102767
-    },
-    {
-      "id": "LED-BJS-2027-01-10-18326",
-      "time": 1797932753.087775
-    },
-    {
       "id": "ALA-URC-2027-01-09-8107",
       "time": 1797934549.0477471
     },
@@ -355,65 +347,14 @@
     {
       "id": "MOW-BJS-2027-01-12-15613",
       "time": 1798535755.1381133
+    },
+    {
+      "id": "BJS-VVO-2026-12-30-6250",
+      "time": 1798537550.840182
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6245",
-      "link": "/search/VVO1701SHA1?t=S718002286001800234600000220VVOPVG_5673cd6f5ab11ffc327ec7a458b6519e_7785&search_date=29122026&expected_price_uuid=01a2c076-3faf-8031-6ef7-ce56e30e9af0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=wMT6ZaU-L3UuiPTW6kSNYQ&expected_price_source=share&expected_price_currency=rub&expected_price=7785",
-      "origin_airport": "VVO",
-      "destination_airport": "PVG",
-      "departure_at": "2027-01-17T23:30:00+10:00",
-      "airline": "S7",
-      "destination": "SHA",
-      "origin": "VVO",
-      "price": 7785,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 220,
-      "duration_to": 220,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21
-    },
-    {
-      "flight_number": "624",
-      "link": "/search/LED1201BJS1?t=U617997696001799834100000775LEDSVXPKX_bc10ff55d714f2f4a0717d1a8089a08f_18050&search_date=29122026&expected_price_uuid=01a2c07c-a0cb-8030-aee8-584062c84a6d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=TNbCIdvntVgfo_944RxR_g&expected_price_source=share&expected_price_currency=rub&expected_price=18051",
-      "origin_airport": "LED",
-      "destination_airport": "PKX",
-      "departure_at": "2027-01-12T16:00:00+03:00",
-      "airline": "U6",
-      "destination": "BJS",
-      "origin": "LED",
-      "price": 18051,
-      "gate": "Уральские авиалинии",
-      "return_transfers": 0,
-      "duration": 775,
-      "duration_to": 530,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21
-    },
-    {
-      "flight_number": "877",
-      "link": "/search/BJS0301VVO1?t=KN17989830001798999500000155PKXVVO_4cbdfec77ce76381c1a8e4dcdd5a5396_6130&search_date=28122026&expected_price_uuid=01a2bee6-9bba-8030-2b1c-690f909dc28b&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=bs4NCTsiklK6mk5BSc1Iew&expected_price_source=share&expected_price_currency=rub&expected_price=6131",
-      "origin_airport": "PKX",
-      "destination_airport": "VVO",
-      "departure_at": "2027-01-03T13:30:00+08:00",
-      "airline": "KN",
-      "destination": "VVO",
-      "origin": "BJS",
-      "price": 6131,
-      "gate": "BiletDV",
-      "return_transfers": 0,
-      "duration": 155,
-      "duration_to": 155,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21,
-      "reverse": true
-    },
     {
       "flight_number": "5724",
       "link": "/search/BJS3012MOW1?t=S717986107001798705200001875PKXOVBSVO_2185eda81996f27ef17c5ae39e300771_16336&search_date=29122026&expected_price_uuid=01a2c08b-b62c-8030-ef67-b471516afcc3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=CsZJvXkRcKxIyYchWtUIxg&expected_price_source=share&expected_price_currency=rub&expected_price=16341",
@@ -1027,9 +968,10 @@
     5495381,
     679016,
     5796976,
-    3533173
+    3533173,
+    3241229
   ],
   "queue_total": 13,
   "vk_date": "2026-12-29",
-  "vk_done": 3
+  "vk_done": 4
 }
