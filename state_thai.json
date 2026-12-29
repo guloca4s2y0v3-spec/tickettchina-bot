@@ -363,28 +363,13 @@
     {
       "id": "BKK-MOW-2027-01-01-18570",
       "time": 1798543257.0318599
+    },
+    {
+      "id": "HKT-LED-2027-01-01-22276",
+      "time": 1798545051.0161195
     }
   ],
   "queue": [
-    {
-      "flight_number": "3932",
-      "link": "/search/HKT0101LED1?t=3U17988288001798921200001780HKTTFULED_744dc20d2ccee46d3bc051eb7ede63d4_22320&search_date=29122026&expected_price_uuid=01a2c03a-bfb1-8030-6ef0-b01a283287b6&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=00Ju0i7KgVYjFZ7mie2V3w&expected_price_source=share&expected_price_currency=rub&expected_price=22320",
-      "origin_airport": "HKT",
-      "destination_airport": "LED",
-      "departure_at": "2027-01-01T18:40:00+07:00",
-      "airline": "3U",
-      "destination": "LED",
-      "origin": "HKT",
-      "price": 22320,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 1780,
-      "duration_to": 770,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "271",
       "link": "/search/BKK0101LED1?t=SU17987985001798833600000825BKKSVOLED_bb9aaa85145d3459f01e32d83f18b630_22741&search_date=29122026&expected_price_uuid=01a2c071-11fe-8030-ac36-a12b21e7aab9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sG4aCkFQTCS78-DZFi6v0A&expected_price_source=share&expected_price_currency=rub&expected_price=22742",
