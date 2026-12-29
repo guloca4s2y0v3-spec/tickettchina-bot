@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NQZ-PQC-2027-01-17-32542",
-      "time": 1797930640.8341985
-    },
-    {
       "id": "SVX-NHA-2027-01-02-45449",
       "time": 1797932445.4199295
     },
@@ -359,27 +355,13 @@
     {
       "id": "OVB-HAN-2027-01-14-26271",
       "time": 1798533641.9401352
+    },
+    {
+      "id": "NQZ-PQC-2027-01-13-29929",
+      "time": 1798535441.9679964
     }
   ],
   "queue": [
-    {
-      "flight_number": "5338",
-      "link": "/search/NQZ1301PQC1?t=VSV17998002001799834400000450NQZPQC_177c3f9886642618f1efbe1668b445cd_30016&search_date=29122026&expected_price_uuid=01a2bfb4-2c22-8030-a10d-9aabde2a045c&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=UyIwzC-MRUAt9YdBho6K4g&expected_price_source=share&expected_price_currency=rub&expected_price=30130",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2027-01-13T00:30:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 30130,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 450,
-      "duration_to": 450,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.28183908045977
-    },
     {
       "flight_number": "830",
       "link": "/search/OVB2001NHA1?t=SU18004893001800516900000460OVBCXR_46cfeb3e54d19fc36d66f49f93f64b03_35627&search_date=29122026&expected_price_uuid=01a2c001-701b-8030-aa57-9d87829f7cc4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iDjNo3g2fNqoPZJBzt0V7w&expected_price_source=share&expected_price_currency=rub&expected_price=35643",
@@ -817,7 +799,8 @@
     5392512,
     1235916,
     5465281,
-    3559156
+    3559156,
+    2685600
   ],
   "queue_total": 13
 }
