@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-UGC-2027-01-16-12372",
-      "time": 1797929733.5100522
-    },
-    {
       "id": "SVX-NMA-2027-01-12-13063",
       "time": 1797931534.9338276
     },
@@ -359,27 +355,13 @@
     {
       "id": "NQZ-TAS-2027-01-22-6064",
       "time": 1798532745.8713388
+    },
+    {
+      "id": "LED-SKD-2027-01-20-7827",
+      "time": 1798534534.905406
     }
   ],
   "queue": [
-    {
-      "flight_number": "6824",
-      "link": "/search/LED1801SKD1?t=DP18002880001800414300001985LEDSVOVKOSKD_0025d2b5b525c24af0883010b817e09e_7662&search_date=29122026&expected_price_uuid=01a2c066-23f9-8030-64fb-e2a73754b6e7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pn9KJrYxnB4Qa-4G86WYmg&expected_price_source=share&expected_price_currency=rub&expected_price=7662",
-      "origin_airport": "LED",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-18T16:00:00+03:00",
-      "airline": "DP",
-      "destination": "SKD",
-      "origin": "LED",
-      "price": 7662,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1985,
-      "duration_to": 335,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 15.753535096162922
-    },
     {
       "flight_number": "6542",
       "link": "/search/SVX2801BHK1?t=UT18011160001801187100001185SVXSVOVKOBHK_a92c0ab732e18074544fe511cd8a2f95_12750&search_date=27122026&expected_price_uuid=01a2b85d-57c4-8030-e884-ce574c4d481f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=78lnub-LpsMrcZp-1gwNRQ&expected_price_source=share&expected_price_currency=rub&expected_price=12797",
@@ -673,6 +655,7 @@
     198687,
     6808592,
     4579310,
-    198688
+    198688,
+    196892
   ]
 }
