@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-HKT-2027-01-08-24248",
-      "time": 1797933051.7690802
-    },
-    {
       "id": "LED-HKT-2027-01-19-31689",
       "time": 1797934850.2184353
     },
@@ -363,27 +359,13 @@
     {
       "id": "OVB-HKT-2027-01-12-24702",
       "time": 1798536054.1083784
+    },
+    {
+      "id": "SVX-BKK-2027-01-25-29462",
+      "time": 1798537855.8340144
     }
   ],
   "queue": [
-    {
-      "flight_number": "472",
-      "link": "/search/SVX2501BKK1?t=C618008385001800945600001665SVXTASBKK_5c647552f86403b1af1df09a0c7c0a2c_29548&search_date=29122026&expected_price_uuid=01a2bf9a-1b27-8031-2708-3633939156d1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9RiIWMhlQ-gsMn4tJCzeng&expected_price_source=share&expected_price_currency=rub&expected_price=29651",
-      "origin_airport": "SVX",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-25T00:55:00+05:00",
-      "airline": "C6",
-      "destination": "BKK",
-      "origin": "SVX",
-      "price": 29651,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1665,
-      "duration_to": 580,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.779679802955664
-    },
     {
       "flight_number": "6410",
       "link": "/search/LED2101HKT1?t=S718005346001800653400001740LEDIKTHKT_6e0a8a8cbe8bd11aa1450f1daf5edfa8_32195&search_date=29122026&expected_price_uuid=01a2bfef-9b39-8040-a86b-1d3b8ee5f7c1&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jYXn96BQF3VfQAk_jZYaBg&expected_price_source=share&expected_price_currency=rub&expected_price=32209",
