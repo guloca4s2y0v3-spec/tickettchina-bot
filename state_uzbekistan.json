@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-SKD-2027-01-18-8530",
-      "time": 1797927932.2449005
-    },
-    {
       "id": "LED-UGC-2027-01-16-12372",
       "time": 1797929733.5100522
     },
@@ -359,27 +355,13 @@
     {
       "id": "KZN-SKD-2027-01-23-6765",
       "time": 1798531248.1163552
+    },
+    {
+      "id": "NQZ-TAS-2027-01-22-6064",
+      "time": 1798532745.8713388
     }
   ],
   "queue": [
-    {
-      "flight_number": "208",
-      "link": "/search/NQZ2201TAS1?t=C618006612001800668400000120NQZTAS_395765e1030a6362e800f29dd499502b_6043&search_date=29122026&expected_price_uuid=01a2bfc9-e302-8031-20f5-18be2a0a2ac9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eCFLsNW7wpQtfAXTuwfGTQ&expected_price_source=share&expected_price_currency=rub&expected_price=6066",
-      "origin_airport": "NQZ",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-22T23:40:00+06:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "NQZ",
-      "price": 6066,
-      "gate": "Centrum Air",
-      "return_transfers": 0,
-      "duration": 120,
-      "duration_to": 120,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.042222222222222
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED1801SKD1?t=DP18002880001800414300001985LEDSVOVKOSKD_0025d2b5b525c24af0883010b817e09e_7662&search_date=29122026&expected_price_uuid=01a2c066-23f9-8030-64fb-e2a73754b6e7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pn9KJrYxnB4Qa-4G86WYmg&expected_price_source=share&expected_price_currency=rub&expected_price=7662",
@@ -690,6 +672,7 @@
     196903,
     198687,
     6808592,
-    4579310
+    4579310,
+    198688
   ]
 }
