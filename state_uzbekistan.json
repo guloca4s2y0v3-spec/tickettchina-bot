@@ -359,29 +359,13 @@
     {
       "id": "NMA-MOW-2026-12-31-6441",
       "time": 1798545332.5984073
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "2612",
-      "link": "/search/NMA3112SVX1?t=U617987283001798785600000955NMADMESVOSVX_876f832ad8a02125846569a0cb73143e_9613&search_date=29122026&expected_price_uuid=01a2c023-4c59-8031-20a5-6f95188d0305&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=K2F0mxveMKnfo1MlIbB_JA&expected_price_source=share&expected_price_currency=rub&expected_price=9613",
-      "origin_airport": "NMA",
-      "destination_airport": "SVX",
-      "departure_at": "2026-12-31T14:45:00+05:00",
-      "airline": "U6",
-      "destination": "SVX",
-      "origin": "NMA",
-      "price": 9613,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 955,
-      "duration_to": 435,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "NMA-SVX-2026-12-31-9909",
+      "time": 1798547133.9789202
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-29",
   "queue_total": 13,
   "used_photos": [
@@ -550,6 +534,7 @@
     5077128,
     4294230,
     2066974,
-    178106
+    178106,
+    6920943
   ]
 }
