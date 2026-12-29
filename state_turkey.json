@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-LED-2026-12-24-6629",
-      "time": 1797940875.5257447
-    },
-    {
       "id": "IST-BAK-2027-01-19-6910",
       "time": 1797942666.132223
     },
@@ -411,28 +407,13 @@
     {
       "id": "IST-BAK-2027-01-27-5949",
       "time": 1798543867.959125
+    },
+    {
+      "id": "AYT-LED-2026-12-31-8186",
+      "time": 1798545675.7530158
     }
   ],
   "queue": [
-    {
-      "flight_number": "840",
-      "link": "/search/AYT3112LED1?t=DP17987208001798800000001320AYTVKOSVOLED_fd72db8efebf45ee5546b6385d2947c5_8224&search_date=29122026&expected_price_uuid=01a2c063-944d-8031-6856-ff1d2096e27e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=B4Be7JDQyit-QonLY5Y_Cg&expected_price_source=share&expected_price_currency=rub&expected_price=8224",
-      "origin_airport": "AYT",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-31T12:40:00+03:00",
-      "airline": "DP",
-      "destination": "LED",
-      "origin": "AYT",
-      "price": 8224,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1320,
-      "duration_to": 380,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "3000",
       "link": "/search/IST1701TAS1?t=VF18001647001800248100001270SAWESBTAS_7630b2f70352d894c2100face9487866_12820&search_date=29122026&expected_price_uuid=01a2bf72-b229-8030-6635-807526d4a8ae&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kqWsPB4RdYF02T_T7_6b7g&expected_price_source=share&expected_price_currency=rub&expected_price=12865",
@@ -1141,7 +1122,8 @@
     4836042,
     4444483,
     3089967,
-    1853844
+    1853844,
+    2066973
   ],
   "vk_date": "2026-12-29",
   "vk_done": 5,
