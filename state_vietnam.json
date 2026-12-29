@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-SGN-2027-01-20-18264",
-      "time": 1797923439.6672428
-    },
-    {
       "id": "OVB-HAN-2027-01-14-26482",
       "time": 1797925240.384271
     },
@@ -359,27 +355,13 @@
     {
       "id": "MOW-SGN-2027-01-20-22662",
       "time": 1798526441.823917
+    },
+    {
+      "id": "KHV-HAN-2027-01-26-18145",
+      "time": 1798528246.3441155
     }
   ],
   "queue": [
-    {
-      "flight_number": "5430",
-      "link": "/search/KHV2601HAN1?t=VJ18010077001801101900001750KHVPKXHAN_87b21744782cfb45d9d2acac7b1ec894_18140&search_date=29122026&expected_price_uuid=01a2c048-63de-8040-2bd6-c34a168ba248&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LG3WHOukBC1MlNJ2OzRSLQ&expected_price_source=share&expected_price_currency=rub&expected_price=18140",
-      "origin_airport": "KHV",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-26T23:55:00+10:00",
-      "airline": "HZ",
-      "destination": "HAN",
-      "origin": "KHV",
-      "price": 18140,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1750,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA1601PQC1?t=XJ18000588001800101100000585ALADMKPQC_ee4029d5127407d1591543588d23d2d3_24400&search_date=29122026&expected_price_uuid=01a2bfed-3857-8031-2391-de46d0248a2b&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ERlWg2WewHgxRLHvUwYaAw&expected_price_source=share&expected_price_currency=rub&expected_price=24411",
@@ -885,7 +867,8 @@
     1935102,
     3717838,
     219082,
-    3371625
+    3371625,
+    5392512
   ],
   "queue_total": 13
 }
