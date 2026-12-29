@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-SKD-2027-01-19-7897",
-      "time": 1797924333.1254592
-    },
-    {
       "id": "NQZ-TAS-2027-01-19-6389",
       "time": 1797926132.9534354
     },
@@ -359,27 +355,13 @@
     {
       "id": "OVB-TAS-2027-01-18-6222",
       "time": 1798527358.5135243
+    },
+    {
+      "id": "ALA-TAS-2027-01-21-5579",
+      "time": 1798530931.3693564
     }
   ],
   "queue": [
-    {
-      "flight_number": "602",
-      "link": "/search/ALA2101TAS1?t=HH18005604001800565800000090ALATAS_9a2eca2ccdd15b8d14fe1be19ff06df3_5560&search_date=29122026&expected_price_uuid=01a2bf96-490d-8030-e6d1-da0a16f820d5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=oSFaH_myPA3PaW-HxwAJwA&expected_price_source=share&expected_price_currency=rub&expected_price=5579",
-      "origin_airport": "ALA",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-21T19:40:00+06:00",
-      "airline": "HH",
-      "destination": "TAS",
-      "origin": "ALA",
-      "price": 5579,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 90,
-      "duration_to": 90,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 4.654121510673234
-    },
     {
       "flight_number": "5844",
       "link": "/search/KZN2301SKD1?t=DP18007437001800846300001590KZNSVOVKOSKD_71cdfd28388b0b648a186d4719ababa4_6765&search_date=29122026&expected_price_uuid=01a2c05d-2dcb-8030-2e36-22c233b36073&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=KPTOD2egg2a5spQVeAOIQg&expected_price_source=share&expected_price_currency=rub&expected_price=6765",
@@ -724,6 +706,7 @@
     3794908,
     6952041,
     196903,
-    198687
+    198687,
+    6808592
   ]
 }
