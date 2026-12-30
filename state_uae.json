@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-MOW-2026-12-31-3908",
-      "time": 1798022140.352055
-    },
-    {
       "id": "AUH-MOW-2026-12-31-6541",
       "time": 1798023945.9624674
     },
@@ -347,28 +343,13 @@
     {
       "id": "AUH-MOW-2026-12-31-4617",
       "time": 1798626937.071843
+    },
+    {
+      "id": "DXB-TAS-2027-01-01-9846",
+      "time": 1798628740.7679381
     }
   ],
   "queue": [
-    {
-      "flight_number": "352",
-      "link": "/search/DXB0101TAS1?t=C617988084001798827000000250DXBTAS_7321d8df17ee280c98ba360b9d40273a_9854&search_date=30122026&expected_price_uuid=01a2c56e-ee33-8031-24d3-a028fd200c8d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QR1c_yxbB0sCLFE70_eYyQ&expected_price_source=share&expected_price_currency=rub&expected_price=9854",
-      "origin_airport": "DXB",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-01T13:00:00+04:00",
-      "airline": "C6",
-      "destination": "TAS",
-      "origin": "DXB",
-      "price": 9854,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 250,
-      "duration_to": 250,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "830",
       "link": "/search/AUH3012TAS1?t=EY17986638001798680000000210AUHTAS_66a056f6471778981a16837fd87631cf_12457&search_date=30122026&expected_price_uuid=01a2c529-d31c-8030-6122-31266064d00a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4bbXK0xbXJOQTbu1QMyjHg&expected_price_source=share&expected_price_currency=rub&expected_price=12456",
