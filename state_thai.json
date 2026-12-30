@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BKK-MOW-2026-12-25-18266",
-      "time": 1798026649.2919872
-    },
-    {
       "id": "BKK-LED-2026-12-25-18715",
       "time": 1798028455.5774052
     },
@@ -363,28 +359,13 @@
     {
       "id": "BKK-MOW-2027-01-01-18624",
       "time": 1798629654.6093605
+    },
+    {
+      "id": "HKT-LED-2026-12-31-18617",
+      "time": 1798631468.8446481
     }
   ],
   "queue": [
-    {
-      "flight_number": "5238",
-      "link": "/search/HKT3112LED1?t=DV17987277001798806300001550HKTNQZLED_63af37ad32debba29befe2b0774eeefd_20677&search_date=30122026&expected_price_uuid=01a2c566-fa86-8030-aa71-a0fe8152cfd6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JEFI5IxCQMSVDOkqHrF_rA&expected_price_source=share&expected_price_currency=rub&expected_price=20677",
-      "origin_airport": "HKT",
-      "destination_airport": "LED",
-      "departure_at": "2026-12-31T14:35:00+07:00",
-      "airline": "DV",
-      "destination": "LED",
-      "origin": "HKT",
-      "price": 20677,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1550,
-      "duration_to": 870,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "271",
       "link": "/search/BKK0101LED1?t=SU17987985001798833600000825BKKSVOLED_bb9aaa85145d3459f01e32d83f18b630_21959&search_date=30122026&expected_price_uuid=01a2c594-3a4f-8031-690b-fc1cebecc498&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sG4aCkFQTCS78-DZFi6v0A&expected_price_source=share&expected_price_currency=rub&expected_price=21959",
