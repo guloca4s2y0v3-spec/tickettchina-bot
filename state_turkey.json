@@ -407,27 +407,13 @@
     {
       "id": "MOW-IST-2027-01-14-6326",
       "time": 1798612271.2847576
+    },
+    {
+      "id": "EVN-IST-2027-01-19-4932",
+      "time": 1798614084.9681597
     }
   ],
   "queue": [
-    {
-      "flight_number": "3242",
-      "link": "/search/EVN1901IST1?t=W618003603001800381900000420EVNOTPIST_e87ce7657f211f26228b3fb84c2eb5de_5326&search_date=29122026&expected_price_uuid=01a2c384-15a5-8030-e22e-80dced27f908&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5m6r7zF3KU_MTF5veu934w&expected_price_source=share&expected_price_currency=rub&expected_price=5326",
-      "origin_airport": "EVN",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-19T12:05:00+04:00",
-      "airline": "W6",
-      "destination": "IST",
-      "origin": "EVN",
-      "price": 5326,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 420,
-      "duration_to": 265,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.349348659003832
-    },
     {
       "flight_number": "2500",
       "link": "/search/BAK2301IST1?t=W618007482001800782100000625GYDBUDIST_25ca1b46d424fe5e6794da410986cab0_6325&search_date=30122026&expected_price_uuid=01a2c48c-0f7f-8030-a3de-7a80fb3ef381&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mInw58NBdgkgyuf-Nn6qAg&expected_price_source=share&expected_price_currency=rub&expected_price=6326",
@@ -1342,7 +1328,8 @@
     2066973,
     196522,
     3387049,
-    4013119
+    4013119,
+    7103460
   ],
   "vk_date": "2026-12-30",
   "vk_done": 1,
