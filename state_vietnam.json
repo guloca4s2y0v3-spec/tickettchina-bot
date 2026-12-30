@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "IKT-NHA-2027-01-03-33421",
-      "time": 1798017047.1566625
-    },
-    {
-      "id": "OVB-NHA-2027-01-05-43745",
-      "time": 1798018841.1206965
-    },
-    {
       "id": "SVX-NHA-2027-01-02-45488",
       "time": 1798020642.1120312
     },
@@ -363,27 +355,13 @@
     {
       "id": "NQZ-PQC-2027-01-13-28765",
       "time": 1798621840.1049817
+    },
+    {
+      "id": "OVB-NHA-2027-01-13-31010",
+      "time": 1798623642.7858844
     }
   ],
   "queue": [
-    {
-      "flight_number": "830",
-      "link": "/search/OVB2301NHA1?t=SU18007485001800776100000460OVBCXR_4aecf968130a487f6a567966824bc227_33124&search_date=30122026&expected_price_uuid=01a2c57a-95cc-8031-66d5-49c2b7a95da7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iDjNo3g2fNqoPZJBzt0V7w&expected_price_source=share&expected_price_currency=rub&expected_price=33125",
-      "origin_airport": "OVB",
-      "destination_airport": "CXR",
-      "departure_at": "2027-01-23T23:55:00+07:00",
-      "airline": "SU",
-      "destination": "NHA",
-      "origin": "OVB",
-      "price": 33125,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 460,
-      "duration_to": 460,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 11.082090859332238
-    },
     {
       "flight_number": "2893",
       "link": "/search/SVX0801HAN1?t=VJ17994045001799599800003135SVXALAHAN_2ea150ff35705c7c97fa2bda7ab22730_38286&search_date=30122026&expected_price_uuid=01a2c4d1-23ab-8030-649c-23afdd73645f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xXPyeJXKRPzH6WeoN2H0LQ&expected_price_source=share&expected_price_currency=rub&expected_price=38292",
@@ -817,7 +795,8 @@
     6560269,
     6924905,
     5906819,
-    3060093
+    3060093,
+    7554867
   ],
   "queue_total": 13
 }
