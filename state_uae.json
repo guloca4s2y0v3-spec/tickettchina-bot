@@ -343,47 +343,13 @@
     {
       "id": "BAK-DXB-2027-01-22-17214",
       "time": 1798625139.664468
+    },
+    {
+      "id": "AUH-MOW-2026-12-31-4617",
+      "time": 1798626937.071843
     }
   ],
   "queue": [
-    {
-      "flight_number": "772",
-      "link": "/search/DXB3112MOW1?t=DP17987343001798753800000385DWCVKO_7ba60fb3505139880d01930c298f0908_3825&search_date=30122026&expected_price_uuid=01a2c58a-5656-8030-a328-32ee9b2061e7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mA-FyBweU_BEU0ph0HmlNQ&expected_price_source=share&expected_price_currency=rub&expected_price=3825",
-      "origin_airport": "DWC",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-31T16:25:00+04:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "DXB",
-      "price": 3825,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 385,
-      "duration_to": 385,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
-    {
-      "flight_number": "531",
-      "link": "/search/AUH3112MOW1?t=SU17987385001798759500000410AUHSVO_c044e45428b3235eab385883ee3e4cf2_4616&search_date=30122026&expected_price_uuid=01a2c57b-a6ec-8031-25d0-66dba7921888&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=AW6UX48vWydYFxFsGdFTKg&expected_price_source=share&expected_price_currency=rub&expected_price=4616",
-      "origin_airport": "AUH",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-31T17:35:00+04:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "AUH",
-      "price": 4616,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 410,
-      "duration_to": 410,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "352",
       "link": "/search/DXB0101TAS1?t=C617988084001798827000000250DXBTAS_7321d8df17ee280c98ba360b9d40273a_9854&search_date=30122026&expected_price_uuid=01a2c56e-ee33-8031-24d3-a028fd200c8d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QR1c_yxbB0sCLFE70_eYyQ&expected_price_source=share&expected_price_currency=rub&expected_price=9854",
