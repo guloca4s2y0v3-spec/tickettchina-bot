@@ -359,27 +359,13 @@
     {
       "id": "MOW-SGN-2027-01-17-24060",
       "time": 1798612843.8904705
+    },
+    {
+      "id": "KHV-HAN-2027-01-26-18129",
+      "time": 1798614639.6035545
     }
   ],
   "queue": [
-    {
-      "flight_number": "5430",
-      "link": "/search/KHV2601HAN1?t=VJ18010077001801101900001750KHVPKXHAN_87b21744782cfb45d9d2acac7b1ec894_18130&search_date=30122026&expected_price_uuid=01a2c4b9-981d-8031-27b4-6788aa50369b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LG3WHOukBC1MlNJ2OzRSLQ&expected_price_source=share&expected_price_currency=rub&expected_price=18130",
-      "origin_airport": "KHV",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-26T23:55:00+10:00",
-      "airline": "HZ",
-      "destination": "HAN",
-      "origin": "KHV",
-      "price": 18130,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1750,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA1201PQC1?t=XJ17997132001799755500000585ALADMKPQC_db89cd49acee0c5d8895ac5c37179ef4_24897&search_date=29122026&expected_price_uuid=01a2c429-adcb-8030-eec4-806e084527a9&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ERlWg2WewHgxRLHvUwYaAw&expected_price_source=share&expected_price_currency=rub&expected_price=24898",
@@ -898,7 +884,8 @@
     5148456,
     3709260,
     6567274,
-    3371626
+    3371626,
+    7154934
   ],
   "queue_total": 13
 }
