@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "EVN-DXB-2027-01-18-14041",
-      "time": 1798014961.8979433
-    },
-    {
-      "id": "OVB-DXB-2026-12-24-14052",
-      "time": 1798016738.2487166
-    },
-    {
       "id": "KRR-DXB-2027-01-14-15303",
       "time": 1798018540.9547884
     },
@@ -347,27 +339,13 @@
     {
       "id": "SVX-DXB-2027-01-09-11162",
       "time": 1798619758.8941731
+    },
+    {
+      "id": "EVN-DXB-2027-01-08-13411",
+      "time": 1798621540.7605457
     }
   ],
   "queue": [
-    {
-      "flight_number": "7640",
-      "link": "/search/EVN0801DXB1?t=FS17994048001799495700001515EVNSCODXB_e2e5f04269a3e62762b015186375c4f6_13651&search_date=29122026&expected_price_uuid=01a2c3c9-d91f-8030-af1f-834e71002117&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=M-ZReDYIzLyLmKABs2dJag&expected_price_source=share&expected_price_currency=rub&expected_price=13651",
-      "origin_airport": "EVN",
-      "destination_airport": "DXB",
-      "departure_at": "2027-01-08T10:40:00+04:00",
-      "airline": "FS",
-      "destination": "DXB",
-      "origin": "EVN",
-      "price": 13651,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1515,
-      "duration_to": 430,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.38544061302682
-    },
     {
       "flight_number": "6526",
       "link": "/search/OVB1901DXB1?t=DP18003450001800455700002025OVBSVOVKODWC_5df9c9c0b5ee042c1959f5f0b78025cb_14898&search_date=30122026&expected_price_uuid=01a2c4f6-8ba6-8030-ebc5-3e41d5112d60&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=J5XAS6MQw89gqT-zC9Y6uA&expected_price_source=share&expected_price_currency=rub&expected_price=14901",
