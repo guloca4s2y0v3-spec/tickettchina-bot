@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "PQC-ALA-2026-12-25-7504",
-      "time": 1798022449.1414392
-    },
-    {
-      "id": "NHA-MOW-2026-12-24-13884",
-      "time": 1798024237.1596215
-    },
-    {
       "id": "NHA-OVB-2026-12-29-14512",
       "time": 1798026054.429038
     },
@@ -363,28 +355,13 @@
     {
       "id": "PQC-ALA-2027-01-01-6105",
       "time": 1798627241.755125
+    },
+    {
+      "id": "PQC-MOW-2026-12-31-12888",
+      "time": 1798629042.3976407
     }
   ],
   "queue": [
-    {
-      "flight_number": "566",
-      "link": "/search/PQC3112MOW1?t=HY17987091001798780500001430PQCTASVKO_0bfc5ce744ed2998caf4d75af9592cf1_12888&search_date=30122026&expected_price_uuid=01a2c58c-8df1-8030-2799-76648e18a540&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=v2CA_7vxKchVdKQUEm4fzg&expected_price_source=share&expected_price_currency=rub&expected_price=12888",
-      "origin_airport": "PQC",
-      "destination_airport": "VKO",
-      "departure_at": "2026-12-31T09:25:00+07:00",
-      "airline": "HY",
-      "destination": "MOW",
-      "origin": "PQC",
-      "price": 12888,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1430,
-      "duration_to": 705,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "5208",
       "link": "/search/NHA0101MOW1?t=VJ17987805001798807200000685CXRSVO_df98bb19583346fd737680c609ec17e3_13843&search_date=30122026&expected_price_uuid=01a2c595-3ce3-8030-e076-09df508e24ba&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=LNpHlR2-eIexOv0j_wleqw&expected_price_source=share&expected_price_currency=rub&expected_price=13843",
@@ -765,7 +742,8 @@
     3060093,
     7554867,
     4798883,
-    8785493
+    8785493,
+    838558
   ],
   "queue_total": 13
 }
