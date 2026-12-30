@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-TAS-2027-01-11-6932",
-      "time": 1798008950.4500973
-    },
-    {
-      "id": "MOW-SKD-2027-01-18-6120",
-      "time": 1798010732.4402914
-    },
-    {
       "id": "KZN-SKD-2027-01-21-7551",
       "time": 1798012557.4761229
     },
@@ -367,27 +359,13 @@
     {
       "id": "OVB-TAS-2027-01-14-6847",
       "time": 1798613733.6817167
+    },
+    {
+      "id": "MOW-SKD-2027-01-24-5008",
+      "time": 1798615540.8794506
     }
   ],
   "queue": [
-    {
-      "flight_number": "713",
-      "link": "/search/MOW2401SKD1?t=DP18008244001800846300000245VKOSKD_c566268c2ce0fae383458dfa745f3ec0_4962&search_date=30122026&expected_price_uuid=01a2c59d-4115-8031-601d-c29f9ead2d9f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BeIJsKTWr9O2hifXBZuGuQ&expected_price_source=share&expected_price_currency=rub&expected_price=4962",
-      "origin_airport": "VKO",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-24T21:00:00+03:00",
-      "airline": "DP",
-      "destination": "SKD",
-      "origin": "MOW",
-      "price": 4962,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 245,
-      "duration_to": 245,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31.985770907649627
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED1901SKD1?t=DP18003930001800500700001675LEDSVOVKOSKD_81e05c59d402f9822b6430dc608baf80_8147&search_date=30122026&expected_price_uuid=01a2c533-a6eb-8030-27b7-39f7eeff55f8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Icq6AM4JWtDFLTUCuS_PGQ&expected_price_source=share&expected_price_currency=rub&expected_price=8147",
@@ -745,6 +723,7 @@
     178106,
     6920943,
     197034,
-    4587651
+    4587651,
+    4579323
   ]
 }
