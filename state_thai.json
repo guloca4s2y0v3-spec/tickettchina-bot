@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-BKK-2027-01-21-19857",
-      "time": 1798010453.2686486
-    },
-    {
-      "id": "OVB-BKK-2027-01-21-24179",
-      "time": 1798012248.6232934
-    },
-    {
       "id": "ALA-HKT-2027-01-17-20629",
       "time": 1798014048.887576
     },
@@ -367,27 +359,13 @@
     {
       "id": "ALA-KBV-2027-01-20-19661",
       "time": 1798615249.7911618
+    },
+    {
+      "id": "MOW-HKT-2027-01-26-24043",
+      "time": 1798617051.7213752
     }
   ],
   "queue": [
-    {
-      "flight_number": "8004",
-      "link": "/search/MOW2601HKT1?t=CZ18010053001801100700001350SVOWUHHKT_082eca0ad68e705256a5ee9a87705ffa_24043&search_date=30122026&expected_price_uuid=01a2c599-9523-8030-a611-4b82666c4280&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=UhwkaDncp-h_X52glR0Qqg&expected_price_source=share&expected_price_currency=rub&expected_price=24043",
-      "origin_airport": "SVO",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-26T23:15:00+03:00",
-      "airline": "CZ",
-      "destination": "HKT",
-      "origin": "MOW",
-      "price": 24043,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1350,
-      "duration_to": 785,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 27.540546967895363
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA2101BKK1?t=XJ18004908001800524700000445ALADMK_17dd05844d1383b20e2c272fe3695b86_19669&search_date=30122026&expected_price_uuid=01a2c4e8-1065-8030-6ef8-402c3a8fe959&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Iu6xshMQ_trHwMhDubkdbg&expected_price_source=share&expected_price_currency=rub&expected_price=19672",
