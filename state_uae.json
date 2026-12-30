@@ -343,27 +343,13 @@
     {
       "id": "EVN-DXB-2027-01-08-13411",
       "time": 1798621540.7605457
+    },
+    {
+      "id": "OVB-DXB-2027-01-19-14663",
+      "time": 1798623337.5943696
     }
   ],
   "queue": [
-    {
-      "flight_number": "6526",
-      "link": "/search/OVB1901DXB1?t=DP18003450001800455700002025OVBSVOVKODWC_5df9c9c0b5ee042c1959f5f0b78025cb_14898&search_date=30122026&expected_price_uuid=01a2c4f6-8ba6-8030-ebc5-3e41d5112d60&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=J5XAS6MQw89gqT-zC9Y6uA&expected_price_source=share&expected_price_currency=rub&expected_price=14901",
-      "origin_airport": "OVB",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-19T07:50:00+07:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "OVB",
-      "price": 14901,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 2025,
-      "duration_to": 665,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.948861521620142
-    },
     {
       "flight_number": "7622",
       "link": "/search/BAK0801DXB1?t=FS17994219001799495700001230GYDSCODXB_d942f9eb04b0b7dfbd1b9004fd0b627c_16431&search_date=29122026&expected_price_uuid=01a2c385-3159-8030-6ecf-805eed9b50fe&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ovVWBGVkv2rwTrgsc3rniw&expected_price_source=share&expected_price_currency=rub&expected_price=16431",
