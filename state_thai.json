@@ -363,27 +363,13 @@
     {
       "id": "VVO-BKK-2027-01-14-17920",
       "time": 1798612233.0874906
+    },
+    {
+      "id": "MOW-BKK-2027-01-19-24014",
+      "time": 1798613450.7450988
     }
   ],
   "queue": [
-    {
-      "flight_number": "7942",
-      "link": "/search/MOW1901BKK1?t=GS18003768001800473400001370SVOCKGBKK_5a2e155371dc3d99954fd6a537a88f1a_24030&search_date=30122026&expected_price_uuid=01a2c58c-31ca-8030-ec9b-8f5566da8fce&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=ILPCbSFW2tWoq1hkqhTg_g&expected_price_source=share&expected_price_currency=rub&expected_price=24030",
-      "origin_airport": "SVO",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-19T16:40:00+03:00",
-      "airline": "GS",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 24030,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 1370,
-      "duration_to": 680,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.868727705112962
-    },
     {
       "flight_number": "601",
       "link": "/search/ALA2001KBV1?t=D718004716001800548700001165ALAKULKBV_61983db45547be360bfc44483f3e1b39_19722&search_date=28122026&expected_price_uuid=01a2bce3-3509-8031-67ec-6b1d13ddfd3a&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pjWkkC0eY1bO_Vvvm1ks2w&expected_price_source=share&expected_price_currency=rub&expected_price=19661",
