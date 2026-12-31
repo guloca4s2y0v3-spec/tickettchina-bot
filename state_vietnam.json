@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-NHA-2027-01-03-46118",
-      "time": 1798107041.5350955
-    },
-    {
-      "id": "PQC-ALA-2026-12-25-7813",
-      "time": 1798108839.1349473
-    },
-    {
       "id": "NHA-MOW-2026-12-26-13849",
       "time": 1798110640.1803389
     },
@@ -363,28 +355,13 @@
     {
       "id": "OVB-NHA-2027-01-27-35572",
       "time": 1798711839.2058358
+    },
+    {
+      "id": "PQC-ALA-2027-01-01-5475",
+      "time": 1798713657.5146887
     }
   ],
   "queue": [
-    {
-      "flight_number": "162",
-      "link": "/search/PQC0101ALA1?t=KC17987967001798817700000470PQCALA_76064ef5fe096ab3b3acb3b547dde33a_5475&search_date=31122026&expected_price_uuid=01a2ca12-03ee-8030-a884-93d305ed32da&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=1rcHWHAW3RYaP5fYpCBBww&expected_price_source=share&expected_price_currency=rub&expected_price=5475",
-      "origin_airport": "PQC",
-      "destination_airport": "ALA",
-      "departure_at": "2027-01-01T09:45:00+07:00",
-      "airline": "KC",
-      "destination": "ALA",
-      "origin": "PQC",
-      "price": 5475,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 470,
-      "duration_to": 470,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "201",
       "link": "/search/PQC0101MOW1?t=9G17988186001798844700000675PQCSVO_355f9332d5232642301aa4511832f571_13280&search_date=31122026&expected_price_uuid=01a2cab9-1b91-8030-e4ab-dd1e03584a9e&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Pzw-KbBw3O243KiVFuzpVA&expected_price_source=share&expected_price_currency=rub&expected_price=13280",
@@ -796,7 +773,8 @@
     3333646,
     4341656,
     3391256,
-    1274668
+    1274668,
+    5076386
   ],
   "queue_total": 13
 }
