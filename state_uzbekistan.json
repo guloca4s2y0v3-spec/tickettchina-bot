@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-TAS-2027-01-12-9071",
-      "time": 1798102534.4234385
-    },
-    {
-      "id": "SVX-FEG-2027-01-22-12249",
-      "time": 1798104334.0240893
-    },
-    {
       "id": "LED-UGC-2027-01-12-14176",
       "time": 1798106150.1250787
     },
@@ -367,27 +359,13 @@
     {
       "id": "KZN-TAS-2027-01-20-8898",
       "time": 1798707333.9952
+    },
+    {
+      "id": "SVX-FEG-2027-01-29-11435",
+      "time": 1798709138.6857777
     }
   ],
   "queue": [
-    {
-      "flight_number": "6542",
-      "link": "/search/SVX2901FEG1?t=DP18012024001801242000000660SVXSVOVKOFEG_4a35c174901b06fdc9161611a8a90ac8_11435&search_date=31122026&expected_price_uuid=01a2c9c4-85f2-8030-6818-ddb116c8b491&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=qCQwwK6bTupW47DPrMMj7Q&expected_price_source=share&expected_price_currency=rub&expected_price=11435",
-      "origin_airport": "SVX",
-      "destination_airport": "FEG",
-      "departure_at": "2027-01-29T06:00:00+05:00",
-      "airline": "DP",
-      "destination": "FEG",
-      "origin": "SVX",
-      "price": 11435,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 660,
-      "duration_to": 420,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED1301UGC1?t=U617998530001799932800001210LEDSVOZIAUGC_69ef7d5caea1a9ee3dd2bd10e9c36c3b_13270&search_date=31122026&expected_price_uuid=01a2ca5d-8df0-8040-2d51-bed8cffc3b23&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xxPVnHJfNY_oxtNIIUJQhw&expected_price_source=share&expected_price_currency=rub&expected_price=13270",
@@ -690,6 +668,7 @@
     196948,
     4603988,
     1404131,
-    2399778
+    2399778,
+    196510
   ]
 }
