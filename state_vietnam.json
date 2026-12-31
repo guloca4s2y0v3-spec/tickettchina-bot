@@ -359,28 +359,13 @@
     {
       "id": "PQC-ALA-2027-01-01-5475",
       "time": 1798713657.5146887
+    },
+    {
+      "id": "PQC-MOW-2027-01-01-13279",
+      "time": 1798715437.1726904
     }
   ],
   "queue": [
-    {
-      "flight_number": "201",
-      "link": "/search/PQC0101MOW1?t=9G17988186001798844700000675PQCSVO_355f9332d5232642301aa4511832f571_13280&search_date=31122026&expected_price_uuid=01a2cab9-1b91-8030-e4ab-dd1e03584a9e&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Pzw-KbBw3O243KiVFuzpVA&expected_price_source=share&expected_price_currency=rub&expected_price=13280",
-      "origin_airport": "PQC",
-      "destination_airport": "SVO",
-      "departure_at": "2027-01-01T15:50:00+07:00",
-      "airline": "9G",
-      "destination": "MOW",
-      "origin": "PQC",
-      "price": 13280,
-      "gate": "Hit ticket",
-      "return_transfers": 0,
-      "duration": 675,
-      "duration_to": 675,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "5208",
       "link": "/search/NHA0101MOW1?t=VJ17987805001798807200000685CXRSVO_df98bb19583346fd737680c609ec17e3_16350&search_date=31122026&expected_price_uuid=01a2caba-52cb-8030-2b07-9b70eb6ecf98&static_fare_key=TY%7CP1%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=LNpHlR2-eIexOv0j_wleqw&expected_price_source=share&expected_price_currency=rub&expected_price=16350",
@@ -774,7 +759,8 @@
     4341656,
     3391256,
     1274668,
-    5076386
+    5076386,
+    1569497
   ],
   "queue_total": 13
 }
