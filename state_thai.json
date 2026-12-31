@@ -363,29 +363,13 @@
     {
       "id": "BKK-LED-2027-01-01-21958",
       "time": 1798717851.240305
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "5234",
-      "link": "/search/HKT0101LED1?t=DV17988057001798892700001690HKTNQZLED_6857659869a88a5d1dae5af8b0044dad_22042&search_date=31122026&expected_price_uuid=01a2ca9f-d343-8030-668d-873d93944d03&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=F20TlisV6KHoYbjvm7ehjA&expected_price_source=share&expected_price_currency=rub&expected_price=22042",
-      "origin_airport": "HKT",
-      "destination_airport": "LED",
-      "departure_at": "2027-01-01T12:15:00+07:00",
-      "airline": "DV",
-      "destination": "LED",
-      "origin": "HKT",
-      "price": 22042,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1690,
-      "duration_to": 880,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
+      "id": "HKT-LED-2027-01-01-22043",
+      "time": 1798719649.166996
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-31",
   "queue_total": 13
 }
