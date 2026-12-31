@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-MOW-2026-12-31-3965",
-      "time": 1798108538.8476298
-    },
-    {
       "id": "AUH-MOW-2026-12-31-6549",
       "time": 1798110345.186074
     },
@@ -343,28 +339,13 @@
     {
       "id": "DXB-MOW-2026-12-31-3868",
       "time": 1798713338.6487832
+    },
+    {
+      "id": "AUH-MOW-2026-12-31-4763",
+      "time": 1798715137.6920102
     }
   ],
   "queue": [
-    {
-      "flight_number": "531",
-      "link": "/search/AUH3112MOW1?t=SU17987385001798759500000410AUHSVO_c044e45428b3235eab385883ee3e4cf2_4758&search_date=31122026&expected_price_uuid=01a2caae-0484-8030-a343-b712e0cd8314&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=AW6UX48vWydYFxFsGdFTKg&expected_price_source=share&expected_price_currency=rub&expected_price=4758",
-      "origin_airport": "AUH",
-      "destination_airport": "SVO",
-      "departure_at": "2026-12-31T17:35:00+04:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "AUH",
-      "price": 4758,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 410,
-      "duration_to": 410,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "352",
       "link": "/search/DXB0101TAS1?t=C617988084001798827000000250DXBTAS_7321d8df17ee280c98ba360b9d40273a_10266&search_date=31122026&expected_price_uuid=01a2cab0-507b-8030-6e67-d0b5486931b1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QR1c_yxbB0sCLFE70_eYyQ&expected_price_source=share&expected_price_currency=rub&expected_price=10266",
