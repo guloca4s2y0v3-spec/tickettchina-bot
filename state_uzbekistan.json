@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-MOW-2026-12-27-3228",
-      "time": 1798109732.4071321
-    },
-    {
       "id": "TAS-LED-2026-12-27-4807",
       "time": 1798111533.8384767
     },
@@ -363,28 +359,13 @@
     {
       "id": "TAS-MOW-2027-01-01-2905",
       "time": 1798712753.692281
+    },
+    {
+      "id": "SKD-MOW-2027-01-01-4580",
+      "time": 1798714534.697284
     }
   ],
   "queue": [
-    {
-      "flight_number": "2772",
-      "link": "/search/SKD0101MOW1?t=U617987730001798781700000265SKDDME_916b30b2e701f77a99d82ba0b8bb6ab1_4668&search_date=31122026&expected_price_uuid=01a2cac7-5da1-8030-258b-6ab9e9363f5b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=3pjbddLIOUT6o55I5uCkBw&expected_price_source=share&expected_price_currency=rub&expected_price=4668",
-      "origin_airport": "SKD",
-      "destination_airport": "DME",
-      "departure_at": "2027-01-01T03:10:00+05:00",
-      "airline": "U6",
-      "destination": "MOW",
-      "origin": "SKD",
-      "price": 4668,
-      "gate": "Airate",
-      "return_transfers": 0,
-      "duration": 265,
-      "duration_to": 265,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "742",
       "link": "/search/TAS0101LED1?t=DP17987718001798808700000735TASVKOLED_e941866a598e13d274faccdadd102137_6804&search_date=31122026&expected_price_uuid=01a2cabc-3cc0-8030-e1f9-dee6f3635f50&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=uPMYiaS1lVvPvpnzlcaO1g&expected_price_source=share&expected_price_currency=rub&expected_price=6804",
@@ -634,6 +615,7 @@
     2399778,
     196510,
     198608,
-    3571154
+    3571154,
+    183661
   ]
 }
