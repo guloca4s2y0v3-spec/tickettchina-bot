@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "BQS-HRB-2027-01-14-10075",
-      "time": 1798098351.2329326
-    },
-    {
-      "id": "IKT-BJS-2027-01-13-7141",
-      "time": 1798100148.8392293
-    },
-    {
       "id": "KHV-HRB-2027-01-08-10131",
       "time": 1798101948.4094324
     },
@@ -339,28 +331,14 @@
     {
       "id": "TAS-SHA-2027-01-16-15006",
       "time": 1798703149.3777661
+    },
+    {
+      "id": "NQZ-URC-2027-01-09-7487",
+      "time": 1798704951.9972842
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "7961",
-      "link": "/search/NQZ0901URC1?t=FS17995230001799542800000150NQZURC_c4a9bd9dbfac4b65ffb3eb4db2eeaff3_7539&search_date=30122026&expected_price_uuid=01a2c7fc-c430-8031-2ac8-40920628b60c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YE09JVIbnt6WgFicfAo2uA&expected_price_source=share&expected_price_currency=rub&expected_price=7487",
-      "origin_airport": "NQZ",
-      "destination_airport": "URC",
-      "departure_at": "2027-01-09T19:30:00+06:00",
-      "airline": "FS",
-      "destination": "URC",
-      "origin": "NQZ",
-      "price": 7487,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 150,
-      "duration_to": 150,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21
-    },
     {
       "flight_number": "5225",
       "link": "/search/OVB1901SHA1?t=S718003249001800411300001380OVBIKTPVG_183227dc4041bf1ade9bea925cac3d7a_15273&search_date=30122026&expected_price_uuid=01a2c883-9dc4-8030-ecdb-5fc9735518a7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Ha_ENz4HhTuzEQxUyElKpA&expected_price_source=share&expected_price_currency=rub&expected_price=15273",
@@ -1102,9 +1080,10 @@
     671379,
     7076237,
     5672641,
-    4984262
+    4984262,
+    1866602
   ],
   "queue_total": 13,
   "vk_date": "2026-12-31",
-  "vk_done": 2
+  "vk_done": 3
 }
