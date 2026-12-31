@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-AYT-2027-01-13-7038",
-      "time": 1798097466.8356442
-    },
-    {
       "id": "KZN-IST-2027-01-11-5687",
       "time": 1798099288.9783828
     },
@@ -403,27 +399,13 @@
     {
       "id": "EVN-IST-2027-01-12-5134",
       "time": 1798700485.657415
+    },
+    {
+      "id": "MRV-IST-2027-01-27-7836",
+      "time": 1798702286.6330938
     }
   ],
   "queue": [
-    {
-      "flight_number": "6073",
-      "link": "/search/MRV0901IST1?t=A417994873001799498400000185MRVIST_ffd6f9905cd50a9b844a7ad7f8319ca3_7836&search_date=31122026&expected_price_uuid=01a2ca37-61b0-8030-658d-dbdd39ef1afb&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=yD_I31_tIQ58_sXrY5tN1Q&expected_price_source=share&expected_price_currency=rub&expected_price=7836",
-      "origin_airport": "MRV",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-09T09:35:00+03:00",
-      "airline": "A4",
-      "destination": "IST",
-      "origin": "MRV",
-      "price": 7836,
-      "gate": "Азимут",
-      "return_transfers": 0,
-      "duration": 185,
-      "duration_to": 185,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 14.875938697318007
-    },
     {
       "flight_number": "973",
       "link": "/search/KZN1301IST1?t=DP17998350001799853300000305KZNIST_986673571242bc896828587bdb637491_5621&search_date=31122026&expected_price_uuid=01a2caae-fef7-8030-2c7f-49793d90fc26&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=LBfPZHIY_SzzKtAdbayuVg&expected_price_source=share&expected_price_currency=rub&expected_price=5621",
@@ -1335,9 +1317,10 @@
     4580844,
     618975,
     3993013,
-    9939681
+    9939681,
+    583732
   ],
   "vk_date": "2026-12-31",
-  "vk_done": 1,
+  "vk_done": 2,
   "queue_total": 15
 }
