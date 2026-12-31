@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-SGN-2027-01-12-24344",
-      "time": 1798098038.2779143
-    },
-    {
       "id": "IKT-HAN-2027-01-21-19092",
       "time": 1798099838.583369
     },
@@ -359,27 +355,13 @@
     {
       "id": "VVO-HAN-2027-01-26-17453",
       "time": 1798701045.238087
+    },
+    {
+      "id": "ALA-PQC-2027-01-19-24981",
+      "time": 1798702843.9232733
     }
   ],
   "queue": [
-    {
-      "flight_number": "865",
-      "link": "/search/ALA1901PQC1?t=XJ18003180001800360300000585ALADMKPQC_71385ccbb3561ddc7bbad13c0946f85b_24981&search_date=30122026&expected_price_uuid=01a2c85a-d46b-8030-ea30-2714351618c2&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ERlWg2WewHgxRLHvUwYaAw&expected_price_source=share&expected_price_currency=rub&expected_price=24981",
-      "origin_airport": "ALA",
-      "destination_airport": "PQC",
-      "departure_at": "2027-01-19T00:20:00+06:00",
-      "airline": "XJ",
-      "destination": "PQC",
-      "origin": "ALA",
-      "price": 24981,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 585,
-      "duration_to": 485,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 7.102906403940887
-    },
     {
       "flight_number": "5430",
       "link": "/search/KHV2601HAN1?t=VJ18010077001801101900001750KHVPKXHAN_87b21744782cfb45d9d2acac7b1ec894_18130&search_date=30122026&expected_price_uuid=01a2c4b9-981d-8031-27b4-6788aa50369b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LG3WHOukBC1MlNJ2OzRSLQ&expected_price_source=share&expected_price_currency=rub&expected_price=18351",
@@ -894,7 +876,8 @@
     2484187,
     7154933,
     4746688,
-    1671353
+    1671353,
+    3058764
   ],
   "queue_total": 13
 }
