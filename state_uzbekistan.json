@@ -363,28 +363,13 @@
     {
       "id": "SKD-MOW-2027-01-01-4580",
       "time": 1798714534.697284
+    },
+    {
+      "id": "TAS-LED-2027-01-01-4938",
+      "time": 1798716333.6670105
     }
   ],
   "queue": [
-    {
-      "flight_number": "742",
-      "link": "/search/TAS0101LED1?t=DP17987718001798808700000735TASVKOLED_e941866a598e13d274faccdadd102137_6804&search_date=31122026&expected_price_uuid=01a2cabc-3cc0-8030-e1f9-dee6f3635f50&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=uPMYiaS1lVvPvpnzlcaO1g&expected_price_source=share&expected_price_currency=rub&expected_price=6804",
-      "origin_airport": "TAS",
-      "destination_airport": "LED",
-      "departure_at": "2027-01-01T02:50:00+05:00",
-      "airline": "DP",
-      "destination": "LED",
-      "origin": "TAS",
-      "price": 6804,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 735,
-      "duration_to": 360,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "2612",
       "link": "/search/NMA3112MOW1?t=U617987283001798737600000275NMADME_c0b5dfc04cb23f896924b7981335d00e_7776&search_date=31122026&expected_price_uuid=01a2ca9e-a219-8031-2df7-b9678261a65c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=j0dGH2HSzWVNsl-JSdSFJw&expected_price_source=share&expected_price_currency=rub&expected_price=7776",
@@ -616,6 +601,7 @@
     196510,
     198608,
     3571154,
-    183661
+    183661,
+    2612663
   ]
 }
