@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-IST-2027-01-11-5687",
-      "time": 1798099288.9783828
-    },
-    {
       "id": "MRV-IST-2027-01-19-8048",
       "time": 1798101085.3185973
     },
@@ -407,45 +403,13 @@
     {
       "id": "KZN-IST-2027-01-11-5661",
       "time": 1798704079.713621
+    },
+    {
+      "id": "AER-IST-2027-01-07-6300",
+      "time": 1798705866.6614935
     }
   ],
   "queue": [
-    {
-      "flight_number": "118",
-      "link": "/search/LED2501IST1?t=2S18008880001800902100000235LEDIST_5565cee08c71866ad833c93cf94145db_7880&search_date=31122026&expected_price_uuid=01a2ca5b-0f38-8030-6626-3ce9702b725a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jCpl3tL4zjOfnXFjwARWEw&expected_price_source=share&expected_price_currency=rub&expected_price=7880",
-      "origin_airport": "LED",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-25T14:40:00+03:00",
-      "airline": "2S",
-      "destination": "IST",
-      "origin": "LED",
-      "price": 7880,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 235,
-      "duration_to": 235,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 20.497457675103334
-    },
-    {
-      "flight_number": "5069",
-      "link": "/search/AER0801IST1?t=A417994258001799433900000135AERIST_222a5cb938789f725e2cd1276022f05a_6300&search_date=31122026&expected_price_uuid=01a2ca5b-23b4-8030-681b-a3e0ed214707&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Zbp6beeGIP11mwTO3C8ZEg&expected_price_source=share&expected_price_currency=rub&expected_price=6300",
-      "origin_airport": "AER",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-08T16:30:00+03:00",
-      "airline": "A4",
-      "destination": "IST",
-      "origin": "AER",
-      "price": 6300,
-      "gate": "Азимут",
-      "return_transfers": 0,
-      "duration": 135,
-      "duration_to": 135,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 14.466573617952928
-    },
     {
       "flight_number": "6109",
       "link": "/search/MRV2401AYT1?t=A418008022001800865200001050MRVAERAYT_20b6d20b74ae64bbd422803cd94d4eb2_10060&search_date=31122026&expected_price_uuid=01a2c972-a355-8031-2bc7-3fd83381822e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xIGsehZo-y61n3mpr8owuA&expected_price_source=share&expected_price_currency=rub&expected_price=10060",
@@ -1305,9 +1269,10 @@
     3993013,
     9939681,
     583732,
-    3763845
+    3763845,
+    296212
   ],
   "vk_date": "2026-12-31",
-  "vk_done": 2,
+  "vk_done": 3,
   "queue_total": 15
 }
