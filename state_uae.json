@@ -339,29 +339,13 @@
     {
       "id": "DXB-TAS-2027-01-01-10053",
       "time": 1798716942.6808896
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "830",
-      "link": "/search/AUH3112TAS1?t=EY17987496001798765800000210AUHTAS_7fbe146279e399fc7328fe1c205c600f_12679&search_date=30122026&expected_price_uuid=01a2c6bc-eb0f-8031-23cd-2129153b4909&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0Naj7sTp8Egm1CXJEH9ioA&expected_price_source=share&expected_price_currency=rub&expected_price=12756",
-      "origin_airport": "AUH",
-      "destination_airport": "TAS",
-      "departure_at": "2026-12-31T20:40:00+04:00",
-      "airline": "EY",
-      "destination": "TAS",
-      "origin": "AUH",
-      "price": 12756,
-      "gate": "Kiwi.com",
-      "return_transfers": 0,
-      "duration": 210,
-      "duration_to": 210,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "AUH-TAS-2026-12-31-12991",
+      "time": 1798718739.6278307
     }
   ],
+  "queue": [],
   "queue_date": "2026-12-31",
   "queue_total": 13
 }
