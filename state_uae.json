@@ -339,27 +339,13 @@
     {
       "id": "MSQ-DXB-2027-01-14-10310",
       "time": 1798702541.0283635
+    },
+    {
+      "id": "KZN-DXB-2027-01-16-9186",
+      "time": 1798704334.6622958
     }
   ],
   "queue": [
-    {
-      "flight_number": "5844",
-      "link": "/search/KZN1601DXB1?t=DP18001389001800193500000850KZNSVOVKODWC_8f427b223f241f13eab9097e35dd25e1_9186&search_date=31122026&expected_price_uuid=01a2c9c3-ee14-8040-a666-9ee5276df0e4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=0kjeZxB871-BqMT2f987Vg&expected_price_source=share&expected_price_currency=rub&expected_price=9186",
-      "origin_airport": "KZN",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-16T22:35:00+03:00",
-      "airline": "DP",
-      "destination": "DXB",
-      "origin": "KZN",
-      "price": 9186,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 850,
-      "duration_to": 505,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.654849480021893
-    },
     {
       "flight_number": "406",
       "link": "/search/SVX1701DXB1?t=DP18001650001800203700000705SVXVKODWC_74ac3cbd98e046c2ff1fdffc29e4bd5c_11135&search_date=31122026&expected_price_uuid=01a2ca36-4709-8030-2c4a-5e385c03bb31&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=v55MDa5jtlUEyfN5u08PLg&expected_price_source=share&expected_price_currency=rub&expected_price=11135",
