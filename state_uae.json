@@ -339,27 +339,13 @@
     {
       "id": "LED-DXB-2027-01-16-9636",
       "time": 1798698937.6474519
+    },
+    {
+      "id": "KRR-DXB-2027-01-08-8933",
+      "time": 1798700737.654424
     }
   ],
   "queue": [
-    {
-      "flight_number": "3087",
-      "link": "/search/KRR0801DXB1?t=A417994402001799458200000240KRRDWC_858cdffc1c73566f156dbd0ce99e9220_8933&search_date=31122026&expected_price_uuid=01a2cab1-9033-8031-6c56-dbf4cec086f7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=mIsgLlEOWjDpnMUo0pZTyw&expected_price_source=share&expected_price_currency=rub&expected_price=8933",
-      "origin_airport": "KRR",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-08T20:30:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "KRR",
-      "price": 8933,
-      "gate": "Азимут",
-      "return_transfers": 0,
-      "duration": 240,
-      "duration_to": 240,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 9.044444444444444
-    },
     {
       "flight_number": "968",
       "link": "/search/MSQ1201DXB1?t=UT17997885001799852400001005MSQVKODWC_4cfe362348ca2afe1021e3fa50bae412_10310&search_date=31122026&expected_price_uuid=01a2ca2c-1be3-8030-6af5-7db670f1d342&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Em6yhwigOGo5CUqHPW-xSQ&expected_price_source=share&expected_price_currency=rub&expected_price=10310",
