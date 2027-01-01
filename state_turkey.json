@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-MOW-2026-12-26-4870",
-      "time": 1798198267.4495685
-    },
-    {
-      "id": "AYT-LED-2026-12-26-6684",
-      "time": 1798200079.5725083
-    },
-    {
       "id": "IST-BAK-2027-01-17-6455",
       "time": 1798201868.687308
     },
@@ -403,28 +395,13 @@
     {
       "id": "AYT-MOW-2027-01-02-5167",
       "time": 1798803063.0088277
+    },
+    {
+      "id": "IST-BAK-2027-01-30-6417",
+      "time": 1798804876.7528872
     }
   ],
   "queue": [
-    {
-      "flight_number": "2430",
-      "link": "/search/IST3001BAK1?t=W618013029001801349400000715ISTBUDGYD_b72e497807b06cbf70afc47d94109a34_6417&search_date=31122026&expected_price_uuid=01a2ccd5-439b-8031-6e08-59f011d906d8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SpRu41djmGHZKJpSY0VpSQ&expected_price_source=share&expected_price_currency=rub&expected_price=6417",
-      "origin_airport": "IST",
-      "destination_airport": "GYD",
-      "departure_at": "2027-01-30T09:55:00+03:00",
-      "airline": "W6",
-      "destination": "BAK",
-      "origin": "IST",
-      "price": 6417,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 715,
-      "duration_to": 340,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "26",
       "link": "/search/AYT2501LED1?t=J218008748001800923400000810AYTGYDLED_2e2a4c8b28295cd9a1b5621bb4672c82_9900&search_date=01012027&expected_price_uuid=01a2cec7-5b0f-8031-2802-fd66a986c11d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cf5Dzrz5oPI-gwtfFX7lHA&expected_price_source=share&expected_price_currency=rub&expected_price=9900",
@@ -1194,9 +1171,10 @@
     3995630,
     4766065,
     200407,
-    5108077
+    5108077,
+    92689
   ],
   "vk_date": "2027-01-01",
-  "vk_done": 4,
+  "vk_done": 5,
   "queue_total": 15
 }
