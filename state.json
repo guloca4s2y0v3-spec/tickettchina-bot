@@ -335,28 +335,14 @@
     {
       "id": "KHV-HRB-2027-01-15-7420",
       "time": 1798796749.0646322
+    },
+    {
+      "id": "LED-SHA-2027-01-14-18128",
+      "time": 1798798550.2673008
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "5006",
-      "link": "/search/LED1401SHA1?t=S717999442001800070500001805LEDOVBPVG_9ed7064980e837f81db77def92dc83c2_18128&search_date=01012027&expected_price_uuid=01a2cf06-2162-8031-6d9a-7babaf4ca3ce&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xwiXRsIe-Xu2ZdLu5qHv0w&expected_price_source=share&expected_price_currency=rub&expected_price=18128",
-      "origin_airport": "LED",
-      "destination_airport": "PVG",
-      "departure_at": "2027-01-14T16:30:00+03:00",
-      "airline": "S7",
-      "destination": "SHA",
-      "origin": "LED",
-      "price": 18128,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 1805,
-      "duration_to": 615,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 21
-    },
     {
       "flight_number": "776",
       "link": "/search/BJS2101MOW1?t=U618005289001800560400000825PKXSVXDME_7095e2abc892b845683475c9889d227f_6383&search_date=01012027&expected_price_uuid=01a2cfda-b8b1-8030-a64e-5e586fe61202&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=PLkCerfMtjJDSalUJaUqlQ&expected_price_source=share&expected_price_currency=rub&expected_price=6383",
@@ -1025,7 +1011,8 @@
     1839587,
     2203720,
     1319933,
-    5208890
+    5208890,
+    3093099
   ],
   "queue_total": 13,
   "vk_date": "2027-01-01",
