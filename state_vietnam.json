@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-HAN-2027-01-14-26590",
-      "time": 1798188056.543349
-    },
-    {
       "id": "NQZ-PQC-2027-01-08-29665",
       "time": 1798189837.0678995
     },
@@ -363,63 +359,13 @@
     {
       "id": "OVB-HAN-2027-01-14-26268",
       "time": 1798792834.4556696
+    },
+    {
+      "id": "SVX-NHA-2027-01-04-55491",
+      "time": 1798794636.4891741
     }
   ],
   "queue": [
-    {
-      "flight_number": "5338",
-      "link": "/search/NQZ1301PQC1?t=VSV17998002001799834400000450NQZPQC_177c3f9886642618f1efbe1668b445cd_30247&search_date=31122026&expected_price_uuid=01a2cc94-78b2-8030-adae-543942267cb0&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=UyIwzC-MRUAt9YdBho6K4g&expected_price_source=share&expected_price_currency=rub&expected_price=30248",
-      "origin_airport": "NQZ",
-      "destination_airport": "PQC",
-      "departure_at": "2027-01-13T00:30:00+06:00",
-      "airline": "DV",
-      "destination": "PQC",
-      "origin": "NQZ",
-      "price": 30248,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 450,
-      "duration_to": 450,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.308505747126437
-    },
-    {
-      "flight_number": "2961",
-      "link": "/search/SVX0501PQC1?t=HY17991864001799303100001825SVXTASPQC_6dc3c702240c781454bf8a1bf775f6d4_51791&search_date=01012027&expected_price_uuid=01a2cfc2-8e78-8030-6218-371c98ec30bd&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KZk0PIR_pGl796d_6msygg&expected_price_source=share&expected_price_currency=rub&expected_price=51791",
-      "origin_airport": "SVX",
-      "destination_airport": "PQC",
-      "departure_at": "2027-01-05T22:00:00+05:00",
-      "airline": "U6",
-      "destination": "PQC",
-      "origin": "SVX",
-      "price": 51791,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1825,
-      "duration_to": 590,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
-    {
-      "flight_number": "105",
-      "link": "/search/SVX0401NHA1?t=VJ17990616001799127300000975SVXUFACXR_183bbd718b02df48724f94770546dd0f_55491&search_date=31122026&expected_price_uuid=01a2cd1d-2e9f-8030-ac21-8e7a54b76eeb&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y0Qs3PdvQ8P9vIwIljZCOA&expected_price_source=share&expected_price_currency=rub&expected_price=55492",
-      "origin_airport": "SVX",
-      "destination_airport": "CXR",
-      "departure_at": "2027-01-04T11:20:00+05:00",
-      "airline": "UT",
-      "destination": "NHA",
-      "origin": "SVX",
-      "price": 55492,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 975,
-      "duration_to": 660,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 4.626666666666667
-    },
     {
       "flight_number": "5315",
       "link": "/search/PQC0101ALA1?t=DV17988354001798854000000430PQCALA_377d8114ff6306564f905cd36401f44c_6342&search_date=31122026&expected_price_uuid=01a2cdac-d224-8031-288a-7870a6d7b8f2&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=HIQr-IBI6lvc7rZpUTUv_w&expected_price_source=share&expected_price_currency=rub&expected_price=6342",
@@ -860,7 +806,8 @@
     1888213,
     8088588,
     5000014,
-    6924909
+    6924909,
+    2777858
   ],
   "queue_total": 13
 }
