@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-MOW-2026-12-30-3219",
-      "time": 1798196133.193533
-    },
-    {
       "id": "TAS-LED-2026-12-27-4718",
       "time": 1798197930.730248
     },
@@ -367,28 +363,13 @@
     {
       "id": "SKD-MOW-2027-01-02-8684",
       "time": 1798800928.1932425
+    },
+    {
+      "id": "TAS-LED-2027-01-01-9091",
+      "time": 1798802726.608906
     }
   ],
   "queue": [
-    {
-      "flight_number": "403",
-      "link": "/search/TAS0101LED1?t=C617988318001798852200000460TASSVOLED_da8d0ba1af0626b726288d6c2682bba9_9091&search_date=01012027&expected_price_uuid=01a2cfec-09f5-8030-ad01-49685a562c74&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zhvrQ7u0LSFauOIMHr0tKw&expected_price_source=share&expected_price_currency=rub&expected_price=9091",
-      "origin_airport": "TAS",
-      "destination_airport": "LED",
-      "departure_at": "2027-01-01T19:30:00+05:00",
-      "airline": "C6",
-      "destination": "LED",
-      "origin": "TAS",
-      "price": 9091,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 460,
-      "duration_to": 375,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "502",
       "link": "/search/NMA0101MOW1?t=C617988216001798841100000445NMATASSVO_ac99db9503409815386b0a228e30d81c_12330&search_date=01012027&expected_price_uuid=01a2cfe1-16a8-8031-688b-adf2368d85df&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BznAOZOpQwb7VZ1QUsQhHw&expected_price_source=share&expected_price_currency=rub&expected_price=12330",
@@ -633,6 +614,7 @@
     4762844,
     198630,
     179284,
-    3872942
+    3872942,
+    4805301
   ]
 }
