@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BSZ-SHJ-2027-01-13-7122",
-      "time": 1798178841.0545282
-    },
-    {
       "id": "MOW-DXB-2027-01-09-8334",
       "time": 1798180534.7052789
     },
@@ -343,27 +339,13 @@
     {
       "id": "MOW-DXB-2027-01-20-7457",
       "time": 1798783607.2509208
+    },
+    {
+      "id": "KRR-DXB-2027-01-15-10285",
+      "time": 1798785329.0439582
     }
   ],
   "queue": [
-    {
-      "flight_number": "3087",
-      "link": "/search/KRR1501DXB1?t=A418000405001800060300000270KRRDWC_89c76fd31dc15192750e202ea7e2c1a9_10285&search_date=01012027&expected_price_uuid=01a2cfd9-e7dc-8030-a21e-7cb3024ab232&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=etgFvaht9B_gsT0K-ThylA&expected_price_source=share&expected_price_currency=rub&expected_price=10285",
-      "origin_airport": "KRR",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-15T19:15:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "KRR",
-      "price": 10285,
-      "gate": "Азимут",
-      "return_transfers": 0,
-      "duration": 270,
-      "duration_to": 270,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 8.967739463601532
-    },
     {
       "flight_number": "6287",
       "link": "/search/MRV0901DXB1?t=A417994555001799474400000255MRVDWC_90b294f5c550f3935bb295dbc7fa680b_9481&search_date=01012027&expected_price_uuid=01a2cfd3-30b5-8030-e1ef-4cbb3ff61441&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g2gqTPj8Xx08zSqqoqia8g&expected_price_source=share&expected_price_currency=rub&expected_price=9481",
