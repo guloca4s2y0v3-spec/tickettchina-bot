@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-FEG-2027-01-23-7883",
-      "time": 1798190731.9583397
-    },
-    {
       "id": "SVX-FEG-2027-01-21-12050",
       "time": 1798192534.7045856
     },
@@ -367,27 +363,13 @@
     {
       "id": "SVX-FEG-2027-01-29-11591",
       "time": 1798795528.4617324
+    },
+    {
+      "id": "LED-UGC-2027-01-13-13298",
+      "time": 1798797330.630435
     }
   ],
   "queue": [
-    {
-      "flight_number": "204",
-      "link": "/search/LED1301UGC1?t=U617998590001799932800001110LEDVKOZIAUGC_af7b9a7952f9b3d0ea3f6621319e5f1a_13298&search_date=01012027&expected_price_uuid=01a2cfe9-8316-8030-ef34-fcec0a25ea81&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=PxIb8iUH0S2g1lt1zgem8Q&expected_price_source=share&expected_price_currency=rub&expected_price=13298",
-      "origin_airport": "LED",
-      "destination_airport": "UGC",
-      "departure_at": "2027-01-13T16:50:00+03:00",
-      "airline": "DP",
-      "destination": "UGC",
-      "origin": "LED",
-      "price": 13298,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1110,
-      "duration_to": 310,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 17.782361934072085
-    },
     {
       "flight_number": "403",
       "link": "/search/TAS0101MOW1?t=C617988318001798841100000275TASSVO_ce0ae84062aa30d139dc2d113dc23178_4981&search_date=01012027&expected_price_uuid=01a2cfeb-9465-8031-288d-c07987f67b7b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mt-Zh48Pb1GTUKpu_N7Z2g&expected_price_source=share&expected_price_currency=rub&expected_price=4981",
@@ -686,6 +668,7 @@
     198645,
     196881,
     4579339,
-    4762844
+    4762844,
+    198630
   ]
 }
