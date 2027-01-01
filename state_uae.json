@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-DXB-2027-01-09-8334",
-      "time": 1798180534.7052789
-    },
-    {
-      "id": "AER-DXB-2027-01-19-8487",
-      "time": 1798182339.4271982
-    },
-    {
       "id": "TBS-SHJ-2027-01-19-8180",
       "time": 1798184138.145094
     },
@@ -343,27 +335,13 @@
     {
       "id": "KRR-DXB-2027-01-15-10285",
       "time": 1798785329.0439582
+    },
+    {
+      "id": "MRV-DXB-2027-01-09-9481",
+      "time": 1798787145.4890501
     }
   ],
   "queue": [
-    {
-      "flight_number": "6287",
-      "link": "/search/MRV0901DXB1?t=A417994555001799474400000255MRVDWC_90b294f5c550f3935bb295dbc7fa680b_9481&search_date=01012027&expected_price_uuid=01a2cfd3-30b5-8030-e1ef-4cbb3ff61441&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g2gqTPj8Xx08zSqqoqia8g&expected_price_source=share&expected_price_currency=rub&expected_price=9481",
-      "origin_airport": "MRV",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-09T00:45:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "MRV",
-      "price": 9481,
-      "gate": "Азимут",
-      "return_transfers": 0,
-      "duration": 255,
-      "duration_to": 255,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.11954022988506
-    },
     {
       "flight_number": "968",
       "link": "/search/MSQ1401DXB1?t=UT17999634001800025200000970MSQVKODWC_6c09c3154a9a5762b3acc7f3c784c172_10365&search_date=01012027&expected_price_uuid=01a2cfcf-8934-8030-2716-c2f31582038d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9ASXRlkxnhjVwYTYfm2ETg&expected_price_source=share&expected_price_currency=rub&expected_price=10365",
