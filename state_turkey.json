@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "IST-MOW-2026-12-28-3010",
-      "time": 1798196481.6336904
-    },
-    {
       "id": "AYT-MOW-2026-12-26-4870",
       "time": 1798198267.4495685
     },
@@ -403,28 +399,13 @@
     {
       "id": "IST-MOW-2027-01-01-5606",
       "time": 1798801272.5118062
+    },
+    {
+      "id": "AYT-MOW-2027-01-02-5167",
+      "time": 1798803063.0088277
     }
   ],
   "queue": [
-    {
-      "flight_number": "2200",
-      "link": "/search/AYT0201MOW1?t=6K17989200001798936800000280AYTVKO_ded727c0f33cbe0b3e303654171f36f1_5167&search_date=01012027&expected_price_uuid=01a2cfd0-9a98-8030-6e77-0305d4d9a3b3&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=o6AHzNeXey5nu43l1TrxLA&expected_price_source=share&expected_price_currency=rub&expected_price=5167",
-      "origin_airport": "AYT",
-      "destination_airport": "VKO",
-      "departure_at": "2027-01-02T20:00:00+03:00",
-      "airline": "6K",
-      "destination": "MOW",
-      "origin": "AYT",
-      "price": 5167,
-      "gate": "Nebo.Travel",
-      "return_transfers": 0,
-      "duration": 280,
-      "duration_to": 280,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "2430",
       "link": "/search/IST3001BAK1?t=W618013029001801349400000715ISTBUDGYD_b72e497807b06cbf70afc47d94109a34_6417&search_date=31122026&expected_price_uuid=01a2ccd5-439b-8031-6e08-59f011d906d8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SpRu41djmGHZKJpSY0VpSQ&expected_price_source=share&expected_price_currency=rub&expected_price=6417",
@@ -1212,7 +1193,8 @@
     2708323,
     3995630,
     4766065,
-    200407
+    200407,
+    5108077
   ],
   "vk_date": "2027-01-01",
   "vk_done": 4,
