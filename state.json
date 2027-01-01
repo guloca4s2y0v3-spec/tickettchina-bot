@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "BJS-VVO-2027-01-03-6130",
-      "time": 1798197353.1448722
-    },
-    {
       "id": "BJS-MOW-2026-12-26-5999",
       "time": 1798199150.2283745
     },
@@ -339,30 +335,14 @@
     {
       "id": "BJS-VVO-2027-01-03-6890",
       "time": 1798802147.793043
+    },
+    {
+      "id": "SHA-MOW-2027-01-02-20653",
+      "time": 1798803945.519445
     }
   ],
   "last_run": "2026-10-27",
-  "queue": [
-    {
-      "flight_number": "6326",
-      "link": "/search/SHA2201MOW1?t=S718005880001800644400001240PVGIKTDME_f776196cb9dd8f00cbdf157ef7516b77_22642&search_date=01012027&expected_price_uuid=01a2cfb3-7697-8030-ed2d-235fb6126e14&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Q361JalK2qfPBBFAL5-zqQ&expected_price_source=share&expected_price_currency=rub&expected_price=22642",
-      "origin_airport": "PVG",
-      "destination_airport": "DME",
-      "departure_at": "2027-01-22T03:20:00+08:00",
-      "airline": "S7",
-      "destination": "MOW",
-      "origin": "SHA",
-      "price": 22642,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 1240,
-      "duration_to": 675,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22,
-      "reverse": true
-    }
-  ],
+  "queue": [],
   "queue_date": "2027-01-01",
   "used_photos": [
     409047,
@@ -976,7 +956,8 @@
     5208890,
     3093099,
     6768714,
-    5298452
+    5298452,
+    1467984
   ],
   "queue_total": 13,
   "vk_date": "2027-01-01",
