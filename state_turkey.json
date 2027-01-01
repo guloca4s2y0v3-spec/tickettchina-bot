@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AER-IST-2026-12-25-6916",
-      "time": 1798183869.3015015
-    },
-    {
       "id": "EVN-IST-2027-01-17-5530",
       "time": 1798185680.682631
     },
@@ -403,27 +399,13 @@
     {
       "id": "MOW-IST-2027-01-12-6375",
       "time": 1798788663.1808732
+    },
+    {
+      "id": "EVN-IST-2027-01-23-5293",
+      "time": 1798790474.636158
     }
   ],
   "queue": [
-    {
-      "flight_number": "3242",
-      "link": "/search/EVN2301IST1?t=W618007059001800727500000420EVNOTPIST_dc417272d45e8b34f28bcfa32e09ca04_5293&search_date=31122026&expected_price_uuid=01a2ce78-93c6-8030-2e83-9c6db571ccd2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5m6r7zF3KU_MTF5veu934w&expected_price_source=share&expected_price_currency=rub&expected_price=5293",
-      "origin_airport": "EVN",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-23T12:05:00+04:00",
-      "airline": "W6",
-      "destination": "IST",
-      "origin": "EVN",
-      "price": 5293,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 420,
-      "duration_to": 265,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.2876628352490425
-    },
     {
       "flight_number": "6069",
       "link": "/search/MRV0701IST1?t=A417993340001799343900000165MRVIST_1dba154d723d6015486c368d01023808_7836&search_date=01012027&expected_price_uuid=01a2cfd3-40c5-8031-2480-1f25f06cd468&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=bc0Rt_PMYI4CY0Ka4Djj0g&expected_price_source=share&expected_price_currency=rub&expected_price=7836",
@@ -1332,7 +1314,8 @@
     2907250,
     2431580,
     2381434,
-    3389192
+    3389192,
+    4836001
   ],
   "vk_date": "2027-01-01",
   "vk_done": 2,
