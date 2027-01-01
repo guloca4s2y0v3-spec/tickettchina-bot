@@ -335,46 +335,14 @@
     {
       "id": "NQZ-URC-2027-01-09-7509",
       "time": 1798785957.5973842
+    },
+    {
+      "id": "SVX-BJS-2027-01-09-14570",
+      "time": 1798787752.3414345
     }
   ],
   "last_run": "2026-10-27",
   "queue": [
-    {
-      "flight_number": "6645",
-      "link": "/search/VVO0701HRB1?t=SU17992983001799296500000090VVOHRB_972accac9e0b38d9b6173181a2e82c90_6621&search_date=01012027&expected_price_uuid=01a2cfdd-76d7-8030-2ecb-acb7db9f0d83&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=7JIfWE8iOpT003ydBFHC1A&expected_price_source=share&expected_price_currency=rub&expected_price=6621",
-      "origin_airport": "VVO",
-      "destination_airport": "HRB",
-      "departure_at": "2027-01-07T05:05:00+10:00",
-      "airline": "FV",
-      "destination": "HRB",
-      "origin": "VVO",
-      "price": 6621,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 90,
-      "duration_to": 90,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 22
-    },
-    {
-      "flight_number": "5020",
-      "link": "/search/SVX0901BJS1?t=S717995293001799643600001725SVXOVBPKX_dbfdc44ee95ac4eb9cab682443b7248f_14570&search_date=01012027&expected_price_uuid=01a2cfa5-5d65-8030-afc0-90afd86e9a59&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Vh0BZ8AIa4SFDmaFz7KzOQ&expected_price_source=share&expected_price_currency=rub&expected_price=14570",
-      "origin_airport": "SVX",
-      "destination_airport": "PKX",
-      "departure_at": "2027-01-09T21:15:00+05:00",
-      "airline": "S7",
-      "destination": "BJS",
-      "origin": "SVX",
-      "price": 14570,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 1725,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22
-    },
     {
       "flight_number": "6311",
       "link": "/search/IKT1301BJS1?t=S717998041001799814900000180IKTPKX_797baf514bcc13d61e766288e50c57d6_7071&search_date=01012027&expected_price_uuid=01a2cfdd-7e6f-8030-eb6e-e22b451faaf1&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=WqKKa6om9fg6lkSbeseDXQ&expected_price_source=share&expected_price_currency=rub&expected_price=7071",
@@ -1145,7 +1113,8 @@
     1845810,
     5959087,
     207381,
-    2546570
+    2546570,
+    7726190
   ],
   "queue_total": 13,
   "vk_date": "2027-01-01",
