@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "DXB-MRV-2026-12-31-11916",
-      "time": 1798196739.0779366
-    },
-    {
       "id": "BSZ-SHJ-2027-01-13-7115",
       "time": 1798265242.5088322
     },
@@ -343,29 +339,13 @@
     {
       "id": "DXB-TAS-2027-01-07-13552",
       "time": 1798801530.0939734
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "830",
-      "link": "/search/AUH2801TAS1?t=EY18011706001801186800000210AUHTAS_6d464978d4cb4d2548fe5ca4319b9002_15624&search_date=01012027&expected_price_uuid=01a2cf25-e6f5-8030-a323-b471c39fac96&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PvPt6Y8VXRtQndFQiQkupA&expected_price_source=share&expected_price_currency=rub&expected_price=15624",
-      "origin_airport": "AUH",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-28T21:10:00+04:00",
-      "airline": "EY",
-      "destination": "TAS",
-      "origin": "AUH",
-      "price": 15624,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 210,
-      "duration_to": 210,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "AUH-TAS-2027-01-28-15624",
+      "time": 1798803332.2426124
     }
   ],
+  "queue": [],
   "queue_date": "2027-01-01",
   "queue_total": 13
 }
