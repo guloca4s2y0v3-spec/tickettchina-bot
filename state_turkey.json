@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-IST-2027-01-11-6362",
-      "time": 1798192879.321943
-    },
-    {
-      "id": "TAS-IST-2027-01-18-12395",
-      "time": 1798194663.856374
-    },
-    {
       "id": "IST-MOW-2026-12-28-3010",
       "time": 1798196481.6336904
     },
@@ -403,27 +395,13 @@
     {
       "id": "BAK-IST-2027-01-20-6366",
       "time": 1798797670.9578094
+    },
+    {
+      "id": "TAS-IST-2027-01-22-12479",
+      "time": 1798799463.8845348
     }
   ],
   "queue": [
-    {
-      "flight_number": "801",
-      "link": "/search/TAS2201IST1?t=PC18005988001800779400003130TASBHKSAW_dd2d389ef39cde8d158148badf9d8f48_12479&search_date=01012027&expected_price_uuid=01a2cfa3-a98e-8030-edd3-4df3ac688578&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0AJu-YRX8UskgFNzdYCsiQ&expected_price_source=share&expected_price_currency=rub&expected_price=12479",
-      "origin_airport": "TAS",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-22T06:20:00+05:00",
-      "airline": "UH",
-      "destination": "IST",
-      "origin": "TAS",
-      "price": 12479,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 3130,
-      "duration_to": 380,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22.994411414982164
-    },
     {
       "flight_number": "994",
       "link": "/search/IST0101MOW1?t=DP17988036001798820700000285ISTVKO_5da17d468586c8503a1979be1999bcc3_3010&search_date=01012027&expected_price_uuid=01a2cfd4-b8b1-8031-69b2-8f122019b924&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ytHYkfy_y5Pk3iN-X0VEWg&expected_price_source=share&expected_price_currency=rub&expected_price=3010",
@@ -1247,9 +1225,10 @@
     1640016,
     2319007,
     2708323,
-    3995630
+    3995630,
+    4766065
   ],
   "vk_date": "2027-01-01",
-  "vk_done": 3,
+  "vk_done": 4,
   "queue_total": 15
 }
