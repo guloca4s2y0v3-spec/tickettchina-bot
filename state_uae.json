@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-DXB-2027-01-18-10649",
-      "time": 1798185935.4885335
-    },
-    {
-      "id": "MRV-DXB-2027-01-16-11442",
-      "time": 1798187740.3405206
-    },
-    {
       "id": "SVX-DXB-2027-01-09-11295",
       "time": 1798189537.7614002
     },
@@ -343,27 +335,13 @@
     {
       "id": "LED-DXB-2027-01-16-9785",
       "time": 1798790729.999235
+    },
+    {
+      "id": "AER-DXB-2027-01-13-12932",
+      "time": 1798792543.2503588
     }
   ],
   "queue": [
-    {
-      "flight_number": "5207",
-      "link": "/search/AER1301DXB1?t=DP17998743001799959200001355AERMCXDWC_a5563cee682e34f11037a839fb517f39_12932&search_date=01012027&expected_price_uuid=01a2cf3a-26d9-8030-a20a-cd30dd2ac938&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=A7knjUHaArtgmOOgH8f0vw&expected_price_source=share&expected_price_currency=rub&expected_price=12932",
-      "origin_airport": "AER",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-13T21:05:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "AER",
-      "price": 12932,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1355,
-      "duration_to": 345,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 10.599961685823756
-    },
     {
       "flight_number": "404",
       "link": "/search/SVX1701AUH1?t=DP18001686001800205500000675SVXVKOAUH_7ce7ca804a0f9370045d4affd5248c26_13473&search_date=31122026&expected_price_uuid=01a2cb59-7c8c-8031-69d5-31a50b63f136&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=cfKTIe3I0QJtBgIS2u5_1w&expected_price_source=share&expected_price_currency=rub&expected_price=13619",
