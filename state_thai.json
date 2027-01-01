@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "HKT-MOW-2026-12-30-12652",
-      "time": 1798195853.4944787
-    },
-    {
-      "id": "HKT-LED-2026-12-29-16557",
-      "time": 1798197651.3762
-    },
-    {
       "id": "BKK-MOW-2026-12-31-16609",
       "time": 1798199453.2659476
     },
@@ -367,28 +359,13 @@
     {
       "id": "HKT-MOW-2027-01-03-18027",
       "time": 1798800644.1475992
+    },
+    {
+      "id": "BKK-MOW-2027-01-01-19510",
+      "time": 1798802471.1023998
     }
   ],
   "queue": [
-    {
-      "flight_number": "0663",
-      "link": "/search/BKK0101MOW1?t=SU17988420001798888800001020BKKIKTSVO_0c3aaa9c3f2b7d751dea34b4133f7acd_19636&search_date=01012027&expected_price_uuid=01a2cfe5-3f18-8031-6fff-66e24896658c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=KMpEUDl60TU4z5WCAD_FjQ&expected_price_source=share&expected_price_currency=rub&expected_price=19636",
-      "origin_airport": "BKK",
-      "destination_airport": "SVO",
-      "departure_at": "2027-01-01T22:20:00+07:00",
-      "airline": "SU",
-      "destination": "MOW",
-      "origin": "BKK",
-      "price": 19636,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1020,
-      "duration_to": 760,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "3932",
       "link": "/search/HKT0101LED1?t=3U17988288001798921200001780HKTTFULED_744dc20d2ccee46d3bc051eb7ede63d4_22509&search_date=01012027&expected_price_uuid=01a2cfd3-c5b7-8031-20d1-46425a76b675&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=00Ju0i7KgVYjFZ7mie2V3w&expected_price_source=share&expected_price_currency=rub&expected_price=22509",
