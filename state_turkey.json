@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "LED-IST-2027-01-14-7924",
-      "time": 1798191068.9043307
-    },
-    {
       "id": "MOW-IST-2027-01-11-6362",
       "time": 1798192879.321943
     },
@@ -403,27 +399,13 @@
     {
       "id": "LED-AYT-2027-01-13-8675",
       "time": 1798795863.878841
+    },
+    {
+      "id": "BAK-IST-2027-01-20-6366",
+      "time": 1798797670.9578094
     }
   ],
   "queue": [
-    {
-      "flight_number": "2366",
-      "link": "/search/BAK1501IST1?t=W618000570001800119400001100GYDBUDIST_b1d62c01843f700ef6f0658507bbe5c9_6294&search_date=31122026&expected_price_uuid=01a2ce31-0a1e-8030-ef08-393b3f80a7b5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cBswWXMKP9tK0y_0Y-XTWQ&expected_price_source=share&expected_price_currency=rub&expected_price=6294",
-      "origin_airport": "GYD",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-15T23:50:00+04:00",
-      "airline": "W6",
-      "destination": "IST",
-      "origin": "BAK",
-      "price": 6294,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1100,
-      "duration_to": 390,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 12.416091954022988
-    },
     {
       "flight_number": "801",
       "link": "/search/TAS2201IST1?t=PC18005988001800779400003130TASBHKSAW_dd2d389ef39cde8d158148badf9d8f48_12479&search_date=01012027&expected_price_uuid=01a2cfa3-a98e-8030-edd3-4df3ac688578&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0AJu-YRX8UskgFNzdYCsiQ&expected_price_source=share&expected_price_currency=rub&expected_price=12479",
@@ -1264,7 +1246,8 @@
     4836001,
     1640016,
     2319007,
-    2708323
+    2708323,
+    3995630
   ],
   "vk_date": "2027-01-01",
   "vk_done": 3,
