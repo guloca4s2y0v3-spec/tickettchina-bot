@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-PQC-2027-01-16-24054",
-      "time": 1798184440.2132728
-    },
-    {
       "id": "IKT-HAN-2027-01-23-18958",
       "time": 1798186237.0716324
     },
@@ -363,27 +359,13 @@
     {
       "id": "ALA-PQC-2027-01-19-25184",
       "time": 1798789232.8203175
+    },
+    {
+      "id": "VVO-SGN-2027-01-16-18655",
+      "time": 1798791034.9251847
     }
   ],
   "queue": [
-    {
-      "flight_number": "5468",
-      "link": "/search/VVO1601SGN1?t=VJ18000594001800155100001775VVOPKXSGN_be06e7d2299b715a981bf1039f4c00a6_18455&search_date=31122026&expected_price_uuid=01a2cb06-41ab-8030-69ca-986618b447b0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=DHj1BfWRLb1d3Q1aeGILhA&expected_price_source=share&expected_price_currency=rub&expected_price=18655",
-      "origin_airport": "VVO",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-16T00:30:00+10:00",
-      "airline": "HZ",
-      "destination": "SGN",
-      "origin": "VVO",
-      "price": 18655,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 1775,
-      "duration_to": 475,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5751",
       "link": "/search/OVB2801HAN1?t=S718011676001801249800001370OVBTFUHAN_81145da43293945d035182da3b44e316_27135&search_date=01012027&expected_price_uuid=01a2cf89-b6a8-8030-6058-dc14557251bd&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pCN0GvNDwO3IBfunNY3YOw&expected_price_source=share&expected_price_currency=rub&expected_price=27135",
@@ -894,7 +876,8 @@
     4705974,
     7186973,
     1888213,
-    8088588
+    8088588,
+    5000014
   ],
   "queue_total": 13
 }
