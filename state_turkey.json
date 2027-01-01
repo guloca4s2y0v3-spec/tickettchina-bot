@@ -399,28 +399,13 @@
     {
       "id": "IST-BAK-2027-01-30-6417",
       "time": 1798804876.7528872
+    },
+    {
+      "id": "AYT-LED-2027-01-02-10075",
+      "time": 1798806660.1611357
     }
   ],
   "queue": [
-    {
-      "flight_number": "26",
-      "link": "/search/AYT2501LED1?t=J218008748001800923400000810AYTGYDLED_2e2a4c8b28295cd9a1b5621bb4672c82_9900&search_date=01012027&expected_price_uuid=01a2cec7-5b0f-8031-2802-fd66a986c11d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cf5Dzrz5oPI-gwtfFX7lHA&expected_price_source=share&expected_price_currency=rub&expected_price=9900",
-      "origin_airport": "AYT",
-      "destination_airport": "LED",
-      "departure_at": "2027-01-25T11:00:00+03:00",
-      "airline": "J2",
-      "destination": "LED",
-      "origin": "AYT",
-      "price": 9900,
-      "gate": "AZAL",
-      "return_transfers": 0,
-      "duration": 810,
-      "duration_to": 425,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "2182",
       "link": "/search/IST1401TAS1?t=XQ17999079001799983200001135SAWADBTAS_2c327239a373825efb729a16840fe512_13261&search_date=01012027&expected_price_uuid=01a2cf16-c0b6-8030-a6e1-2d9528281c89&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Tr8xi9q3nrrgaHxibxfxIA&expected_price_source=share&expected_price_currency=rub&expected_price=13261",
@@ -1172,7 +1157,8 @@
     4766065,
     200407,
     5108077,
-    92689
+    92689,
+    4336616
   ],
   "vk_date": "2027-01-01",
   "vk_done": 5,
