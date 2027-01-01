@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-LED-2026-12-27-4718",
-      "time": 1798197930.730248
-    },
-    {
       "id": "NMA-MOW-2026-12-28-5150",
       "time": 1798199730.748609
     },
@@ -367,28 +363,13 @@
     {
       "id": "TAS-LED-2027-01-01-9091",
       "time": 1798802726.608906
+    },
+    {
+      "id": "NMA-MOW-2027-01-02-12844",
+      "time": 1798804526.5305884
     }
   ],
   "queue": [
-    {
-      "flight_number": "502",
-      "link": "/search/NMA0101MOW1?t=C617988216001798841100000445NMATASSVO_ac99db9503409815386b0a228e30d81c_12330&search_date=01012027&expected_price_uuid=01a2cfe1-16a8-8031-688b-adf2368d85df&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BznAOZOpQwb7VZ1QUsQhHw&expected_price_source=share&expected_price_currency=rub&expected_price=12330",
-      "origin_airport": "NMA",
-      "destination_airport": "SVO",
-      "departure_at": "2027-01-01T16:40:00+05:00",
-      "airline": "UH",
-      "destination": "MOW",
-      "origin": "NMA",
-      "price": 12330,
-      "gate": "Clickavia",
-      "return_transfers": 0,
-      "duration": 445,
-      "duration_to": 335,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "2964",
       "link": "/search/NMA0301SVX1?t=U617989392001798950300000185NMASVX_4e782935391d909927d36b7762d733c8_16001&search_date=01012027&expected_price_uuid=01a2cf9f-be32-8030-eefc-63782d140c9f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g0RdoYEDM9j0QWmSHT21Zw&expected_price_source=share&expected_price_currency=rub&expected_price=16001",
@@ -615,6 +596,7 @@
     198630,
     179284,
     3872942,
-    4805301
+    4805301,
+    2152357
   ]
 }
