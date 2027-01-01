@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "VVO-HAN-2027-01-23-17182",
-      "time": 1798179268.2044003
-    },
-    {
-      "id": "MOW-HAN-2027-01-18-27006",
-      "time": 1798180838.598544
-    },
-    {
       "id": "VVO-SGN-2027-01-24-18207",
       "time": 1798182638.5080228
     },
@@ -363,27 +355,13 @@
     {
       "id": "IKT-HAN-2027-01-09-16593",
       "time": 1798783938.2433548
+    },
+    {
+      "id": "MOW-HAN-2027-01-26-24038",
+      "time": 1798785640.2375047
     }
   ],
   "queue": [
-    {
-      "flight_number": "8028",
-      "link": "/search/MOW2601HAN1?t=CZ18009750001801061100001195SVOCANHAN_22bfb85d6e7afa3279be2748d03f9a7d_24038&search_date=01012027&expected_price_uuid=01a2cfdb-48d9-8031-6e43-cd65efcf93b1&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=oxZpp3hIKc_v6kjR6Ge82g&expected_price_source=share&expected_price_currency=rub&expected_price=24038",
-      "origin_airport": "SVO",
-      "destination_airport": "HAN",
-      "departure_at": "2027-01-26T14:50:00+03:00",
-      "airline": "CZ",
-      "destination": "HAN",
-      "origin": "MOW",
-      "price": 24038,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1195,
-      "duration_to": 690,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5468",
       "link": "/search/VVO1101HAN1?t=VJ17996274001799719500001715VVOPKXHAN_554df6133d83f7c2fe328a920f8e4a1c_17657&search_date=01012027&expected_price_uuid=01a2cf9c-ecaf-8031-2ae8-f4c3adbc5dc3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IgM1abuRJdZohgSbcciV8g&expected_price_source=share&expected_price_currency=rub&expected_price=17657",
@@ -945,7 +923,8 @@
     1569497,
     2155663,
     5187798,
-    4705974
+    4705974,
+    7186973
   ],
   "queue_total": 13
 }
