@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NMA-MOW-2026-12-28-5150",
-      "time": 1798199730.748609
-    },
-    {
       "id": "NMA-SVX-2026-12-29-10745",
       "time": 1798201534.0820284
     },
@@ -367,29 +363,13 @@
     {
       "id": "NMA-MOW-2027-01-02-12844",
       "time": 1798804526.5305884
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "2964",
-      "link": "/search/NMA0301SVX1?t=U617989392001798950300000185NMASVX_4e782935391d909927d36b7762d733c8_16001&search_date=01012027&expected_price_uuid=01a2cf9f-be32-8030-eefc-63782d140c9f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g0RdoYEDM9j0QWmSHT21Zw&expected_price_source=share&expected_price_currency=rub&expected_price=16001",
-      "origin_airport": "NMA",
-      "destination_airport": "SVX",
-      "departure_at": "2027-01-03T01:20:00+05:00",
-      "airline": "U6",
-      "destination": "SVX",
-      "origin": "NMA",
-      "price": 16001,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 185,
-      "duration_to": 185,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
+      "id": "NMA-SVX-2027-01-03-16001",
+      "time": 1798806327.230655
     }
   ],
+  "queue": [],
   "queue_date": "2027-01-01",
   "queue_total": 13,
   "used_photos": [
@@ -597,6 +577,7 @@
     179284,
     3872942,
     4805301,
-    2152357
+    2152357,
+    3423338
   ]
 }
