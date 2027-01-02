@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "AYT-MOW-2026-12-26-4840",
-      "time": 1798284671.2732315
-    },
-    {
       "id": "IST-BAK-2027-01-22-6550",
       "time": 1798286492.6677773
     },
@@ -403,28 +399,13 @@
     {
       "id": "IST-BAK-2027-02-01-5770",
       "time": 1798889469.1222038
+    },
+    {
+      "id": "AYT-MOW-2027-01-02-4961",
+      "time": 1798891284.281975
     }
   ],
   "queue": [
-    {
-      "flight_number": "2200",
-      "link": "/search/AYT0201MOW1?t=6K17989200001798936800000280AYTVKO_ded727c0f33cbe0b3e303654171f36f1_5832&search_date=02012027&expected_price_uuid=01a2d509-641a-8030-e542-cb0013aebc68&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=o6AHzNeXey5nu43l1TrxLA&expected_price_source=share&expected_price_currency=rub&expected_price=5832",
-      "origin_airport": "AYT",
-      "destination_airport": "VKO",
-      "departure_at": "2027-01-02T20:00:00+03:00",
-      "airline": "6K",
-      "destination": "MOW",
-      "origin": "AYT",
-      "price": 5832,
-      "gate": "AviaOperator",
-      "return_transfers": 0,
-      "duration": 280,
-      "duration_to": 280,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "2200",
       "link": "/search/AYT0201LED1?t=6K17989200001799012400001540AYTVKOLED_ba122f8ac58cf5758c41e0b24f1fff15_9914&search_date=02012027&expected_price_uuid=01a2d50a-ee5d-8030-e8f0-c44562ed1301&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qyIoEZiuYgfaK6O48uycEg&expected_price_source=share&expected_price_currency=rub&expected_price=9914",
@@ -1209,9 +1190,10 @@
     2333401,
     4435841,
     4882972,
-    3881184
+    3881184,
+    1450087
   ],
   "vk_date": "2027-01-02",
-  "vk_done": 4,
+  "vk_done": 5,
   "queue_total": 15
 }
