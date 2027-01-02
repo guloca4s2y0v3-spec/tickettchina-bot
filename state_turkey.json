@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "EVN-IST-2027-01-17-5518",
-      "time": 1798272077.5074503
-    },
-    {
-      "id": "MRV-IST-2027-01-19-7880",
-      "time": 1798273867.0175872
-    },
-    {
       "id": "MOW-IST-2027-01-14-6332",
       "time": 1798275678.730765
     },
@@ -403,27 +395,13 @@
     {
       "id": "MOW-IST-2027-01-19-6375",
       "time": 1798876872.2027922
+    },
+    {
+      "id": "LED-IST-2027-01-14-7924",
+      "time": 1798878670.491595
     }
   ],
   "queue": [
-    {
-      "flight_number": "118",
-      "link": "/search/LED1401IST1?t=2S17999376001799951700000235LEDIST_5feb85e5a4077194e5163665ba250509_7924&search_date=02012027&expected_price_uuid=01a2d4fc-a844-8030-2795-f8f0be41f315&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jCpl3tL4zjOfnXFjwARWEw&expected_price_source=share&expected_price_currency=rub&expected_price=7924",
-      "origin_airport": "LED",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-14T14:40:00+03:00",
-      "airline": "2S",
-      "destination": "IST",
-      "origin": "LED",
-      "price": 7924,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 235,
-      "duration_to": 235,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 21.432298850574714
-    },
     {
       "flight_number": "180",
       "link": "/search/BAK2801IST1?t=VF18011154001801123500000195GYDSAW_1fd833c3d646337358f3735286257216_6425&search_date=01012027&expected_price_uuid=01a2d0fa-b3e3-8030-253b-e5c34b53e583&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=6425",
@@ -1330,7 +1308,8 @@
     630386,
     1354362,
     4909527,
-    777151
+    777151,
+    4776084
   ],
   "vk_date": "2027-01-02",
   "vk_done": 2,
