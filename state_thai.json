@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-BKK-2027-01-14-19704",
-      "time": 1798273251.9472914
-    },
-    {
       "id": "OVB-HKT-2027-01-12-24682",
       "time": 1798275048.8491888
     },
@@ -363,27 +359,13 @@
     {
       "id": "MOW-BKK-2027-01-19-23180",
       "time": 1798876270.7942474
+    },
+    {
+      "id": "ALA-BKK-2027-01-19-19953",
+      "time": 1798878065.1216362
     }
   ],
   "queue": [
-    {
-      "flight_number": "865",
-      "link": "/search/ALA1901BKK1?t=XJ18003180001800349500000405ALADMK_55074013a80c3f8c874f01aa521daf97_19953&search_date=02012027&expected_price_uuid=01a2d516-471e-8030-6c22-423a79d2444e&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-wrJLJk0Vpw6i7QVq93KUw&expected_price_source=share&expected_price_currency=rub&expected_price=19953",
-      "origin_airport": "ALA",
-      "destination_airport": "DMK",
-      "departure_at": "2027-01-19T00:20:00+06:00",
-      "airline": "XJ",
-      "destination": "BKK",
-      "origin": "ALA",
-      "price": 19953,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 405,
-      "duration_to": 405,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.450191570881226
-    },
     {
       "flight_number": "446",
       "link": "/search/OVB2501BKK1?t=C618008439001800945600001695OVBTASBKK_d19ab35527142a8b2b9ff5984315cd1d_24145&search_date=02012027&expected_price_uuid=01a2d510-33cd-8030-24d8-6d5d34bdfbec&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7qgWtT0OH3oHEQOKMEVmAg&expected_price_source=share&expected_price_currency=rub&expected_price=24145",
