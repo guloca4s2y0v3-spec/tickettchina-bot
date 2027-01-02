@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-BKK-2027-01-21-19464",
-      "time": 1798269665.2948778
-    },
-    {
-      "id": "MOW-BKK-2027-01-22-23872",
-      "time": 1798271456.5441523
-    },
-    {
       "id": "ALA-BKK-2027-01-14-19704",
       "time": 1798273251.9472914
     },
@@ -367,27 +359,13 @@
     {
       "id": "ALA-KBV-2027-01-26-19940",
       "time": 1798874447.6840374
+    },
+    {
+      "id": "MOW-BKK-2027-01-19-23180",
+      "time": 1798876270.7942474
     }
   ],
   "queue": [
-    {
-      "flight_number": "7942",
-      "link": "/search/MOW1901BKK1?t=GS18003768001800441900000845SVOCKGBKK_ecbfa71e711496fae8c89b1b47f47805_23180&search_date=02012027&expected_price_uuid=01a2d510-b440-8030-26ab-89bdda3f152e&static_fare_key=TY%7CP1%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=YdhVlrVKu-qrogNNbYQJCA&expected_price_source=share&expected_price_currency=rub&expected_price=23180",
-      "origin_airport": "SVO",
-      "destination_airport": "BKK",
-      "departure_at": "2027-01-19T16:40:00+03:00",
-      "airline": "GS",
-      "destination": "BKK",
-      "origin": "MOW",
-      "price": 23180,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 845,
-      "duration_to": 705,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.510919540229885
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA1901BKK1?t=XJ18003180001800349500000405ALADMK_55074013a80c3f8c874f01aa521daf97_19953&search_date=02012027&expected_price_uuid=01a2d516-471e-8030-6c22-423a79d2444e&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-wrJLJk0Vpw6i7QVq93KUw&expected_price_source=share&expected_price_currency=rub&expected_price=19953",
