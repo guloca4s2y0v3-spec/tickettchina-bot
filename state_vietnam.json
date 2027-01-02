@@ -351,28 +351,13 @@
     {
       "id": "NHA-MOW-2027-01-04-29522",
       "time": 1798886442.5083833
+    },
+    {
+      "id": "PQC-MOW-2027-01-04-22386",
+      "time": 1798888241.8105736
     }
   ],
   "queue": [
-    {
-      "flight_number": "6853",
-      "link": "/search/PQC0401MOW1?t=VJ17990571001799105100001040PQCKZNSVO_ddc5b5ffef2f4ceea35beb676a555cc6_29531&search_date=02012027&expected_price_uuid=01a2d518-5e40-8030-aa62-2af7e2c84c67&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ButZkC-4gBFSKAU2Uvvzog&expected_price_source=share&expected_price_currency=rub&expected_price=29531",
-      "origin_airport": "PQC",
-      "destination_airport": "SVO",
-      "departure_at": "2027-01-04T10:05:00+07:00",
-      "airline": "VJ",
-      "destination": "MOW",
-      "origin": "PQC",
-      "price": 29531,
-      "gate": "Aviakassa",
-      "return_transfers": 0,
-      "duration": 1040,
-      "duration_to": 735,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "831",
       "link": "/search/NHA2701OVB1?t=SU18010512001801079700000475CXROVB_a09c1aabdbcf36a487d4e0fc2d2d57f3_34085&search_date=02012027&expected_price_uuid=01a2d4e5-ac10-8031-6ee9-b58d17758be4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xnjU8wKmyIU8jcugO08iWA&expected_price_source=share&expected_price_currency=rub&expected_price=34085",
@@ -771,7 +756,8 @@
     4270460,
     5147059,
     3457125,
-    1557494
+    1557494,
+    8064078
   ],
   "queue_total": 13
 }
