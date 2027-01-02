@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NMA-MOW-2026-12-31-5138",
-      "time": 1798286133.9249115
-    },
-    {
       "id": "NMA-SVX-2026-12-31-10078",
       "time": 1798287935.7371511
     },
@@ -367,29 +363,13 @@
     {
       "id": "NMA-MOW-2027-01-27-14035",
       "time": 1798890931.0017035
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "9829",
-      "link": "/search/NMA0102SVX1?t=HY18014655001801477800000205NMASVX_169cd6a526b597cd2a5489369ff0b351_15357&search_date=01012027&expected_price_uuid=01a2d34a-221d-8030-2c81-58e6ee0c5c00&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=89Usa_ezlIpB92vpEKdj0A&expected_price_source=share&expected_price_currency=rub&expected_price=15357",
-      "origin_airport": "NMA",
-      "destination_airport": "SVX",
-      "departure_at": "2027-02-01T07:05:00+05:00",
-      "airline": "HY",
-      "destination": "SVX",
-      "origin": "NMA",
-      "price": 15357,
-      "gate": "SuperKassa",
-      "return_transfers": 0,
-      "duration": 205,
-      "duration_to": 205,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 31,
-      "reverse": true
+      "id": "NMA-SVX-2027-02-01-15357",
+      "time": 1798892726.6463757
     }
   ],
+  "queue": [],
   "queue_date": "2027-01-02",
   "queue_total": 13,
   "used_photos": [
@@ -610,6 +590,7 @@
     2343561,
     2805505,
     1741759,
-    1935102
+    1935102,
+    3817146
   ]
 }
