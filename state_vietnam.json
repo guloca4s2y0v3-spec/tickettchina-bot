@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "NHA-VVO-2026-12-27-8909",
-      "time": 1798283450.9812753
-    },
-    {
       "id": "PQC-MOW-2026-12-31-11787",
       "time": 1798285241.0262058
     },
@@ -355,29 +351,13 @@
     {
       "id": "PQC-MOW-2027-01-04-22386",
       "time": 1798888241.8105736
-    }
-  ],
-  "queue": [
+    },
     {
-      "flight_number": "831",
-      "link": "/search/NHA2701OVB1?t=SU18010512001801079700000475CXROVB_a09c1aabdbcf36a487d4e0fc2d2d57f3_34085&search_date=02012027&expected_price_uuid=01a2d4e5-ac10-8031-6ee9-b58d17758be4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=xnjU8wKmyIU8jcugO08iWA&expected_price_source=share&expected_price_currency=rub&expected_price=34085",
-      "origin_airport": "CXR",
-      "destination_airport": "OVB",
-      "departure_at": "2027-01-27T12:00:00+07:00",
-      "airline": "SU",
-      "destination": "OVB",
-      "origin": "NHA",
-      "price": 34085,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 475,
-      "duration_to": 475,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
+      "id": "NHA-OVB-2027-01-27-34107",
+      "time": 1798890034.7831318
     }
   ],
+  "queue": [],
   "queue_date": "2027-01-02",
   "used_photos": [
     164753,
@@ -757,7 +737,8 @@
     5147059,
     3457125,
     1557494,
-    8064078
+    8064078,
+    3717836
   ],
   "queue_total": 13
 }
