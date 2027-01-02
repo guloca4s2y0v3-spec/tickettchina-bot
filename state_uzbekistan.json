@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-TAS-2027-01-21-5576",
-      "time": 1798269944.0890148
-    },
-    {
       "id": "OVB-TAS-2027-01-11-6843",
       "time": 1798271749.6935055
     },
@@ -367,27 +363,13 @@
     {
       "id": "MOW-SKD-2027-01-25-5002",
       "time": 1798874732.2537677
+    },
+    {
+      "id": "OVB-FEG-2027-01-16-7575",
+      "time": 1798876528.876697
     }
   ],
   "queue": [
-    {
-      "flight_number": "5561",
-      "link": "/search/OVB1601FEG1?t=S718001089001800113100000190OVBFEG_b7d63f2687a32915e340cc136d686c3b_7575&search_date=02012027&expected_price_uuid=01a2d514-4052-8030-69e6-d954d07c154f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jECDdcgMzjHd5xPQr0hHGQ&expected_price_source=share&expected_price_currency=rub&expected_price=7575",
-      "origin_airport": "OVB",
-      "destination_airport": "FEG",
-      "departure_at": "2027-01-16T14:15:00+07:00",
-      "airline": "S7",
-      "destination": "FEG",
-      "origin": "OVB",
-      "price": 7575,
-      "gate": "S7 Airlines",
-      "return_transfers": 0,
-      "duration": 190,
-      "duration_to": 190,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 13.553103448275861
-    },
     {
       "flight_number": "7927",
       "link": "/search/NQZ1601TAS1?t=FS18000954001800104400000150NQZTAS_46f9dec9f341d6331b4efb0c3df30b0e_5368&search_date=02012027&expected_price_uuid=01a2d4f3-5470-8031-27f3-5e57db8581d2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vqKtMqpGe6nW6BhMB1aPYg&expected_price_source=share&expected_price_currency=rub&expected_price=5368",
@@ -767,6 +749,7 @@
     3423338,
     196944,
     2529418,
-    4584957
+    4584957,
+    196558
   ]
 }
