@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "HKT-LED-2026-12-29-18147",
-      "time": 1798285845.6528082
-    },
-    {
       "id": "BKK-LED-2026-12-29-18567",
       "time": 1798287666.1133769
     },
@@ -363,28 +359,13 @@
     {
       "id": "BKK-MOW-2027-01-02-22846",
       "time": 1798888849.7199845
+    },
+    {
+      "id": "BKK-LED-2027-01-03-21887",
+      "time": 1798890648.395607
     }
   ],
   "queue": [
-    {
-      "flight_number": "7996",
-      "link": "/search/BKK0301LED1?t=HU17989371001799001000001305BKKPEKLED_fff0144693d95c037bd88bdc34a409a1_25548&search_date=02012027&expected_price_uuid=01a2d51c-0a29-8031-6dcf-461274c25b1d&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=DLLPj9JDo-xufWWEdHiY-A&expected_price_source=share&expected_price_currency=rub&expected_price=25548",
-      "origin_airport": "BKK",
-      "destination_airport": "LED",
-      "departure_at": "2027-01-03T00:45:00+07:00",
-      "airline": "HU",
-      "destination": "LED",
-      "origin": "BKK",
-      "price": 25548,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 1305,
-      "duration_to": 790,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "528",
       "link": "/search/HKT0401LED1?t=C617990703001799190600002245HKTTASLED_0787350d4d74f71539cedf03faf22bfc_28153&search_date=02012027&expected_price_uuid=01a2d4f7-7286-8030-e8a1-6b4edf8a6062&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=v_aucBF-nMgyN93tE0NYjA&expected_price_source=share&expected_price_currency=rub&expected_price=28153",
