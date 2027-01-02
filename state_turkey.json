@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "TAS-IST-2026-12-30-12237",
-      "time": 1798281071.269297
-    },
-    {
       "id": "IST-MOW-2026-12-27-3010",
       "time": 1798282884.716553
     },
@@ -403,28 +399,13 @@
     {
       "id": "TAS-IST-2027-01-19-12489",
       "time": 1798885863.614351
+    },
+    {
+      "id": "IST-MOW-2027-01-02-3010",
+      "time": 1798887683.5213037
     }
   ],
   "queue": [
-    {
-      "flight_number": "996",
-      "link": "/search/IST0201MOW1?t=DP17989188001798935900000285ISTVKO_7df88f46f95b7a4036111853879c665c_3010&search_date=02012027&expected_price_uuid=01a2d501-3a53-8031-2315-aaf2224ecf48&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gfsX28j17eNLRelP9N5a7w&expected_price_source=share&expected_price_currency=rub&expected_price=3010",
-      "origin_airport": "IST",
-      "destination_airport": "VKO",
-      "departure_at": "2027-01-02T19:40:00+03:00",
-      "airline": "DP",
-      "destination": "MOW",
-      "origin": "IST",
-      "price": 3010,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 285,
-      "duration_to": 285,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30,
-      "reverse": true
-    },
     {
       "flight_number": "179",
       "link": "/search/IST0102BAK1?t=VF18014433001801457400000175SAWGYD_d22a5225c5869c31e283df54e2605e91_5770&search_date=01012027&expected_price_uuid=01a2d34c-dc22-8030-e583-6a2e9c027761&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ZQYsOwf8e8diaHm4kokcJA&expected_price_source=share&expected_price_currency=rub&expected_price=5770",
@@ -1245,7 +1226,8 @@
     3995612,
     943739,
     2333401,
-    4435841
+    4435841,
+    4882972
   ],
   "vk_date": "2027-01-02",
   "vk_done": 4,
