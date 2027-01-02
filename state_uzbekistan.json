@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KZN-SKD-2027-01-21-6747",
-      "time": 1798268157.5381386
-    },
-    {
       "id": "ALA-TAS-2027-01-21-5576",
       "time": 1798269944.0890148
     },
@@ -367,27 +363,13 @@
     {
       "id": "MOW-TAS-2027-01-20-7188",
       "time": 1798872949.4971995
+    },
+    {
+      "id": "MOW-SKD-2027-01-25-5002",
+      "time": 1798874732.2537677
     }
   ],
   "queue": [
-    {
-      "flight_number": "997",
-      "link": "/search/MOW2301SKD1?t=DP18007470001800769200000250VKOSKD_871b52b4eb510034f9fc2f54436e9480_5002&search_date=02012027&expected_price_uuid=01a2d510-fe12-8030-6b59-6074c6a8172a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=0SEf95ZAQcQ7wwo7Ajfqew&expected_price_source=share&expected_price_currency=rub&expected_price=5002",
-      "origin_airport": "VKO",
-      "destination_airport": "SKD",
-      "departure_at": "2027-01-23T23:30:00+03:00",
-      "airline": "DP",
-      "destination": "SKD",
-      "origin": "MOW",
-      "price": 5002,
-      "gate": "Biletix",
-      "return_transfers": 0,
-      "duration": 250,
-      "duration_to": 250,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 30.348582375478927
-    },
     {
       "flight_number": "5561",
       "link": "/search/OVB1601FEG1?t=S718001089001800113100000190OVBFEG_b7d63f2687a32915e340cc136d686c3b_7575&search_date=02012027&expected_price_uuid=01a2d514-4052-8030-69e6-d954d07c154f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=jECDdcgMzjHd5xPQr0hHGQ&expected_price_source=share&expected_price_currency=rub&expected_price=7575",
@@ -784,6 +766,7 @@
     2152357,
     3423338,
     196944,
-    2529418
+    2529418,
+    4584957
   ]
 }
