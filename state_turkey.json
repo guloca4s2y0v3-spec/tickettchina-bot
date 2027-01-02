@@ -399,27 +399,13 @@
     {
       "id": "TBS-IST-2027-01-22-6483",
       "time": 1798884085.5228937
+    },
+    {
+      "id": "TAS-IST-2027-01-19-12489",
+      "time": 1798885863.614351
     }
   ],
   "queue": [
-    {
-      "flight_number": "586",
-      "link": "/search/TAS2401IST1?t=VF18007692001800801000000650TASESBSAW_b86b89a94ad7be45bd6db43631e4d696_13064&search_date=02012027&expected_price_uuid=01a2d49d-f5b8-8031-226e-ffea53b9ece0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xKP_mpItYXStn6BK1spDEQ&expected_price_source=share&expected_price_currency=rub&expected_price=13064",
-      "origin_airport": "TAS",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-24T05:40:00+05:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "TAS",
-      "price": 13064,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 650,
-      "duration_to": 370,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 22.964447086801428
-    },
     {
       "flight_number": "996",
       "link": "/search/IST0201MOW1?t=DP17989188001798935900000285ISTVKO_7df88f46f95b7a4036111853879c665c_3010&search_date=02012027&expected_price_uuid=01a2d501-3a53-8031-2315-aaf2224ecf48&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gfsX28j17eNLRelP9N5a7w&expected_price_source=share&expected_price_currency=rub&expected_price=3010",
@@ -1258,9 +1244,10 @@
     4776084,
     3995612,
     943739,
-    2333401
+    2333401,
+    4435841
   ],
   "vk_date": "2027-01-02",
-  "vk_done": 3,
+  "vk_done": 4,
   "queue_total": 15
 }
