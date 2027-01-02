@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "EVN-DXB-2027-01-08-13390",
-      "time": 1798275940.6978607
-    },
-    {
-      "id": "OVB-DXB-2027-01-15-15502",
-      "time": 1798277736.6708078
-    },
-    {
       "id": "DXB-MOW-2026-12-31-3834",
       "time": 1798279536.6277661
     },
@@ -347,27 +339,13 @@
     {
       "id": "OVB-DXB-2027-01-21-14675",
       "time": 1798880740.1327322
+    },
+    {
+      "id": "BAK-DXB-2027-01-10-17834",
+      "time": 1798882559.6052434
     }
   ],
   "queue": [
-    {
-      "flight_number": "578",
-      "link": "/search/BAK0501DXB1?t=VF17991669001799207100000670GYDESBDXB_051c24df586de203359f014d48680b50_17749&search_date=02012027&expected_price_uuid=01a2d4f4-fc80-8031-2c18-3857fd4c9a62&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rE3GQs50GKP7bHwHBhpYcQ&expected_price_source=share&expected_price_currency=rub&expected_price=17749",
-      "origin_airport": "GYD",
-      "destination_airport": "DXB",
-      "departure_at": "2027-01-05T16:35:00+04:00",
-      "airline": "VF",
-      "destination": "DXB",
-      "origin": "BAK",
-      "price": 17749,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 670,
-      "duration_to": 400,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 9.255533661740557
-    },
     {
       "flight_number": "754",
       "link": "/search/AUH0301MOW1?t=DP17989989001799018400000385AUHVKO_22b659e7e3a153fc42510021cae875d3_8178&search_date=02012027&expected_price_uuid=01a2d511-ef5a-8030-e259-75acbb2bebc2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Li9S4CIJcS651WSQSTVfNg&expected_price_source=share&expected_price_currency=rub&expected_price=8178",
