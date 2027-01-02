@@ -343,27 +343,13 @@
     {
       "id": "MOW-DXB-2027-01-13-7651",
       "time": 1798871213.0108106
+    },
+    {
+      "id": "MRV-DXB-2027-01-09-10921",
+      "time": 1798871735.6729279
     }
   ],
   "queue": [
-    {
-      "flight_number": "6287",
-      "link": "/search/MRV0901DXB1?t=A417994555001799474400000255MRVDWC_90b294f5c550f3935bb295dbc7fa680b_10921&search_date=02012027&expected_price_uuid=01a2d509-22bb-8030-6281-6f9c6435bdc4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=g2gqTPj8Xx08zSqqoqia8g&expected_price_source=share&expected_price_currency=rub&expected_price=10921",
-      "origin_airport": "MRV",
-      "destination_airport": "DWC",
-      "departure_at": "2027-01-09T00:45:00+03:00",
-      "airline": "A4",
-      "destination": "DXB",
-      "origin": "MRV",
-      "price": 10921,
-      "gate": "Азимут",
-      "return_transfers": 0,
-      "duration": 255,
-      "duration_to": 255,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.12768472906404
-    },
     {
       "flight_number": "753",
       "link": "/search/MOW1101AUH1?t=DP17996595001799687100000400VKOAUH_d44e3936f12dba1232f4fc0999eb98b9_9823&search_date=02012027&expected_price_uuid=01a2d501-ea2c-8031-63e7-c92ca4201470&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=y6XL90bUeIqDZ8Wt2DPc2Q&expected_price_source=share&expected_price_currency=rub&expected_price=9823",
