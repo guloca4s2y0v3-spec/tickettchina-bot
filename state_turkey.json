@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-IST-2027-01-14-6332",
-      "time": 1798275678.730765
-    },
-    {
       "id": "MRV-AYT-2027-01-24-9601",
       "time": 1798277479.2201784
     },
@@ -399,27 +395,13 @@
     {
       "id": "LED-IST-2027-01-14-7924",
       "time": 1798878670.491595
+    },
+    {
+      "id": "BAK-IST-2027-01-28-6521",
+      "time": 1798880470.6282315
     }
   ],
   "queue": [
-    {
-      "flight_number": "180",
-      "link": "/search/BAK2801IST1?t=VF18011154001801123500000195GYDSAW_1fd833c3d646337358f3735286257216_6425&search_date=01012027&expected_price_uuid=01a2d0fa-b3e3-8030-253b-e5c34b53e583&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rQysV1SFDQNB9Xxi54tvuw&expected_price_source=share&expected_price_currency=rub&expected_price=6425",
-      "origin_airport": "GYD",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-28T05:50:00+04:00",
-      "airline": "VF",
-      "destination": "IST",
-      "origin": "BAK",
-      "price": 6425,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 195,
-      "duration_to": 195,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 12.473563218390805
-    },
     {
       "flight_number": "6217",
       "link": "/search/MRV0801AYT1?t=A417993844001799394000000160MRVAYT_4009fc43e7aa7ee049646afad365c47a_10536&search_date=02012027&expected_price_uuid=01a2d500-8e0e-8031-2a8e-168985e6c5b1&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ledXtm8KldqB291MRYgpaA&expected_price_source=share&expected_price_currency=rub&expected_price=10536",
@@ -1309,9 +1291,10 @@
     1354362,
     4909527,
     777151,
-    4776084
+    4776084,
+    3995612
   ],
   "vk_date": "2027-01-02",
-  "vk_done": 2,
+  "vk_done": 3,
   "queue_total": 15
 }
