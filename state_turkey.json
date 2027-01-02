@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "MRV-AYT-2027-01-24-9601",
-      "time": 1798277479.2201784
-    },
-    {
-      "id": "AER-IST-2027-01-08-6370",
-      "time": 1798279280.5850163
-    },
-    {
       "id": "TAS-IST-2026-12-30-12237",
       "time": 1798281071.269297
     },
@@ -403,27 +395,13 @@
     {
       "id": "MRV-AYT-2027-01-08-10536",
       "time": 1798882269.3160543
+    },
+    {
+      "id": "TBS-IST-2027-01-22-6483",
+      "time": 1798884085.5228937
     }
   ],
   "queue": [
-    {
-      "flight_number": "313",
-      "link": "/search/TBS2201IST1?t=PC18005997001800605100000150TBSSAW_b34d880cbeeeed9bc726bedfb0a25659_6483&search_date=01012027&expected_price_uuid=01a2d205-3b99-8030-6f3d-7816cbc40d0d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Gv9QZ-QCArl7RFSmZgESzw&expected_price_source=share&expected_price_currency=rub&expected_price=6483",
-      "origin_airport": "TBS",
-      "destination_airport": "SAW",
-      "departure_at": "2027-01-22T06:35:00+04:00",
-      "airline": "PC",
-      "destination": "IST",
-      "origin": "TBS",
-      "price": 6483,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 150,
-      "duration_to": 150,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 6.688888888888889
-    },
     {
       "flight_number": "586",
       "link": "/search/TAS2401IST1?t=VF18007692001800801000000650TASESBSAW_b86b89a94ad7be45bd6db43631e4d696_13064&search_date=02012027&expected_price_uuid=01a2d49d-f5b8-8031-226e-ffea53b9ece0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xKP_mpItYXStn6BK1spDEQ&expected_price_source=share&expected_price_currency=rub&expected_price=13064",
@@ -1279,7 +1257,8 @@
     777151,
     4776084,
     3995612,
-    943739
+    943739,
+    2333401
   ],
   "vk_date": "2027-01-02",
   "vk_done": 3,
