@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "KRR-IST-2027-01-23-5185",
-      "time": 1798268479.7081301
-    },
-    {
       "id": "LED-IST-2027-01-14-7880",
       "time": 1798270271.1854265
     },
@@ -399,27 +395,13 @@
     {
       "id": "KZN-IST-2027-01-13-7464",
       "time": 1798871469.9865963
+    },
+    {
+      "id": "EVN-IST-2027-01-19-5402",
+      "time": 1798873295.8715985
     }
   ],
   "queue": [
-    {
-      "flight_number": "3242",
-      "link": "/search/EVN1901IST1?t=W618003603001800381900000420EVNOTPIST_e87ce7657f211f26228b3fb84c2eb5de_5402&search_date=02012027&expected_price_uuid=01a2d3ba-28dc-8030-6b78-5940c7f58aa9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5m6r7zF3KU_MTF5veu934w&expected_price_source=share&expected_price_currency=rub&expected_price=5402",
-      "origin_airport": "EVN",
-      "destination_airport": "IST",
-      "departure_at": "2027-01-19T12:05:00+04:00",
-      "airline": "W6",
-      "destination": "IST",
-      "origin": "EVN",
-      "price": 5402,
-      "gate": "Trip.com",
-      "return_transfers": 0,
-      "duration": 420,
-      "duration_to": 265,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 6.315555555555556
-    },
     {
       "flight_number": "6071",
       "link": "/search/MRV0801IST1?t=A417994126001799422200000160MRVIST_f32c22153a879cc9259b67e0fada062c_7836&search_date=02012027&expected_price_uuid=01a2d503-e50f-8031-221c-22569860ed22&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=E40JgyRtWKu7VUJzsC6UrA&expected_price_source=share&expected_price_currency=rub&expected_price=7836",
@@ -1377,7 +1359,8 @@
     4336616,
     4580850,
     3029183,
-    630386
+    630386,
+    1354362
   ],
   "vk_date": "2027-01-02",
   "vk_done": 1,
