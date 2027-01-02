@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "ALA-PQC-2027-01-16-24011",
-      "time": 1798267254.7617571
-    },
-    {
       "id": "VVO-SGN-2027-01-25-17928",
       "time": 1798269039.8908217
     },
@@ -355,27 +351,13 @@
     {
       "id": "MOW-SGN-2027-01-17-24195",
       "time": 1798872047.9573276
+    },
+    {
+      "id": "IKT-SGN-2027-01-25-18312",
+      "time": 1798873837.4370036
     }
   ],
   "queue": [
-    {
-      "flight_number": "6311",
-      "link": "/search/IKT2501SGN1?t=VJ18008403001800932700001600IKTPKXSGN_f34bd77e5e9191ff71e1803ff28d1bd1_18312&search_date=02012027&expected_price_uuid=01a2d429-faa1-8030-2160-b13f7d36056e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=yJg_RUKaMUjgFj-YHHV1cQ&expected_price_source=share&expected_price_currency=rub&expected_price=18312",
-      "origin_airport": "IKT",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-25T01:25:00+08:00",
-      "airline": "S7",
-      "destination": "SGN",
-      "origin": "IKT",
-      "price": 18312,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1600,
-      "duration_to": 495,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "865",
       "link": "/search/ALA1601PQC1?t=XJ18000588001800101100000585ALADMKPQC_ee4029d5127407d1591543588d23d2d3_25353&search_date=02012027&expected_price_uuid=01a2d450-29d3-8031-2488-b0afec220b1b&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ERlWg2WewHgxRLHvUwYaAw&expected_price_source=share&expected_price_currency=rub&expected_price=25353",
@@ -931,7 +913,8 @@
     887047,
     3701914,
     6799792,
-    7156061
+    7156061,
+    5650702
   ],
   "queue_total": 13
 }
