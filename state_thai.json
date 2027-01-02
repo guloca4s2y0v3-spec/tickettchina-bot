@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-BKK-2027-01-21-22940",
-      "time": 1798267851.368536
-    },
-    {
       "id": "TAS-BKK-2027-01-21-19464",
       "time": 1798269665.2948778
     },
@@ -363,27 +359,13 @@
     {
       "id": "VVO-BKK-2027-01-14-18738",
       "time": 1798872095.3396525
+    },
+    {
+      "id": "NQZ-HKT-2027-01-30-23098",
+      "time": 1798872654.8022935
     }
   ],
   "queue": [
-    {
-      "flight_number": "5237",
-      "link": "/search/NQZ3001HKT1?t=VSV18012720001801305600000440NQZHKT_97bf720b3dfa0cd7488d061b2271cf34_23098&search_date=02012027&expected_price_uuid=01a2d4f6-87fd-8030-6a8a-b8313e347f89&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=JNrPVe0PMf7L_bRjfcQpOA&expected_price_source=share&expected_price_currency=rub&expected_price=23098",
-      "origin_airport": "NQZ",
-      "destination_airport": "HKT",
-      "departure_at": "2027-01-30T01:20:00+06:00",
-      "airline": "DV",
-      "destination": "HKT",
-      "origin": "NQZ",
-      "price": 23098,
-      "gate": "City.Travel",
-      "return_transfers": 0,
-      "duration": 440,
-      "duration_to": 440,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 5.673333333333333
-    },
     {
       "flight_number": "601",
       "link": "/search/ALA2601KBV1?t=D718009900001801048500000855ALAKULKBV_aeb4203c94b3d0132d43cd8089d16934_19940&search_date=01012027&expected_price_uuid=01a2d1df-09a7-8031-69db-108159681e4e&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZLkX_Q1ZuZpMIO2eJlMmZg&expected_price_source=share&expected_price_currency=rub&expected_price=19940",
