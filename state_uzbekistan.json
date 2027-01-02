@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "OVB-TAS-2027-01-11-6843",
-      "time": 1798271749.6935055
-    },
-    {
       "id": "NQZ-TAS-2027-01-08-6416",
       "time": 1798273531.7642791
     },
@@ -367,27 +363,13 @@
     {
       "id": "OVB-FEG-2027-01-16-7575",
       "time": 1798876528.876697
+    },
+    {
+      "id": "NQZ-TAS-2027-01-16-5368",
+      "time": 1798878327.734556
     }
   ],
   "queue": [
-    {
-      "flight_number": "7927",
-      "link": "/search/NQZ1601TAS1?t=FS18000954001800104400000150NQZTAS_46f9dec9f341d6331b4efb0c3df30b0e_5368&search_date=02012027&expected_price_uuid=01a2d4f3-5470-8031-27f3-5e57db8581d2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vqKtMqpGe6nW6BhMB1aPYg&expected_price_source=share&expected_price_currency=rub&expected_price=5368",
-      "origin_airport": "NQZ",
-      "destination_airport": "TAS",
-      "departure_at": "2027-01-16T10:30:00+06:00",
-      "airline": "FS",
-      "destination": "TAS",
-      "origin": "NQZ",
-      "price": 5368,
-      "gate": "Kupi.com",
-      "return_transfers": 0,
-      "duration": 150,
-      "duration_to": 150,
-      "duration_back": 0,
-      "transfers": 0,
-      "popularity": 4.682953674677812
-    },
     {
       "flight_number": "6824",
       "link": "/search/LED1801SKD1?t=DP18002880001800337200000700LEDSVOVKOSKD_e9a7f3b1d32760310a2c268d7fc34879_8352&search_date=02012027&expected_price_uuid=01a2d50a-91f2-8031-2d7f-fc1ac2575bf5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=go2adc8off_cEjGZ4QWPuA&expected_price_source=share&expected_price_currency=rub&expected_price=8352",
@@ -750,6 +732,7 @@
     196944,
     2529418,
     4584957,
-    196558
+    196558,
+    2742484
   ]
 }
