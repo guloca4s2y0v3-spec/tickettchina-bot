@@ -1,10 +1,6 @@
 {
   "posted": [
     {
-      "id": "MOW-SGN-2027-01-12-24075",
-      "time": 1798270849.5272632
-    },
-    {
       "id": "IKT-HAN-2027-01-20-19169",
       "time": 1798272655.9508033
     },
@@ -355,27 +351,13 @@
     {
       "id": "ALA-PQC-2027-01-16-24905",
       "time": 1798875637.3365352
+    },
+    {
+      "id": "VVO-SGN-2027-01-26-19256",
+      "time": 1798877439.468676
     }
   ],
   "queue": [
-    {
-      "flight_number": "5468",
-      "link": "/search/VVO1601SGN1?t=VJ18000594001800155100001775VVOPKXSGN_be06e7d2299b715a981bf1039f4c00a6_18445&search_date=01012027&expected_price_uuid=01a2d093-f634-8030-a62b-53a368487cec&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=DHj1BfWRLb1d3Q1aeGILhA&expected_price_source=share&expected_price_currency=rub&expected_price=18445",
-      "origin_airport": "VVO",
-      "destination_airport": "SGN",
-      "departure_at": "2027-01-16T00:30:00+10:00",
-      "airline": "HZ",
-      "destination": "SGN",
-      "origin": "VVO",
-      "price": 18445,
-      "gate": "Авиасейлс",
-      "return_transfers": 0,
-      "duration": 1775,
-      "duration_to": 475,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "5731",
       "link": "/search/OVB2001SGN1?t=S718004779001800596400001975OVBPVGSGN_0942f0af7b6662b9c8ed691e111b4f54_29187&search_date=01012027&expected_price_uuid=01a2d2ac-13da-8030-ea6d-b35352029dec&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=7sGBmbJUI7D9W3db5ErhsA&expected_price_source=share&expected_price_currency=rub&expected_price=29187",
@@ -897,7 +879,8 @@
     6799792,
     7156061,
     5650702,
-    3039591
+    3039591,
+    7466555
   ],
   "queue_total": 13
 }
