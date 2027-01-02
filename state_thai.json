@@ -1,14 +1,6 @@
 {
   "posted": [
     {
-      "id": "HKT-MOW-2026-12-30-13459",
-      "time": 1798282251.3504522
-    },
-    {
-      "id": "BKK-MOW-2026-12-27-16141",
-      "time": 1798284047.2857687
-    },
-    {
       "id": "HKT-LED-2026-12-29-18147",
       "time": 1798285845.6528082
     },
@@ -367,28 +359,13 @@
     {
       "id": "HKT-MOW-2027-01-03-17228",
       "time": 1798887047.0130224
+    },
+    {
+      "id": "BKK-MOW-2027-01-02-22846",
+      "time": 1798888849.7199845
     }
   ],
   "queue": [
-    {
-      "flight_number": "364",
-      "link": "/search/BKK0201MOW1?t=CZ17989161001798981200001325BKKCANSVO_7d94c3ff51eb2c87aae9921fd9756578_21774&search_date=02012027&expected_price_uuid=01a2d51c-c00f-8030-a1ce-3d54a807807a&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=xBEG2wlLB4dRbHc3LmNdow&expected_price_source=share&expected_price_currency=rub&expected_price=21774",
-      "origin_airport": "BKK",
-      "destination_airport": "SVO",
-      "departure_at": "2027-01-02T18:55:00+07:00",
-      "airline": "CZ",
-      "destination": "MOW",
-      "origin": "BKK",
-      "price": 21774,
-      "gate": "OneTwoTrip",
-      "return_transfers": 0,
-      "duration": 1325,
-      "duration_to": 805,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 31,
-      "reverse": true
-    },
     {
       "flight_number": "7996",
       "link": "/search/BKK0301LED1?t=HU17989371001799001000001305BKKPEKLED_fff0144693d95c037bd88bdc34a409a1_25548&search_date=02012027&expected_price_uuid=01a2d51c-0a29-8031-6dcf-461274c25b1d&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=DLLPj9JDo-xufWWEdHiY-A&expected_price_source=share&expected_price_currency=rub&expected_price=25548",
