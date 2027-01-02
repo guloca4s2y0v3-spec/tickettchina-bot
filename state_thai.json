@@ -363,27 +363,13 @@
     {
       "id": "NQZ-HKT-2027-01-30-23098",
       "time": 1798872654.8022935
+    },
+    {
+      "id": "ALA-KBV-2027-01-26-19940",
+      "time": 1798874447.6840374
     }
   ],
   "queue": [
-    {
-      "flight_number": "601",
-      "link": "/search/ALA2601KBV1?t=D718009900001801048500000855ALAKULKBV_aeb4203c94b3d0132d43cd8089d16934_19940&search_date=01012027&expected_price_uuid=01a2d1df-09a7-8031-69db-108159681e4e&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZLkX_Q1ZuZpMIO2eJlMmZg&expected_price_source=share&expected_price_currency=rub&expected_price=19940",
-      "origin_airport": "ALA",
-      "destination_airport": "KBV",
-      "departure_at": "2027-01-26T19:00:00+06:00",
-      "airline": "D7",
-      "destination": "KBV",
-      "origin": "ALA",
-      "price": 19940,
-      "gate": "Farera",
-      "return_transfers": 0,
-      "duration": 855,
-      "duration_to": 570,
-      "duration_back": 0,
-      "transfers": 1,
-      "popularity": 0
-    },
     {
       "flight_number": "7942",
       "link": "/search/MOW1901BKK1?t=GS18003768001800441900000845SVOCKGBKK_ecbfa71e711496fae8c89b1b47f47805_23180&search_date=02012027&expected_price_uuid=01a2d510-b440-8030-26ab-89bdda3f152e&static_fare_key=TY%7CP1%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=YdhVlrVKu-qrogNNbYQJCA&expected_price_source=share&expected_price_currency=rub&expected_price=23180",
